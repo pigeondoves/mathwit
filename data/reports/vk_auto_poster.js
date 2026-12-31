@@ -15,11 +15,21 @@
   };
 
   let normKey = (s) => (s || "")
+    .replace(/\s+от\s+[^\n#]+$/i, "")
     .replace(/\s+/g, " ")
     .trim()
     .toLowerCase()
     .replace(/[^a-zа-яё0-9]+/g, "")
     .slice(0, CFG.keyLen);
+
+  let findMatch = (vkId, rawText) => {
+    if (DATA.byVkId[vkId]) return DATA.byVkId[vkId];
+    let tKey = normKey(rawText);
+    if (!tKey) return null;
+    if (DATA.byTextKey[tKey]) return DATA.byTextKey[tKey];
+    let prefKey = Object.keys(DATA.byTextKey).find((k) => k.length >= 20 && (tKey.startsWith(k) || k.startsWith(tKey)));
+    return prefKey ? DATA.byTextKey[prefKey] : null;
+  };
 
   let loadDone = () => {
     let baseSet = new Set();
@@ -114,8 +124,7 @@
       let rawText = (textEl.innerText || "").trim();
       if (!rawText) continue;
 
-      let tKey = normKey(rawText);
-      let match = DATA.byVkId[vkId] || DATA.byTextKey[tKey];
+      let match = findMatch(vkId, rawText);
       if (!match) continue;
 
       let uniqueId = `${vkId}#${match.pid}`;
