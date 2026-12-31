@@ -494,6 +494,41 @@
     "scripts_dir": "scripts",
     "py_glob": "*.py",
     "audit_script": "scripts/hardcode_audit.py",
-    "audit_ok_marker": "Hardcode audit пройден чисто"
+    "audit_ok_marker": "Hardcode audit пройден чисто",
+    "expected_hints": 148
+  },
+  "action_hints": {
+    "header": "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.",
+    "official_url_tpl": "https://hhu.de{game_id}",
+    "github_url_tpl": "https://github.com{repo}",
+    "tpl_single_official": "Тебе надо сыграть в {url}, дойдя до уровня {level} — и тогда станет ясно.",
+    "tpl_single_community": "Тебе надо пройти {url} до {level} — и тогда станет ясно.",
+    "tpl_combo_header": "Чтобы выкупить задачу, пройди:",
+    "tpl_combo_step": "{idx}. {url} -> до уровня {level}",
+    "tpl_combo_footer": "— и тогда станет ясно.",
+    "tpl_beyond": "База: {base} + надо, чтобы авторы разработали Lean настолько, чтобы туда вошёл мат. аппарат: «{missing}». Они уже пытаются: {urls}.",
+    "base_none": "отсутствует в играх",
+    "cat_tags": {
+      "CAT_0_GAMES": "#выкупается_игрой",
+      "CAT_1_LEAN_CORE": "#выкупается_связкой",
+      "CAT_2_IN_MATHLIB": "#выкупается_связкой",
+      "CAT_3_BEYOND_MATHLIB": "#ждем_mathlib"
+    },
+    "domain_tags": {
+      "AlgebraicTopology": "#алгебраическая_топология",
+      "ManifoldsAndLieGroups": "#многообразия_и_ли",
+      "AlgebraicGeometry": "#алгебраическая_геометрия",
+      "CategoryTheory": "#теория_категорий",
+      "CommutativeAlgebraAndFields": "#коммутативная_алгебра",
+      "GeneralTopology": "#общая_топология",
+      "CombinatoricsAndGraphs": "#графы_и_комбинаторика",
+      "AnalysisPDEAndProbability": "#анализ_и_вероятность"
+    },
+    "tag_theorem": "#теорема",
+    "tag_false": "#рофл",
+    "tag_noise": "#оргпост",
+    "msg_done": "Done! Generated action_hint for {cnt} posts in {db}",
+    "marker_false": "ЛОЖЬ",
+    "marker_theorem": "ТЕОРЕМА"
   }
 }
