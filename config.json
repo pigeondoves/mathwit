@@ -22,7 +22,6 @@
     "combos_md": "data/reports/GAME_COMBOS_ROADMAP.md",
     "vk_snapshot": "data/raw/vk_dom_snapshot.json",
     "vk_hints_map": "data/memorial/vk_hints_map.json",
-    "vk_poster_js": "data/reports/vk_auto_poster.js",
     "vk_audit": "data/raw/vk_comments_audit.json"
   },
   "model": {
@@ -539,55 +538,5 @@
     "min_similarity": 0.72,
     "prefix_len": 80,
     "msg_done": "Done! DOM unique posts: {dom_tot} (with text: {dom_txt}, media-only: {dom_media}) | Matched to DB: {matched} | Exported hints: {exported}"
-  },
-  "vk_poster": {
-    "match_key_len": 75,
-    "read_delay_ms": [
-      1300,
-      2400
-    ],
-    "open_form_delay_ms": [
-      900,
-      1500
-    ],
-    "type_delay_ms": [
-      450,
-      950
-    ],
-    "after_send_delay_ms": [
-      850,
-      1400
-    ],
-    "between_posts_delay_ms": [
-      9000,
-      15500
-    ],
-    "batch_size": 12,
-    "coffee_break_ms": [
-      35000,
-      55000
-    ],
-    "scroll_step_px": 500,
-    "scroll_delay_ms": [
-      850,
-      1500
-    ],
-    "max_empty_scrolls": 12,
-    "msg_done": "Done! Generated checksum browser poster -> {out} ({cnt} unique fnv1a32 checksums from {rows} tasks)",
-    "strip_non_alnum_re": "[^a-zа-яё0-9]+",
-    "js_template": "(async () => {\n  let DATA = __PAYLOAD__;\n  let CFG = DATA.cfg;\n  let HEADER_SIG = \"ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\";\n\n  window.__stopMathwit = false;\n\n  let sleep = (ms) => new Promise((r) => setTimeout(r, ms));\n  let jitter = (pair) => {\n    let min = pair[0];\n    let max = pair[1];\n    return Math.round(min + Math.random() * (max - min));\n  };\n\n  let canonicalText = (s) => (s || \"\")\n    .replace(/\\s+от\\s+[^\\n#]+$/i, \"\")\n    .replace(/\\s+/g, \" \")\n    .trim()\n    .toLowerCase()\n    .replace(/[^a-zа-яё0-9]+/g, \"\")\n    .slice(0, CFG.keyLen);\n\n  let fnv1aHex = (str) => {\n    let h = 0x811c9dc5;\n    for (let i = 0; i < str.length; i++) {\n      h ^= str.charCodeAt(i);\n      h = Math.imul(h, 0x01000193);\n    }\n    return (h >>> 0).toString(16).padStart(8, \"0\");\n  };\n\n  let hasCaptcha = () => Boolean(\n    document.querySelector(\".Captcha, [data-testid*=\\\"captcha\\\"], iframe[src*=\\\"captcha\\\"], .box_layout .captcha\")\n  );\n\n  let closeModal = async () => {\n    for (let i = 0; i < 4; i++) {\n      let modal = document.querySelector(\".vkuiModalPage__host, [role=\\\"dialog\\\"]\");\n      if (!modal) break;\n      let btn = document.querySelector(\".vkuiModalOutsideButton__host, .vkuiModalDismissButton__host, [aria-label=\\\"Закрыть\\\"]\");\n      if (btn) btn.click();\n      else document.dispatchEvent(new KeyboardEvent(\"keydown\", { key: \"Escape\", code: \"Escape\", bubbles: true }));\n      await sleep(450);\n    }\n    document.body.style.overflow = \"\";\n    document.documentElement.style.overflow = \"\";\n  };\n\n  let expandCommentsInModal = async (modalRoot) => {\n    for (let pass = 0; pass < 5; pass++) {\n      let spans = Array.from(modalRoot.querySelectorAll(\"span, button, a, div\"));\n      let expandBtn = spans.find((el) => {\n        if (el.children.length > 0) return false;\n        let t = (el.innerText || \"\").trim();\n        if (!t || /свернуть/i.test(t)) return false;\n        return /^(показать|развернуть|предыдущие|следующие|ещё|еще)\\s+.*комментар/i.test(t) ||\n               /^показать\\s+(ещё|еще|все)\\s*\\d*/i.test(t);\n      });\n      if (!expandBtn) break;\n      expandBtn.click();\n      await sleep(750);\n    }\n  };\n\n  let waitModalAndCheckHint = async (maxMs) => {\n    let elapsed = 0;\n    while (elapsed < maxMs) {\n      let modalRoot = document.querySelector(\".vkuiModalPage__host, [role=\\\"dialog\\\"]\");\n      if (modalRoot) {\n        let txt = modalRoot.innerText || \"\";\n        if (txt.includes(HEADER_SIG)) return true;\n        if (txt.includes(\"назад\") || txt.includes(\"Ответить\") || txt.includes(\"Нравится\") || txt.includes(\"Комментари\")) {\n          await expandCommentsInModal(modalRoot);\n          await sleep(350);\n          return (modalRoot.innerText || \"\").includes(HEADER_SIG);\n        }\n      }\n      await sleep(250);\n      elapsed += 250;\n    }\n    let fallback = document.querySelector(\".vkuiModalPage__host, [role=\\\"dialog\\\"]\") || document.body;\n    await expandCommentsInModal(fallback);\n    return (fallback.innerText || \"\").includes(HEADER_SIG);\n  };\n\n  let fillTextarea = (el, text) => {\n    let setter = Object.getOwnPropertyDescriptor(window.HTMLTextAreaElement.prototype, \"value\")?.set;\n    el.focus();\n    if (setter) setter.call(el, text);\n    else el.value = text;\n    el.dispatchEvent(new Event(\"input\", { bubbles: true }));\n    el.dispatchEvent(new Event(\"change\", { bubbles: true }));\n  };\n\n  let waitConfirmed = async (maxMs) => {\n    let elapsed = 0;\n    while (elapsed < maxMs) {\n      let root = document.querySelector(\".vkuiModalPage__host, [role=\\\"dialog\\\"]\") || document.body;\n      if ((root.innerText || \"\").includes(HEADER_SIG)) return true;\n      await sleep(300);\n      elapsed += 300;\n    }\n    return false;\n  };\n\n  let visitedVkIds = new Set();\n  let checkedCount = 0;\n  let alreadyHasCount = 0;\n  let sentCount = 0;\n  let emptyScrolls = 0;\n  let maxY = 0;\n\n  console.log(`[pedant] Старт педантичного обхода сверху вниз (без localStorage). Задач в БД: ${Object.keys(DATA.byChecksum).length} | Лимит отправки: ${CFG.maxPerSession}`);\n\n  while (!window.__stopMathwit && emptyScrolls < CFG.maxEmptyScrolls && sentCount < CFG.maxPerSession) {\n    if (hasCaptcha()) {\n      console.warn(\"[pedant] 🛑 Капча! Остановка.\");\n      break;\n    }\n\n    let posts = Array.from(document.querySelectorAll(\"[data-post-id][data-post-nesting-lvl=\\\"0\\\"]\"));\n    let picked = null;\n\n    for (let el of posts) {\n      let vkId = (el.getAttribute(\"data-post-id\") || \"\").trim();\n      if (!vkId || visitedVkIds.has(vkId)) continue;\n\n      let textEl = el.querySelector(\".wall_post_text, [data-testid=\\\"post_text\\\"], .PostText\");\n      if (!textEl) {\n        visitedVkIds.add(vkId);\n        continue;\n      }\n\n      let rawText = (textEl.innerText || \"\").trim();\n      let canon = canonicalText(rawText);\n      if (!canon) {\n        visitedVkIds.add(vkId);\n        continue;\n      }\n\n      let csum = fnv1aHex(canon);\n      let task = DATA.byChecksum[csum];\n      if (!task) {\n        visitedVkIds.add(vkId);\n        continue;\n      }\n\n      picked = { el, vkId, rawText, csum, task };\n      break;\n    }\n\n    if (picked) {\n      visitedVkIds.add(picked.vkId);\n      checkedCount++;\n      maxY = Math.max(maxY, window.scrollY);\n      picked.el.scrollIntoView({ behavior: \"smooth\", block: \"center\" });\n      await sleep(500);\n\n      let commentBtn = picked.el.querySelector(\"[data-testid=\\\"post_footer_action_comment\\\"]\");\n      if (!commentBtn) {\n        console.warn(`[pedant] ⚠️ Нет кнопки комментариев у ${picked.vkId}`);\n        continue;\n      }\n\n      commentBtn.click();\n      let exists = await waitModalAndCheckHint(2800);\n\n      if (exists) {\n        alreadyHasCount++;\n        console.log(`[pedant] ⏭️ [${checkedCount}] Пост #${picked.task.pid} (${picked.vkId} | ${picked.csum}) — подсказка УЖЕ ЕСТЬ (всего найдено: ${alreadyHasCount}).`);\n        await closeModal();\n        window.scrollTo({ top: maxY, behavior: \"instant\" });\n        await sleep(350);\n        continue;\n      }\n\n      console.log(`[pedant] 🎯 [${checkedCount}] Пост #${picked.task.pid} (${picked.vkId} | ${picked.csum}) — подсказки НЕТ, готовим отправку...`);\n      await sleep(jitter(CFG.readMs));\n\n      if (window.__stopMathwit || hasCaptcha()) break;\n\n      let inputEl = document.querySelector(\"[data-testid=\\\"wall_comments_modal_input\\\"]\");\n      if (!inputEl) {\n        console.warn(`[pedant] ⚠️ Не открылось поле ввода для ${picked.vkId}`);\n        await closeModal();\n        window.scrollTo({ top: maxY, behavior: \"instant\" });\n        continue;\n      }\n\n      fillTextarea(inputEl, picked.task.hint);\n      await sleep(jitter(CFG.typeMs));\n\n      let sendBtn = document.querySelector(\"[data-testid=\\\"wall_comments_modal_send_comment\\\"]\");\n      if (!sendBtn || sendBtn.disabled) {\n        console.warn(`[pedant] ⚠️ Кнопка отправки недоступна для ${picked.vkId}`);\n        await closeModal();\n        window.scrollTo({ top: maxY, behavior: \"instant\" });\n        continue;\n      }\n\n      sendBtn.click();\n      await sleep(jitter(CFG.afterSendMs));\n\n      if (hasCaptcha()) {\n        console.warn(\"[pedant] 🛑 Капча после отправки!\");\n        break;\n      }\n\n      let ok = await waitConfirmed(4200);\n      await closeModal();\n      window.scrollTo({ top: maxY, behavior: \"instant\" });\n\n      if (!ok) {\n        console.warn(`[pedant] ⚠️ Не подтвердилась отправка для #${picked.task.pid} (${picked.vkId})`);\n        await sleep(2500);\n        continue;\n      }\n\n      sentCount++;\n      emptyScrolls = 0;\n      console.log(`[pedant] ✅ Отправлено [${sentCount}/${CFG.maxPerSession}] -> #${picked.task.pid} (${picked.vkId} | ${picked.csum}).`);\n\n      if (sentCount >= CFG.maxPerSession) {\n        console.log(`[pedant] 🛡️ Достигнут безопасный лимит отправки за сессию (${CFG.maxPerSession}).`);\n        break;\n      }\n\n      let waitNext = (sentCount % CFG.batchSize === 0) ? jitter(CFG.coffeeMs) : jitter(CFG.betweenMs);\n      console.log(`[pedant] ⏳ Пауза ${(waitNext / 1000).toFixed(1)}с...`);\n      await sleep(waitNext);\n    } else {\n      let beforeY = Math.max(maxY, window.scrollY);\n      window.scrollTo({ top: beforeY + CFG.scrollPx, behavior: \"smooth\" });\n      await sleep(jitter(CFG.scrollMs));\n      let afterY = window.scrollY;\n      if (afterY <= beforeY + 10) emptyScrolls++;\n      else {\n        emptyScrolls = 0;\n        maxY = afterY;\n      }\n    }\n  }\n\n  console.log(`[pedant] 🏁 Финиш! Проверено целевых постов: ${checkedCount} | Уже было: ${alreadyHasCount} | Отправлено новых: ${sentCount}.`);\n})();",
-    "retry_vk_ids": [
-      "-137428927_49",
-      "-137428927_13",
-      "-137428927_6",
-      "-137428927_5"
-    ],
-    "max_per_session": 25,
-    "author_strip_re": "\\s+от\\s+[^\\n#]+$",
-    "fnv1a": {
-      "offset_basis": 2166136261,
-      "prime": 16777619,
-      "mask32": 4294967295
-    }
   }
 }
