@@ -1,0 +1,1008 @@
+{
+  "scanned_posts": 155,
+  "posts_with_hints": 104,
+  "total_hints_found": 84,
+  "local_storage_count": 104,
+  "items": [
+    {
+      "vk_id": "-137428927_1068",
+      "in_local_storage": true,
+      "comment_btn_label": "3 комментария",
+      "post_text": "Человек может нарисовать руками замкнутую кривую на плоскости так, что она не будет проходить через вершины квадрата От Арсения Лефшца",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://github.com/Chr0mium24/math-atlas-lean -> до уровня SpectralWorld (L01_Orthogonal.lean)\n2. https://github.com/timothy-all/FTAGame -> до уровня RingWorld (L16_test.lean)\n3. https://adam.math.hhu.de/#/g/emilyriehl/reintroductio.. -> до уровня reintroductiontoproofs\n— и тогда станет ясно.\n#выкупается_связкой #теорема #теория_категорий #math_atlas_lean #ftagame #reintroductiontoproofs\nПоказать ещё\n43 минуты назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_1040",
+      "in_local_storage": true,
+      "comment_btn_label": "3 комментария",
+      "post_text": "Для любого бесконечномерного векторного пространства L, также как и в конечномерном случае, существует канонический изоморфизм с дважды сопряженным к нему пространством L^{**} От Арсения Лефшца",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://adam.math.hhu.de/#/g/zrtmrh/linearalgebragame -> до уровня linearalgebragame\n2. https://github.com/nlohrer/proof-game-pumping-lemma -> до уровня LeanBasics (L15_rcases.lean)\n3. https://adam.math.hhu.de/#/g/tachyonicbytes/lean4quan.. -> до уровня lean4quantum-game\n— и тогда станет ясно.\n#выкупается_связкой #linearalgebragame #proof_game_pumping_lemma #lean4quantum_game\nПоказать ещё\n43 минуты назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_1015",
+      "in_local_storage": true,
+      "comment_btn_label": "6 комментариев",
+      "post_text": "Если на счётном множестве точек строить граф так, что при построении ребра между парой точек, каждый раз подбрасывать монетку (один раз), то можно получить разные графы",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://github.com/ImperialCollegeLondon/formalising-.. -> до уровня Section21galoisTheory (Sheet6.lean)\n2. https://adam.math.hhu.de/#/g/emilyriehl/reintroductio.. -> до уровня reintroductiontoproofs\n3. https://github.com/Mezzovilla/proofquest -> до уровня toy_example (Basic.lean)\n— и тогда станет ясно.\n#выкупается_связкой #теорема #алгебраическая_топология #formalising_mathematics_2024 #reintroductiontoproofs #proofquest\nПоказать ещё\n12 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_1007",
+      "in_local_storage": true,
+      "comment_btn_label": "2 комментария",
+      "post_text": "Нильпотентность формального степенного ряда равносильна нильпотентности всех его коэффициентов. От DELETED",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://github.com/kvanvels/TG4 -> до уровня ImageWorld (L02_image_union.lean)\n2. https://github.com/matematiflo/HeidelbergLeanGame -> до уровня PrimeImpliesIrreducible (LV06_FinalBoss.lean)\n3. https://adam.math.hhu.de/#/g/emilyriehl/reintroductio.. -> до уровня reintroductiontoproofs\n— и тогда станет ясно.\n#выкупается_связкой #рофл #анализ_и_вероятность #tg4 #heidelbergleangame #reintroductiontoproofs\nПоказать ещё\n43 минуты назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_997",
+      "in_local_storage": true,
+      "comment_btn_label": "1 комментарий",
+      "post_text": "Спрямляемая кривая бросается случайным образом между двумя параллельными прямыми. Ее длина строго меньше расстояния между этими прямыми. Тогда вероятность того, что эта кривая пересечет хотя бы одну из прямых не зависит от формы кривой и является линейной функцией ее длины.#стохастическая_геометрия#задача_бюффона_лапласаОт Александра Коновалова",
+      "our_comments_count": 0,
+      "our_comments": []
+    },
+    {
+      "vk_id": "-137428927_996",
+      "in_local_storage": true,
+      "comment_btn_label": "1 комментарий",
+      "post_text": "Тотальное пространство тривиального расслоения S^n x R^k не диффеоморфно никакому нетривиальному векторному расслоению над S^nОт DELETED",
+      "our_comments_count": 0,
+      "our_comments": []
+    },
+    {
+      "vk_id": "-137428927_987",
+      "in_local_storage": true,
+      "comment_btn_label": "2 комментария",
+      "post_text": "Пусть k - конечное, ассоциативное, коммутативное кольцо с единицей. Тогда k[­[t]] компактно в естественной топологии (смотри предыдущие задачи на формальные степенные ряды). #топология От Александра Коновалова",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://adam.math.hhu.de/#/g/alexkontorovich/realanal.. -> до уровня realanalysisgame\n2. https://github.com/nlohrer/proof-game-pumping-lemma -> до уровня LeanBasics (L15_rcases.lean)\n3. https://adam.math.hhu.de/#/g/andrewpringle/lean-serve.. -> до уровня lean-server-vector-calculus-game\n— и тогда станет ясно.\n#выкупается_связкой #realanalysisgame #proof_game_pumping_lemma #lean_server_vector_calculus_game\nПоказать ещё\n42 минуты назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_980",
+      "in_local_storage": true,
+      "comment_btn_label": "2 комментария",
+      "post_text": "Пусть n - натуральное число. Пусть X - n - элементное множество, а A(1), ... , A(n + 1) - подмножества множества X, состоящие из нечетного числа элементов. Тогда найдутся различные i и j такие, что пересечение A(i) и A(j) - есть множество, также состоящее из нечетного числа элементов. #линейная_геометрия От Александра Коновалова",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nТебе надо сыграть в https://adam.math.hhu.de/#/g/hhu-adam/robo, дойдя до уровня robo — и тогда станет ясно.\n#выкупается_игрой #robo\n42 минуты назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_979",
+      "in_local_storage": true,
+      "comment_btn_label": "3 комментария",
+      "post_text": "1) Для любого счетного множества A, являющегося подмножеством множества R (множества всех вещественных чисел), существует хотя бы одна монотонно возрастающая функция f : R - > R такая, что множество всех точек разрыва f равно A. 2) Пусть I - непустое, линейно связное подмножество R (промежуток). Пусть f : I - > R - инъективная и непрерывная на I функция, тогда f - строго монотонна на I. #анализ От Александра Коновалова",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nТебе надо пройти https://adam.math.hhu.de/#/g/hhu-adam/robo до robo — и тогда станет ясно.\n#выкупается_игрой #robo\n42 минуты назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_968",
+      "in_local_storage": true,
+      "comment_btn_label": "1 комментарий",
+      "post_text": "Любое CM абелево многообразие* над полем характеристики p определено над конечным полем. В частности, любое суперсингулярное абелево многообразие над полем характеристики p определено над конечным полем. *Абелево многообразие A размерности g называется CM абелевым многообразием, если существует полупростая коммутативная подалгебра степени 2g в алгебре эндоморфизмов End(А)\\otimes \\Q. От Богдана Завьялова",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nБаза: отсутствует в играх + надо, чтобы авторы разработали Lean настолько, чтобы туда вошёл мат. аппарат: «AbelianVariety, AlgebraicClosure». Они уже пытаются: https://github.com/ImperialCollegeLondon/FLT, https://github.com/leanprover-community/lean-liquid.\n#ждем_mathlib #теорема #алгебраическая_геометрия #flt #lean_liquid\nПоказать ещё\n42 минуты назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_960",
+      "in_local_storage": true,
+      "comment_btn_label": "7 комментариев",
+      "post_text": "[В конструктивной теории множеств] подмножество конечного множества конечно. #логика, #теория_множеств От Данила Скуридина",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nТебе надо пройти https://adam.math.hhu.de/#/g/hhu-adam/robo до robo — и тогда станет ясно.\n#выкупается_игрой #robo\n42 минуты назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_946",
+      "in_local_storage": true,
+      "comment_btn_label": "5 комментариев",
+      "post_text": "В произвольном метрическом пространстве М открытый шар с меньшим радиусом всегда содержится в открытом шаре с большим радиусом. #общая_топология От Арсения Лефшца",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://adam.math.hhu.de/#/g/alexkontorovich/realanal.. -> до уровня realanalysisgame\n2. https://github.com/nlohrer/proof-game-pumping-lemma -> до уровня LeanBasics (L15_rcases.lean)\n3. https://adam.math.hhu.de/#/g/andrewpringle/lean-serve.. -> до уровня lean-server-vector-calculus-game\n— и тогда станет ясно.\n#выкупается_связкой #realanalysisgame #proof_game_pumping_lemma #lean_server_vector_calculus_game\nПоказать ещё\n42 минуты назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_939",
+      "in_local_storage": true,
+      "comment_btn_label": "14 комментариев",
+      "post_text": "В продолжение предыдущей темы ... Итак, пусть у нас снова имеется ассоциативное, коммутативное кольцо k = ( K, +, * ) с нулем 0 и единицей 1. Пусть f - формальный степенной ряд над k. Тогда : (1) Ряд a_0 + a_1*f + a_2*f^2 + a_3*f^3 + ... ... сходится тогда и только тогда, когда предел последовательности степеней f равен нулю. (2) Последовательность степеней f сходится к нулю тогда и только тогда, когда f - есть некоторая положительная степень буквы. От Александра Коновалова",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://adam.math.hhu.de/#/g/alexkontorovich/realanal.. -> до уровня realanalysisgame\n2. https://adam.math.hhu.de/#/g/k88-b/numbertheorygame -> до уровня numbertheorygame\n3. https://adam.math.hhu.de/#/g/trequetrum/lean4game-logic -> до уровня lean4game-logic\n— и тогда станет ясно.\n#выкупается_связкой #realanalysisgame #numbertheorygame #lean4game_logic\nПоказать ещё\n42 минуты назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_929",
+      "in_local_storage": true,
+      "comment_btn_label": "8 комментариев",
+      "post_text": "Пусть k = ( K, +, * ) - ассоциативное и коммутативное кольцо с единицей ( 0 - нуль в k, 1 - единица в k ). Пусть s - буква над k, тогда предел s^n при n стремящимся к бесконечности равен нулю. Значит если f произвольный элемент k[­[s]], то предел f^n при n стремящимся к бесконечности тоже равен нулю. От Александра Коновалова",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://adam.math.hhu.de/#/g/alexkontorovich/realanal.. -> до уровня realanalysisgame\n2. https://adam.math.hhu.de/#/g/emilyriehl/verbosereintr.. -> до уровня verbosereintroductiontoproofs\n3. https://adam.math.hhu.de/#/g/andrewpringle/lean-serve.. -> до уровня lean-server-vector-calculus-game\n— и тогда станет ясно.\n#выкупается_связкой #realanalysisgame #verbosereintroductiontoproofs #lean_server_vector_calculus_game\nПоказать ещё\n41 минуту назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_904",
+      "in_local_storage": true,
+      "comment_btn_label": "15 комментариев",
+      "post_text": "Если существуют непрерывные биективные f : X -> Y и g : Y -> X, где (Х и Y подмножества R), то Х гомеоморфно Y. От Тимура Мударисова",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nТебе надо пройти https://adam.math.hhu.de/#/g/hhu-adam/robo до robo — и тогда станет ясно.\n#выкупается_игрой #robo\n41 минуту назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_899",
+      "in_local_storage": true,
+      "comment_btn_label": "3 комментария",
+      "post_text": "Если I — собственный идеал в кольце многочленов от n переменных K, то алгебраическое множество V(I), опрелеляемое этим идеалом, может быть пусто.От Арсения Лефшца",
+      "our_comments_count": 0,
+      "our_comments": []
+    },
+    {
+      "vk_id": "-137428927_882",
+      "in_local_storage": true,
+      "comment_btn_label": "4 комментария",
+      "post_text": "1)Локально тривиальное расслоение со слоем окружность является главным U(1)-расслоением. 2) В частности, если расслоение со слоем окружность допускает сечение, оно тривиально. 3)Ладно, может к этим утверждениям и есть какие-то хитрые контрпримеры, но в маленькой размерности факт 2 верен. От Васи Рогова",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nБаза: отсутствует в играх + надо, чтобы авторы разработали Lean настолько, чтобы туда вошёл мат. аппарат: «FiberBundle, PrincipalBundle, Circle». Они уже пытаются: https://github.com/leanprover-community/sphere-eversion, https://github.com/leanprover-community/mathlib4.\n#ждем_mathlib #рофл #многообразия_и_ли #sphere_eversion #mathlib4\nПоказать ещё\n41 минуту назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_877",
+      "in_local_storage": true,
+      "comment_btn_label": "11 комментариев",
+      "post_text": "Над любым банаховым пространством существует нетривиальный ограниченный линейный функционал. От Пучка Небоскрёба",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://adam.math.hhu.de/#/g/zrtmrh/linearalgebragame -> до уровня linearalgebragame\n2. https://adam.math.hhu.de/#/g/andrewpringle/lean-serve.. -> до уровня lean-server-vector-calculus-game\n3. https://adam.math.hhu.de/#/g/tachyonicbytes/lean4quan.. -> до уровня lean4quantum-game\n— и тогда станет ясно.\n#выкупается_связкой #linearalgebragame #lean_server_vector_calculus_game #lean4quantum_game\nПоказать ещё\n41 минуту назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_868",
+      "in_local_storage": true,
+      "comment_btn_label": "7 комментариев",
+      "post_text": "Кривизна определяет метрику (т.е. росток тензора кривизны — полный локальный метрический инвариант). В частности, если вы знаете гауссову кривизну везде на поверхности, то вы сможете восстановить метрику. #дифференциальная_геометрия От DELETED",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://adam.math.hhu.de/#/g/andrewpringle/lean-serve.. -> до уровня lean-server-vector-calculus-game\n2. https://github.com/nlohrer/proof-game-pumping-lemma -> до уровня LeanBasics (L15_rcases.lean)\n3. https://adam.math.hhu.de/#/g/tachyonicbytes/lean4quan.. -> до уровня lean4quantum-game\n— и тогда станет ясно.\n#выкупается_связкой #lean_server_vector_calculus_game #proof_game_pumping_lemma #lean4quantum_game\nПоказать ещё\n41 минуту назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_859",
+      "in_local_storage": true,
+      "comment_btn_label": "9 комментариев",
+      "post_text": "Вектор X =(X_1, ... ,X_n) имеет многомерное нормальное распределение <=> его компоненты X_i имеют одномерное нормальное распределение. От Макса Кардана",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://github.com/kvanvels/TG4 -> до уровня ImageWorld (L02_image_union.lean)\n2. https://adam.math.hhu.de/#/g/emilyriehl/reintroductio.. -> до уровня reintroductiontoproofs\n3. https://github.com/AamindMandragora/lean4game -> до уровня ReflectionWorld (L12_AbelianSubgroupsAreNormal.lean)\n— и тогда станет ясно.\n#выкупается_связкой #рофл #коммутативная_алгебра #tg4 #reintroductiontoproofs #lean4game\nПоказать ещё\n41 минуту назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_858",
+      "in_local_storage": true,
+      "comment_btn_label": "5 комментариев",
+      "post_text": "Если два многообразия гомотопически эквивалентны, то и конфигурационные пространства пар точек на них тоже гомотопически эквивалентны. От DELETED",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nБаза: отсутствует в играх + надо, чтобы авторы разработали Lean настолько, чтобы туда вошёл мат. аппарат: «HomotopyEquiv, ConfigurationSpace». Они уже пытаются: https://github.com/leanprover-community/sphere-eversion, https://github.com/emilyriehl/infinity-cosmos, https://github.com/flo-van-doorn/spectral, 1Lab.\n#ждем_mathlib #рофл #алгебраическая_топология #sphere_eversion #infinity_cosmos #spectral #1lab\nПоказать ещё\n40 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_853",
+      "in_local_storage": true,
+      "comment_btn_label": "4 комментария",
+      "post_text": "Конечные группы изоморфны тогда и только тогда, когда изоморфны их целочисленные групповые кольца. От Николая Коновалова",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nТебе надо пройти https://github.com/AamindMandragora/lean4game до GroupWorld (L01_OneEqualsOne.lean) — и тогда станет ясно.\n#выкупается_игрой #lean4game\n40 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_844",
+      "in_local_storage": true,
+      "comment_btn_label": "7 комментариев",
+      "post_text": "Задача минимизации интеграла Дирихле \\iint |grad u|^2 dx dy в области G в R^2 для функций, удовлетворяющих граничному условию, эквивалентна задаче Дирихле для уравнения Лапласа в этой области [с тем же граничным условием]. #анализ, #дифференциальные_уравнения_в_частных_производных От Tatiana Serdyukova",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://adam.math.hhu.de/#/g/andrewpringle/lean-serve.. -> до уровня lean-server-vector-calculus-game\n2. https://github.com/nlohrer/proof-game-pumping-lemma -> до уровня LeanBasics (L15_rcases.lean)\n3. https://adam.math.hhu.de/#/g/tachyonicbytes/lean4quan.. -> до уровня lean4quantum-game\n— и тогда станет ясно.\n#выкупается_связкой #lean_server_vector_calculus_game #proof_game_pumping_lemma #lean4quantum_game\nПоказать ещё\n40 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_843",
+      "in_local_storage": true,
+      "comment_btn_label": "1 комментарий",
+      "post_text": "Для любого равномерно эллиптического дифференциального оператора второго порядка в [ограниченной] области в R^n справедлив принцип экстремума #анализ, #дифференциальные_уравнения_в_частных_производныхОт Tatiana Serdyukova",
+      "our_comments_count": 0,
+      "our_comments": []
+    },
+    {
+      "vk_id": "-137428927_835",
+      "in_local_storage": true,
+      "comment_btn_label": "6 комментариев",
+      "post_text": "В любой конкретной категории выполняется аналог теоремы Кантора-Бернштейна, в частности, в категории групп. От Глеба Терентюка",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://github.com/kvanvels/TG4 -> до уровня ImageWorld (L02_image_union.lean)\n2. https://adam.math.hhu.de/#/g/emilyriehl/reintroductio.. -> до уровня reintroductiontoproofs\n3. https://github.com/ImperialCollegeLondon/formalising-.. -> до уровня Section21galoisTheory (Sheet6.lean)\n— и тогда станет ясно.\n#выкупается_связкой #рофл #алгебраическая_топология #tg4 #reintroductiontoproofs #formalising_mathematics_2024\nПоказать ещё\n40 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_834",
+      "in_local_storage": true,
+      "comment_btn_label": "3 комментария",
+      "post_text": "Существует комплексный грассманиан отличный от проективного пространства являющийся торическим многообразием. От DELETED",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nБаза: отсутствует в играх + надо, чтобы авторы разработали Lean настолько, чтобы туда вошёл мат. аппарат: «Grassmannian, IsToricVariety». Они уже пытаются: https://github.com/ImperialCollegeLondon/FLT, https://github.com/leanprover-community/lean-liquid.\n#ждем_mathlib #теорема #алгебраическая_геометрия #flt #lean_liquid\nПоказать ещё\n39 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_817",
+      "in_local_storage": true,
+      "comment_btn_label": "6 комментариев",
+      "post_text": "Об одном эллиптическом пучке, и теореме Бертини рассмотрим эллиптическую поверхность y^2 = x^3 + a(t) x, а(t) — полином (можно еще добавить b(t), но это ничего не меняет) в характеристике два все слои этой поверхности особые (!), (каждый из них — эллиптическая кривая с двумя особыми точками, что не бывает в характеристике 0), но при этом сама поверхность S неособа, кроме конечного числа точек, (распологающихся над дискриминантом a) Это дает контпример к теореме Бертини (!). (Но есть более слабый вариант теоремы Бертини, который верен и в положительной характеристике — когда линейная система состоит из очень обильных дивизоров) #алгебраическая_геометрия От Максима Лейенсона",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nБаза: отсутствует в играх + надо, чтобы авторы разработали Lean настолько, чтобы туда вошёл мат. аппарат: «EllipticSurface, Scheme». Они уже пытаются: https://github.com/ImperialCollegeLondon/FLT, https://github.com/leanprover-community/lean-liquid.\n#ждем_mathlib #теорема #алгебраическая_геометрия #flt #lean_liquid\nПоказать ещё\n39 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_814",
+      "in_local_storage": true,
+      "comment_btn_label": "8 комментариев",
+      "post_text": "Если A и B - коммутативные кольца с единицей, и их кольца многочленов изоморфны, то A и B изоморфны. #коммутативная_алгебра, #алгебраическая_геометрия От Игоря Харина",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://adam.math.hhu.de/#/g/hhu-adam/robo -> до уровня robo\n2. https://github.com/nlohrer/proof-game-pumping-lemma -> до уровня LeanBasics (L15_rcases.lean)\n3. https://github.com/ImperialCollegeLondon/formalising-.. -> до уровня Section21galoisTheory (Sheet6.lean)\n— и тогда станет ясно.\n#выкупается_связкой #robo #proof_game_pumping_lemma #formalising_mathematics_2024\nПоказать ещё\n39 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_811",
+      "in_local_storage": true,
+      "comment_btn_label": "3 комментария",
+      "post_text": "Если K — (хаусдорфово) топологическое поле, плотное в хаусдорфовом топологическом кольце L, то и L поле. В частности, пополнение топологического поля всегда является полем. От Степана Нестерова",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://adam.math.hhu.de/#/g/emilyriehl/reintroductio.. -> до уровня reintroductiontoproofs\n2. https://github.com/Mezzovilla/proofquest -> до уровня toy_example (Basic.lean)\n3. https://adam.math.hhu.de/#/g/githubavailable/programv.. -> до уровня programverificationgame\n— и тогда станет ясно.\n#выкупается_связкой #рофл #коммутативная_алгебра #reintroductiontoproofs #proofquest #programverificationgame\nПоказать ещё\n39 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_791",
+      "in_local_storage": true,
+      "comment_btn_label": "1 комментарий",
+      "post_text": "Конечнолистное накрытие CW-комплексов, дающее изоморфизм на целочисленных гомологиях — эквивалентность. #топология От Денис Терёшкин",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nБаза: отсутствует в играх + надо, чтобы авторы разработали Lean настолько, чтобы туда вошёл мат. аппарат: «CWComplex, IsFiniteCovering, SingularHomology». Они уже пытаются: https://github.com/leanprover-community/sphere-eversion, https://github.com/emilyriehl/infinity-cosmos, https://github.com/flo-van-doorn/spectral, 1Lab.\n#ждем_mathlib #рофл #алгебраическая_топология #sphere_eversion #infinity_cosmos #spectral #1lab\nПоказать ещё\n39 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_781",
+      "in_local_storage": true,
+      "comment_btn_label": "1 комментарий",
+      "post_text": "естественное отображение группы в её пронильпотентное пополнение — изоморфизм на факторах по членам нижнего центрального ряда #теория_групп От Денис Терёшкин",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nТебе надо пройти https://github.com/AamindMandragora/lean4game до GroupWorld (L01_OneEqualsOne.lean) — и тогда станет ясно.\n#выкупается_игрой #lean4game\n39 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_778",
+      "in_local_storage": true,
+      "comment_btn_label": "1 комментарий",
+      "post_text": "Преобразование Ли-Беклунда сохраняет порядок однокомпонентной одномерной пуассоновой структуры. #геометрия От တ တ",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nБаза: отсутствует в играх + надо, чтобы авторы разработали Lean настолько, чтобы туда вошёл мат. аппарат: «PoissonStructure1D, JetBundle». Они уже пытаются: https://github.com/HEPLean/PhysLean.\n#ждем_mathlib #теорема #анализ_и_вероятность #physlean\nПоказать ещё\n39 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_776",
+      "in_local_storage": true,
+      "comment_btn_label": "3 комментария",
+      "post_text": "Всякая связная компактная группа Ли единственным образом отождествляется с \\R-точками связной алгебраической группы над \\R. #алгебраические_группы От Богдана Завьялова",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nБаза: отсутствует в играх + надо, чтобы авторы разработали Lean настолько, чтобы туда вошёл мат. аппарат: «LieGroup, LinearAlgebraicGroup». Они уже пытаются: https://github.com/leanprover-community/sphere-eversion, https://github.com/leanprover-community/mathlib4.\n#ждем_mathlib #теорема #многообразия_и_ли #sphere_eversion #mathlib4\nПоказать ещё\n39 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_753",
+      "in_local_storage": true,
+      "comment_btn_label": "1 комментарий",
+      "post_text": "Пусть X —- тотальное пространство голоморфного локально тривиального расслоения над гладким (комплексным) проективным многообразием, слой которого тоже гладкое проективное многообразие. Тогда и X —- гладкое проективное многообразие. #комплексная_геометрия От Васи Рогова",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nБаза: отсутствует в играх + надо, чтобы авторы разработали Lean настолько, чтобы туда вошёл мат. аппарат: «ComplexManifold, HolomorphicBundle, IsStein». Они уже пытаются: https://github.com/leanprover-community/sphere-eversion, https://github.com/leanprover-community/mathlib4.\n#ждем_mathlib #рофл #многообразия_и_ли #sphere_eversion #mathlib4\nПоказать ещё\n38 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_743",
+      "in_local_storage": true,
+      "comment_btn_label": "7 комментариев",
+      "post_text": "Категория компактных метрических пространств, конечно же, не является малой #дескриптивная_теория_множеств От Васи Рогова",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://github.com/Mezzovilla/proofquest -> до уровня toy_example (Basic.lean)\n2. https://github.com/ImperialCollegeLondon/formalising-.. -> до уровня Section21galoisTheory (Sheet6.lean)\n3. https://github.com/kvanvels/TG4 -> до уровня ImageWorld (L02_image_union.lean)\n— и тогда станет ясно.\n#выкупается_связкой #теорема #теория_категорий #proofquest #formalising_mathematics_2024 #tg4\nПоказать ещё\n38 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_742",
+      "in_local_storage": true,
+      "comment_btn_label": "3 комментария",
+      "post_text": "Любой многогранник в R^n комбинаторно эквивалентен многограннику с вершинами в узлах решетки.От DELETED",
+      "our_comments_count": 0,
+      "our_comments": []
+    },
+    {
+      "vk_id": "-137428927_723",
+      "in_local_storage": true,
+      "comment_btn_label": "2 комментария",
+      "post_text": "Всякое параллелизуемое (то есть с тривиальным касательным расслоением) гладкое многообразие допускает структуру группы Ли на нём.От Алексея Аренаки",
+      "our_comments_count": 0,
+      "our_comments": []
+    },
+    {
+      "vk_id": "-137428927_722",
+      "in_local_storage": true,
+      "comment_btn_label": "8 комментариев",
+      "post_text": "На (замкнутой) римановой поверхности есть непостоянная мероморфная функция с критическими значениями только в {0, 1, \\infty} От DELETED",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nБаза: отсутствует в играх + надо, чтобы авторы разработали Lean настолько, чтобы туда вошёл мат. аппарат: «CompactRiemannSurface, MeromorphicMap». Они уже пытаются: https://github.com/ImperialCollegeLondon/FLT, https://github.com/leanprover-community/lean-liquid.\n#ждем_mathlib #теорема #алгебраическая_геометрия #flt #lean_liquid\nПоказать ещё\n38 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_700",
+      "in_local_storage": true,
+      "comment_btn_label": "7 комментариев",
+      "post_text": "Пусть A — линейный ограниченный оператор, действующий из гильбертова пространства U в гильбертовo пространствo V. Пусть образ R(A) оператора A замкнут и не совпадает со всем пространством V. Тогда оператор A является компактным. #функциональный_анализ От Tatiana Serdyukova",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://adam.math.hhu.de/#/g/zrtmrh/linearalgebragame -> до уровня linearalgebragame\n2. https://adam.math.hhu.de/#/g/alexkontorovich/realanal.. -> до уровня realanalysisgame\n3. https://github.com/matematiflo/HeidelbergLeanGame -> до уровня PrimeImpliesIrreducible (LV06_FinalBoss.lean)\n— и тогда станет ясно.\n#выкупается_связкой #linearalgebragame #realanalysisgame #heidelbergleangame\nПоказать ещё\n38 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_664",
+      "in_local_storage": true,
+      "comment_btn_label": "10 комментариев",
+      "post_text": "Линейная проекция двумерного симплекса на одну из его граней - локально тривиальное расслоение. #алгебраическая_топология От တ တ",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nБаза: отсутствует в играх + надо, чтобы авторы разработали Lean настолько, чтобы туда вошёл мат. аппарат: «Simplex, IsLocallyTrivialFibration». Они уже пытаются: https://github.com/leanprover-community/sphere-eversion, https://github.com/emilyriehl/infinity-cosmos, https://github.com/flo-van-doorn/spectral, 1Lab.\n#ждем_mathlib #рофл #алгебраическая_топология #sphere_eversion #infinity_cosmos #spectral #1lab\nПоказать ещё\n38 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_663",
+      "in_local_storage": true,
+      "comment_btn_label": "1 комментарий",
+      "post_text": "Для любой слабой гомотопической эквивалентности X->Y существует слабая гомотопическая эквивалентность Y->X #алгебраическая_топология От တ တ",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://github.com/kvanvels/TG4 -> до уровня ImageWorld (L02_image_union.lean)\n2. https://github.com/timothy-all/FTAGame -> до уровня RingWorld (L16_test.lean)\n3. https://github.com/ImperialCollegeLondon/formalising-.. -> до уровня Section21galoisTheory (Sheet6.lean)\n— и тогда станет ясно.\n#выкупается_связкой #рофл #теория_категорий #tg4 #ftagame #formalising_mathematics_2024\nПоказать ещё\n38 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_649",
+      "in_local_storage": true,
+      "comment_btn_label": "13 комментариев",
+      "post_text": "вот, кстати, по мотивам записи Рината. Вот мой старый [студенческий вопрос]: почему бы для поля Q(sqrt(5)) вместо кольца целых не рассматривать Z[sqrt(5)]? многие вычисления проще, а в остальном примерно то же самое т.е. зачем именно давать такое нетривиальное определение кольца целых [алгебраических] чисел? Кто какие предложит хорошие варианты ответа? (5 можно заменить на любое другое 1 mod 4) #теория_чиселОт Максима Лейенсона",
+      "our_comments_count": 0,
+      "our_comments": []
+    },
+    {
+      "vk_id": "-137428927_645",
+      "in_local_storage": true,
+      "comment_btn_label": "7 комментариев",
+      "post_text": "множество рекурсивно перечислимых множеств совпадает с множеством образов всюду определённых вычислимых отображений От Григория Степанова",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nТебе надо пройти https://adam.math.hhu.de/#/g/hhu-adam/robo до robo — и тогда станет ясно.\n#выкупается_игрой #robo\n37 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_604",
+      "in_local_storage": true,
+      "comment_btn_label": "4 комментария",
+      "post_text": "Предупреждение: этот пост содержит (ложный) контрпример из общей топологии. Существует такое топологическое пространство X, что X \\times X гомеоморфно \\R^3 (по-моему, очень красивая задача вообще) #общая_топология От Васи Рогова",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://adam.math.hhu.de/#/g/githubavailable/programv.. -> до уровня programverificationgame\n2. https://github.com/Chr0mium24/math-atlas-lean -> до уровня SpectralWorld (L01_Orthogonal.lean)\n3. https://adam.math.hhu.de/#/g/emilyriehl/verbosereintr.. -> до уровня verbosereintroductiontoproofs\n— и тогда станет ясно.\n#выкупается_связкой #рофл #коммутативная_алгебра #programverificationgame #math_atlas_lean #verbosereintroductiontoproofs\nПоказать ещё\n37 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_575",
+      "in_local_storage": true,
+      "comment_btn_label": "16 комментариев",
+      "post_text": "Всякая группа является фундаментальной группой Хаусдорфова компактного пространства. От Степана Нестерова",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://github.com/kvanvels/TG4 -> до уровня ImageWorld (L02_image_union.lean)\n2. https://github.com/matematiflo/HeidelbergLeanGame -> до уровня PrimeImpliesIrreducible (LV06_FinalBoss.lean)\n3. https://adam.math.hhu.de/#/g/emilyriehl/reintroductio.. -> до уровня reintroductiontoproofs\n— и тогда станет ясно.\n#выкупается_связкой #теорема #анализ_и_вероятность #tg4 #heidelbergleangame #reintroductiontoproofs\nПоказать ещё\n37 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_511",
+      "in_local_storage": true,
+      "comment_btn_label": "43 комментария",
+      "post_text": "Если линейный оператор определен на [всем] Гильбертовом пространстве, то он ограничен. #функциональный_анализ От Tatiana Serdyukova",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://adam.math.hhu.de/#/g/zrtmrh/linearalgebragame -> до уровня linearalgebragame\n2. https://github.com/nlohrer/proof-game-pumping-lemma -> до уровня LeanBasics (L15_rcases.lean)\n3. https://adam.math.hhu.de/#/g/tachyonicbytes/lean4quan.. -> до уровня lean4quantum-game\n— и тогда станет ясно.\n#выкупается_связкой #linearalgebragame #proof_game_pumping_lemma #lean4quantum_game\nПоказать ещё\n37 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_504",
+      "in_local_storage": true,
+      "comment_btn_label": "9 комментариев",
+      "post_text": "Всякое голоморфное отображение между гиперкэлеровыми многообразиями однозначно определяется своим действием на вторых когомологиях. #комплексная_геометрия От Васи Рогова",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nБаза: отсутствует в играх + надо, чтобы авторы разработали Lean настолько, чтобы туда вошёл мат. аппарат: «HyperkahlerManifold, SingularCohomology». Они уже пытаются: https://github.com/leanprover-community/sphere-eversion, https://github.com/leanprover-community/mathlib4.\n#ждем_mathlib #рофл #многообразия_и_ли #sphere_eversion #mathlib4\nПоказать ещё\n37 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_493",
+      "in_local_storage": true,
+      "comment_btn_label": "10 комментариев",
+      "post_text": "Пусть X —- комплексное проективное многообразие, а Y — гиперповерхность в X, класс которой очень обилен. Тогда вложение Y в X индуцирует вложение на группах Пикара. #алгебраическая_геометрия От Васи Рогова",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nБаза: отсутствует в играх + надо, чтобы авторы разработали Lean настолько, чтобы туда вошёл мат. аппарат: «ComplexProjectiveVariety, IsVeryAmple, SingularHomology». Они уже пытаются: https://github.com/ImperialCollegeLondon/FLT, https://github.com/leanprover-community/lean-liquid.\n#ждем_mathlib #теорема #алгебраическая_геометрия #flt #lean_liquid\nПоказать ещё\n37 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_475",
+      "in_local_storage": true,
+      "comment_btn_label": "1 комментарий",
+      "post_text": "Еще удивительный факт из положительной характеристики. Бывают гладкие проективные многообразия, у которых ромб Ходжа несимметричен относительно главной диагонали. В частности, сильная [де Рамовская] теорема Лефшеца для них не верна (!) #алгебраическая_геометрия От Максима Лейенсона",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nБаза: отсутствует в играх + надо, чтобы авторы разработали Lean настолько, чтобы туда вошёл мат. аппарат: «SmoothProjectiveVariety, HodgeCohomology». Они уже пытаются: https://github.com/ImperialCollegeLondon/FLT, https://github.com/leanprover-community/lean-liquid.\n#ждем_mathlib #теорема #алгебраическая_геометрия #flt #lean_liquid\nПоказать ещё\n36 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_474",
+      "in_local_storage": true,
+      "comment_btn_label": "1 комментарий",
+      "post_text": "Продолжение предыдущей записи: например, у прямой в характеристике p есть неразветвленное (!!) накрытие Галуа с группой Галуа SL_n(F_p), для любого n (Мадхав Нори) #этальная_геометрияОт Максима Лейенсона",
+      "our_comments_count": 0,
+      "our_comments": []
+    },
+    {
+      "vk_id": "-137428927_473",
+      "in_local_storage": true,
+      "comment_btn_label": "1 комментарий",
+      "post_text": "вот для разнообразия, меня удивило очень на втором или третьем курсе: фундаментальная группа прямой над конечным полем не только нетривиальна, но даже сильно больше группы всех [целых] p-адических чисел #этальная_геометрия От Максима Лейенсона",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nБаза: отсутствует в играх + надо, чтобы авторы разработали Lean настолько, чтобы туда вошёл мат. аппарат: «EtaleFundamentalGroup, GaloisField». Они уже пытаются: https://github.com/ImperialCollegeLondon/FLT, https://github.com/leanprover-community/lean-liquid.\n#ждем_mathlib #теорема #алгебраическая_геометрия #flt #lean_liquid\nПоказать ещё\n36 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_428",
+      "in_local_storage": true,
+      "comment_btn_label": "6 комментариев",
+      "post_text": "Пусть M - модуль над нётеревым кольцом R, I - идеал, порождённый элементами (x_1,...,x_n). Также i-ая группа гомологий комплекса Кошуля K(x_1,...,x_n), тензорно умноженного на сам модуль M (а именно, H_i(K(x_1,...,x_n) \\otimes M) тривиальна для i>0. Тогда I-глубина модуля M равна нулю. От တ တ",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://github.com/leanprover-community/mathematics_i.. -> до уровня C08_Hierarchies (S01_Basics.lean)\n2. https://adam.math.hhu.de/#/g/emilyriehl/reintroductio.. -> до уровня reintroductiontoproofs\n3. https://adam.math.hhu.de/#/g/jadabouhawili/knightsand.. -> до уровня knightsandknaves-lean4game\n— и тогда станет ясно.\n#выкупается_связкой #теорема #коммутативная_алгебра #mathematics_in_lean #reintroductiontoproofs #knightsandknaves_lean4game\nПоказать ещё\n15 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_397",
+      "in_local_storage": true,
+      "comment_btn_label": "3 комментария",
+      "post_text": "Тривиальное на гомологиях и гомотопических группах отображение CW-комплексов гомотопно постоянному. От Денис Терёшкин",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nБаза: отсутствует в играх + надо, чтобы авторы разработали Lean настолько, чтобы туда вошёл мат. аппарат: «CWComplex, IsNullHomotopic, SingularHomology». Они уже пытаются: https://github.com/leanprover-community/sphere-eversion, https://github.com/emilyriehl/infinity-cosmos, https://github.com/flo-van-doorn/spectral, 1Lab.\n#ждем_mathlib #рофл #алгебраическая_топология #sphere_eversion #infinity_cosmos #spectral #1lab\nПоказать ещё\n15 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_392",
+      "in_local_storage": true,
+      "comment_btn_label": "7 комментариев",
+      "post_text": "Формула dim(V_1+V_2)=dim(V_1)+dim(V_2)-dim(V_1V_2) обобщается на n-мерные пространства, как формула включений-исключенийОт Арсения Лефшца",
+      "our_comments_count": 0,
+      "our_comments": []
+    },
+    {
+      "vk_id": "-137428927_372",
+      "in_local_storage": true,
+      "comment_btn_label": "4 комментария",
+      "post_text": "Если два гладких четырехмерных многообразия гомеоморфны и допускают комплексную структуру, то они диффеоморфны. От Васи Рогова",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nБаза: отсутствует в играх + надо, чтобы авторы разработали Lean настолько, чтобы туда вошёл мат. аппарат: «SmoothManifoldWithCorners, ComplexStructure, Diffeomorph». Они уже пытаются: https://github.com/leanprover-community/sphere-eversion, https://github.com/leanprover-community/mathlib4.\n#ждем_mathlib #рофл #многообразия_и_ли #sphere_eversion #mathlib4\nПоказать ещё\n14 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_361",
+      "in_local_storage": true,
+      "comment_btn_label": "4 комментария",
+      "post_text": "Множество действительных чисел можно разбить в более чем континуальное семейство попарно непересекающихся подмножеств. От Васи Рогова",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nТебе надо пройти https://adam.math.hhu.de/#/g/hhu-adam/robo до robo — и тогда станет ясно.\n#выкупается_игрой #robo\n14 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_336",
+      "in_local_storage": true,
+      "comment_btn_label": "9 комментариев",
+      "post_text": "Если ограниченное открытое множество на вещественной прямой G есть сумма конечного или счетного числа открытых множеств (sum Gk), то мера G = мера (sum Gk)От Славы Кривороля",
+      "our_comments_count": 0,
+      "our_comments": []
+    },
+    {
+      "vk_id": "-137428927_325",
+      "in_local_storage": true,
+      "comment_btn_label": "14 комментариев",
+      "post_text": "Всякое сжимающее отображение метрического пространства в себя имеет неподвижную точку, причем только однуОт Антона Загривина",
+      "our_comments_count": 0,
+      "our_comments": []
+    },
+    {
+      "vk_id": "-137428927_318",
+      "in_local_storage": true,
+      "comment_btn_label": "5 комментариев",
+      "post_text": "Пусть G — компакт в R^n. Тогда W_2^1(G) вкладывается в C(G) с соответствующей оценкой нормы: || f ||_{C(G)} <= M || f ||_{W_2^1(G)}, где константа M > 0 не зависит от конкретного элемента f из W_2^1(G). От Tatiana Serdyukova",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://adam.math.hhu.de/#/g/zrtmrh/linearalgebragame -> до уровня linearalgebragame\n2. https://adam.math.hhu.de/#/g/alexkontorovich/realanal.. -> до уровня realanalysisgame\n3. https://adam.math.hhu.de/#/g/k88-b/numbertheorygame -> до уровня numbertheorygame\n— и тогда станет ясно.\n#выкупается_связкой #linearalgebragame #realanalysisgame #numbertheorygame\nПоказать ещё\n14 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_293",
+      "in_local_storage": true,
+      "comment_btn_label": "11 комментариев",
+      "post_text": "Всякий бесконечный гиперграф с конечной четной степенью любой вершины, можно представить в виде объединения непересекающихся простых циклов От Арсения Лефшца",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://github.com/Mezzovilla/proofquest -> до уровня toy_example (Basic.lean)\n2. https://github.com/matematiflo/HeidelbergLeanGame -> до уровня PrimeImpliesIrreducible (LV06_FinalBoss.lean)\n3. https://github.com/kvanvels/TG4 -> до уровня ImageWorld (L02_image_union.lean)\n— и тогда станет ясно.\n#выкупается_связкой #теорема #теория_категорий #proofquest #heidelbergleangame #tg4\nПоказать ещё\n14 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_288",
+      "in_local_storage": true,
+      "comment_btn_label": "4 комментария",
+      "post_text": "Если в двойственной категории К_ор есть терминальный объект и произведение любой пары объектов, то в категории К (двойственной первой) есть произведение любых конечных семейств объектов От Арсения Лефшца",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://github.com/ImperialCollegeLondon/formalising-.. -> до уровня Section21galoisTheory (Sheet6.lean)\n2. https://github.com/kvanvels/TG4 -> до уровня ImageWorld (L02_image_union.lean)\n3. https://adam.math.hhu.de/#/g/emilyriehl/reintroductio.. -> до уровня reintroductiontoproofs\n— и тогда станет ясно.\n#выкупается_связкой #теорема #алгебраическая_топология #formalising_mathematics_2024 #tg4 #reintroductiontoproofs\nПоказать ещё\n14 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_287",
+      "in_local_storage": true,
+      "comment_btn_label": "1 комментарий",
+      "post_text": "Существует такое подлежащее симплициальное множество симплициальной группы, которое не является комплексом Кана От Арсения Лефшца",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://github.com/kvanvels/TG4 -> до уровня ImageWorld (L02_image_union.lean)\n2. https://github.com/timothy-all/FTAGame -> до уровня RingWorld (L16_test.lean)\n3. https://github.com/Mezzovilla/proofquest -> до уровня toy_example (Basic.lean)\n— и тогда станет ясно.\n#выкупается_связкой #рофл #алгебраическая_топология #tg4 #ftagame #proofquest\nПоказать ещё\n14 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_286",
+      "in_local_storage": true,
+      "comment_btn_label": "1 комментарий",
+      "post_text": "Симплициальное множество X является комплексом Кана тогда и только тогда, когда для любого набора (x_0, . . . , x_k, . . . , x_n), состоящего из (n-1)-симплексов в Y, такого, что (d_i)(y_j) = (d_j-1)(y_i), существует n-симплекс y такой, что (d_i)y = y_i.От Арсения Лефшца",
+      "our_comments_count": 0,
+      "our_comments": []
+    },
+    {
+      "vk_id": "-137428927_278",
+      "in_local_storage": true,
+      "comment_btn_label": "4 комментария",
+      "post_text": "Для того чтобы топологическое пространство было компактным, необходимо и достаточно, чтобы любая последовательность его элементов имела хотя бы одну точку сгущения. От Макса Кардана",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nТебе надо пройти https://github.com/ImperialCollegeLondon/formalising-.. до Section12Filters (Sheet1.lean) — и тогда станет ясно.\n#выкупается_игрой #formalising_mathematics_2024\nПоказать ещё\n13 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_252",
+      "in_local_storage": true,
+      "comment_btn_label": "9 комментариев",
+      "post_text": "Подпространство компакта компактно в индуцированной топологии, если и только если оно замкнуто. От Степана Нестерова",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://adam.math.hhu.de/#/g/alexkontorovich/realanal.. -> до уровня realanalysisgame\n2. https://adam.math.hhu.de/#/g/djvelleman/stg4 -> до уровня stg4\n3. https://adam.math.hhu.de/#/g/jadabouhawili/knightsand.. -> до уровня knightsandknaves-lean4game\n— и тогда станет ясно.\n#выкупается_связкой #realanalysisgame #stg4 #knightsandknaves_lean4game\nПоказать ещё\n13 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_239",
+      "in_local_storage": true,
+      "comment_btn_label": "2 комментария",
+      "post_text": "Пусть G — группа, K, K1, K2, ... ,Km, где m элемент N, последовательность нормальных подгрупп в G таких, что Km ⊆ ... ⊆ K1 ⊆ K, тогда фактор-группа фактор-групп (G/Ki) / (K/Ki), где i - произвольный индекс элемента последовательности, изоморфна фактор-группе G/K. Второе — (... (((G/Km) / (K/Km)) / ((G/Km-1) / (K/Km-1))) / ... / (...(G/K1) / (K / K1)...)...) — фактор-группа.От Арсения Лефшца",
+      "our_comments_count": 0,
+      "our_comments": []
+    },
+    {
+      "vk_id": "-137428927_222",
+      "in_local_storage": true,
+      "comment_btn_label": "4 комментария",
+      "post_text": "Если функция бесконечно дифференцируема в некоторой точке, то она непрерывна в её окрестности. От Oleksandr Kulkov",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://adam.math.hhu.de/#/g/alexkontorovich/realanal.. -> до уровня realanalysisgame\n2. https://github.com/nlohrer/proof-game-pumping-lemma -> до уровня LeanBasics (L15_rcases.lean)\n3. https://adam.math.hhu.de/#/g/tachyonicbytes/lean4quan.. -> до уровня lean4quantum-game\n— и тогда станет ясно.\n#выкупается_связкой #realanalysisgame #proof_game_pumping_lemma #lean4quantum_game\nПоказать ещё\n13 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_218",
+      "in_local_storage": true,
+      "comment_btn_label": "5 комментариев",
+      "post_text": "Пусть H нормальная подгруппа в группе G, а К нормальная подгруппа в Н. Тогда К нормальная подгруппа в G. От Васи Рогова",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nТебе надо пройти https://github.com/AamindMandragora/lean4game до ReflectionWorld (L11_NormalSubgroup.lean) — и тогда станет ясно.\n#выкупается_игрой #lean4game\n13 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_212",
+      "in_local_storage": true,
+      "comment_btn_label": "2 комментария",
+      "post_text": "Если у двух топологических пространств X и Y, \\pi_n(X) изоморфна \\pi_n(Y) и H_n(X) изоморфна H_n(Y) при любых n, то пространства X и Y гомотопически эквивалентны. От တ တ",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nБаза: отсутствует в играх + надо, чтобы авторы разработали Lean настолько, чтобы туда вошёл мат. аппарат: «HomotopyGroup, SingularHomology, HomotopyEquiv». Они уже пытаются: https://github.com/leanprover-community/sphere-eversion, https://github.com/emilyriehl/infinity-cosmos, https://github.com/flo-van-doorn/spectral, 1Lab.\n#ждем_mathlib #рофл #алгебраическая_топология #sphere_eversion #infinity_cosmos #spectral #1lab\nПоказать ещё\n13 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_208",
+      "in_local_storage": true,
+      "comment_btn_label": "1 комментарий",
+      "post_text": "Пусть L - нормальное расширение поля K, M - нормальное расширение поля L, тогда M нормальное расширение поля K. От တ တ",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nТебе надо пройти https://github.com/ImperialCollegeLondon/formalising-.. до Section21galoisTheory (Sheet6.lean) — и тогда станет ясно.\n#выкупается_игрой #formalising_mathematics_2024\nПоказать ещё\n13 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_204",
+      "in_local_storage": true,
+      "comment_btn_label": "3 комментария",
+      "post_text": "Всякое компактное комплексное многообразие вкладывается в \\CP^N для достаточно большого N. Всякое не компактное комплексное многообразие вкладывается в \\C^N для достаточно большого N.От Васи Рогова",
+      "our_comments_count": 0,
+      "our_comments": []
+    },
+    {
+      "vk_id": "-137428927_203",
+      "in_local_storage": true,
+      "comment_btn_label": "1 комментарий",
+      "post_text": "Любой метрический компакт можно непрерывно вложить в n-мерный гиперкуб для достаточно большого n. От Степана Нестерова",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://adam.math.hhu.de/#/g/alexkontorovich/realanal.. -> до уровня realanalysisgame\n2. https://github.com/nlohrer/proof-game-pumping-lemma -> до уровня LeanBasics (L15_rcases.lean)\n3. https://adam.math.hhu.de/#/g/andrewpringle/lean-serve.. -> до уровня lean-server-vector-calculus-game\n— и тогда станет ясно.\n#выкупается_связкой #realanalysisgame #proof_game_pumping_lemma #lean_server_vector_calculus_game\nПоказать ещё\n12 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_187",
+      "in_local_storage": true,
+      "comment_btn_label": "5 комментариев",
+      "post_text": "По Дедекинду в полной семантике второго порядка арифметика Пеано с аксиомой индукции второго порядка — категорична. То есть, все модели этой теории изоморфны. Если записать континуум гипотезу на языке арифметики Пеано второго порядка, то она либо истинна во всех предложениях арифметики второго порядка, либо ложна. В силу неразрешимости гипотезы возможны оба варианта. Однако, если построить мета-метатеорию арифметики, на базе двух арифметик второго порядка с ложной и истиной гипотезами, то при сравнении двух метатеорий и их изоморфности мы получаем противоречие. Значит, континуум гипотеза либо верна, либо нет. И это доказуемо :D От Арсения Лефшца",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://adam.math.hhu.de/#/g/andrewpringle/lean-serve.. -> до уровня lean-server-vector-calculus-game\n2. https://github.com/nlohrer/proof-game-pumping-lemma -> до уровня LeanBasics (L15_rcases.lean)\n3. https://adam.math.hhu.de/#/g/tachyonicbytes/lean4quan.. -> до уровня lean4quantum-game\n— и тогда станет ясно.\n#выкупается_связкой #lean_server_vector_calculus_game #proof_game_pumping_lemma #lean4quantum_game\nПоказать ещё\n12 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_186",
+      "in_local_storage": true,
+      "comment_btn_label": "1 комментарий",
+      "post_text": "Всякое множество симплициальных циклов образует абелеву группу. Тоже верно и для множества границ симплициальных цепей. Всякая граница является циклом и наоборот. От Арсения Лефшца",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://github.com/kvanvels/TG4 -> до уровня ImageWorld (L02_image_union.lean)\n2. https://github.com/matematiflo/HeidelbergLeanGame -> до уровня PrimeImpliesIrreducible (LV06_FinalBoss.lean)\n3. https://adam.math.hhu.de/#/g/emilyriehl/reintroductio.. -> до уровня reintroductiontoproofs\n— и тогда станет ясно.\n#выкупается_связкой #теорема #теория_категорий #tg4 #heidelbergleangame #reintroductiontoproofs\nПоказать ещё\n12 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_183",
+      "in_local_storage": true,
+      "comment_btn_label": "2 комментария",
+      "post_text": "Легенькая, но занимательная (лже-)теоремка: влияет ли наличие дополнительной информации на независимость событий? Положим X1 и X2 — независимые события, A — некоторое событие ненулевой вероятности. Тогда \"условные события\" X1|A и X2|A — также независимы, т. е. P(X1X2 | A) = P(X1 | A) P(X2 | A). От Макса Кардана",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://adam.math.hhu.de/#/g/emilyriehl/reintroductio.. -> до уровня reintroductiontoproofs\n2. https://github.com/PatrickMassot/GlimpseOfLean -> до уровня Topics (Probability.lean)\n3. https://adam.math.hhu.de/#/g/jadabouhawili/knightsand.. -> до уровня knightsandknaves-lean4game\n— и тогда станет ясно.\n#выкупается_связкой #теорема #коммутативная_алгебра #reintroductiontoproofs #glimpseoflean #knightsandknaves_lean4game\nПоказать ещё\n12 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_175",
+      "in_local_storage": true,
+      "comment_btn_label": "1 комментарий",
+      "post_text": "Пусть B произвольное подмножество евклидова пространства R^n, тогда произвольное сжимающее отображение f:B→R^m можно продолжить до сжимающего отображения g:R^n → R^m От Арсения Лефшца",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://adam.math.hhu.de/#/g/k88-b/numbertheorygame -> до уровня numbertheorygame\n2. https://github.com/nlohrer/proof-game-pumping-lemma -> до уровня LeanBasics (L15_rcases.lean)\n3. https://adam.math.hhu.de/#/g/alexkontorovich/realanal.. -> до уровня realanalysisgame\n— и тогда станет ясно.\n#выкупается_связкой #numbertheorygame #proof_game_pumping_lemma #realanalysisgame\nПоказать ещё\n12 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_174",
+      "in_local_storage": true,
+      "comment_btn_label": "5 комментариев",
+      "post_text": "Любой континуум может быть представлен в виде объединения его собственных подконтинуумовОт Арсения Лефшца",
+      "our_comments_count": 0,
+      "our_comments": []
+    },
+    {
+      "vk_id": "-137428927_163",
+      "in_local_storage": true,
+      "comment_btn_label": "1 комментарий",
+      "post_text": "Если в неограниченном полном по Дедекинду линейно упорядоченном множестве всякое семейство попарно дизъюнктных интервалов не более чем счетно, то такое множество изоморфно вещественной прямой. От Степана Нестерова",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://adam.math.hhu.de/#/g/alexkontorovich/realanal.. -> до уровня realanalysisgame\n2. https://github.com/nlohrer/proof-game-pumping-lemma -> до уровня LeanBasics (L15_rcases.lean)\n3. https://adam.math.hhu.de/#/g/andrewpringle/lean-serve.. -> до уровня lean-server-vector-calculus-game\n— и тогда станет ясно.\n#выкупается_связкой #realanalysisgame #proof_game_pumping_lemma #lean_server_vector_calculus_game\nПоказать ещё\n11 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_153",
+      "in_local_storage": true,
+      "comment_btn_label": "1 комментарий",
+      "post_text": "Пусть G1 и G2 — две конечные группы. Тогда G1 изоморфна G2 тогда и только тогда, когда совпадают их порядки и порядки их элементов соответственно. От Макса Кардана",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nТебе надо пройти https://github.com/AamindMandragora/lean4game до GroupWorld (L01_OneEqualsOne.lean) — и тогда станет ясно.\n#выкупается_игрой #lean4game\n11 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_152",
+      "in_local_storage": true,
+      "comment_btn_label": "4 комментария",
+      "post_text": "Пусть ε - некоторая система подмножеств Ω, где Ω - некоторое пространство элементарных событий . Обозначим через ε' систему подмножеств Ω, состоящую из множеств, входящих в ε, дополнений к ним и конечных или счетных объединений множеств из ε. Положим А0 = ε, А1 = (А0)', А2 = (А1)' и т.д. Тогда при некотором n система An будет являться сигма-алгеброй, порожденной А. От Кирилла Хрыльченко",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://adam.math.hhu.de/#/g/tachyonicbytes/lean4quan.. -> до уровня lean4quantum-game\n2. https://github.com/nlohrer/proof-game-pumping-lemma -> до уровня LeanBasics (L15_rcases.lean)\n3. https://adam.math.hhu.de/#/g/leanprover-community/nng4 -> до уровня LessOrEqual / Level 11\n— и тогда станет ясно.\n#выкупается_связкой #lean4quantum_game #proof_game_pumping_lemma #nng4\nПоказать ещё\n11 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_140",
+      "in_local_storage": true,
+      "comment_btn_label": "6 комментариев",
+      "post_text": "Если уравнение Au=f с положительным оператором A имеет решение, то это решение сообщает функционалу энергии J(u)=(Au,u)-2(u,f) экстремальное значение. И наоборот, элемент гильбертова пространства, реализующий экстремум функционала энергии J(u), удовлетворяет операторному уравнению Au=f. От Фариса Файзуллина",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://adam.math.hhu.de/#/g/zrtmrh/linearalgebragame -> до уровня linearalgebragame\n2. https://adam.math.hhu.de/#/g/tachyonicbytes/lean4quan.. -> до уровня lean4quantum-game\n3. https://adam.math.hhu.de/#/g/andrewpringle/lean-serve.. -> до уровня lean-server-vector-calculus-game\n— и тогда станет ясно.\n#выкупается_связкой #linearalgebragame #lean4quantum_game #lean_server_vector_calculus_game\nПоказать ещё\n11 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_139",
+      "in_local_storage": true,
+      "comment_btn_label": "2 комментария",
+      "post_text": "Если M,N,P — конечнопорождённые модули над нётеровым коммутативным кольцом R, такие что M⊕P изоморфно N⊕P, то M изоморфно N. От Степана Нестерова",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://github.com/Mezzovilla/proofquest -> до уровня toy_example (Basic.lean)\n2. https://adam.math.hhu.de/#/g/githubavailable/programv.. -> до уровня programverificationgame\n3. https://adam.math.hhu.de/#/g/emilyriehl/reintroductio.. -> до уровня reintroductiontoproofs\n— и тогда станет ясно.\n#выкупается_связкой #рофл #коммутативная_алгебра #proofquest #programverificationgame #reintroductiontoproofs\nПоказать ещё\n11 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_122",
+      "in_local_storage": true,
+      "comment_btn_label": "1 комментарий",
+      "post_text": "Если в конечнопорожденной группе существует натуральное N, такое, что для любого элемента g из группы G порядок элемента g равен N, то всякая такая группа конечна. От Арсения Лефшца",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nТебе надо пройти https://github.com/AamindMandragora/lean4game до GroupWorld (L01_OneEqualsOne.lean) — и тогда станет ясно.\n#выкупается_игрой #lean4game\n11 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_116",
+      "in_local_storage": true,
+      "comment_btn_label": "4 комментария",
+      "post_text": "Любая последовательность в компактном топологическом пространстве имеет сходящуюся подпоследовательность.",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nТебе надо пройти https://github.com/ImperialCollegeLondon/formalising-.. до Section12Filters (Sheet1.lean) — и тогда станет ясно.\n#выкупается_игрой #formalising_mathematics_2024\nПоказать ещё\n10 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_115",
+      "in_local_storage": true,
+      "comment_btn_label": "12 комментариев",
+      "post_text": "Произведение двух положительно определённых линейных операторов, действующих в одном линейном пространстве, является положительно определённым оператором.От Макса Кардана",
+      "our_comments_count": 0,
+      "our_comments": []
+    },
+    {
+      "vk_id": "-137428927_114",
+      "in_local_storage": true,
+      "comment_btn_label": "1 комментарий",
+      "post_text": "При любом n в пространстве R^n есть, с точностью до эквивалетности, ровно одна структура дифференцируемого многообразия. От Никиты Лисицы",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nБаза: отсутствует в играх + надо, чтобы авторы разработали Lean настолько, чтобы туда вошёл мат. аппарат: «SmoothManifoldWithCorners, Diffeomorph». Они уже пытаются: https://github.com/leanprover-community/sphere-eversion, https://github.com/leanprover-community/mathlib4.\n#ждем_mathlib #рофл #многообразия_и_ли #sphere_eversion #mathlib4\nПоказать ещё\n10 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_75",
+      "in_local_storage": true,
+      "comment_btn_label": "11 комментариев",
+      "post_text": "Длина графика всякой непрерывной монотонной функции f : [0, 1] -> [0, 1] всегда сторого меньше 2.",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nТебе надо сыграть в https://adam.math.hhu.de/#/g/hhu-adam/robo, дойдя до уровня robo — и тогда станет ясно.\n#выкупается_игрой #robo\n10 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_74",
+      "in_local_storage": true,
+      "comment_btn_label": "1 комментарий",
+      "post_text": "Пусть X - компактное, cвязное, однородное, несчётное подмножество множества R^2, тогда X гомеоморфно кругу (1-сфере).",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://adam.math.hhu.de/#/g/alexkontorovich/realanal.. -> до уровня realanalysisgame\n2. https://adam.math.hhu.de/#/g/andrewpringle/lean-serve.. -> до уровня lean-server-vector-calculus-game\n3. https://adam.math.hhu.de/#/g/mmasdeu/geometry -> до уровня geometry\n— и тогда станет ясно.\n#выкупается_связкой #realanalysisgame #lean_server_vector_calculus_game #geometry\nПоказать ещё\n10 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_73",
+      "in_local_storage": true,
+      "comment_btn_label": "3 комментария",
+      "post_text": "Пусть E(S) - случайное блуждание на дискретном, счётном пространстве S, где для каждой точки выполняется условие равенста вероятностей последующих переходов, тогда, за бесконечное время, каждая точка пространства S будет посещена бесконечное количество раз.",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://github.com/Mezzovilla/proofquest -> до уровня toy_example (Basic.lean)\n2. https://adam.math.hhu.de/#/g/emilyriehl/reintroductio.. -> до уровня reintroductiontoproofs\n3. https://github.com/kvanvels/TG4 -> до уровня ImageWorld (L02_image_union.lean)\n— и тогда станет ясно.\n#выкупается_связкой #теорема #многообразия_и_ли #proofquest #reintroductiontoproofs #tg4\nПоказать ещё\n10 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_72",
+      "in_local_storage": true,
+      "comment_btn_label": "1 комментарий",
+      "post_text": "Группа имеет конечную экспоненту тогда и только тогда, когда она является группой кручения. От Фариса Файзуллина",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nТебе надо пройти https://github.com/AamindMandragora/lean4game до GroupWorld (L01_OneEqualsOne.lean) — и тогда станет ясно.\n#выкупается_игрой #lean4game\n10 минут назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_51",
+      "in_local_storage": true,
+      "comment_btn_label": "8 комментариев",
+      "post_text": "Подгруппа конечно-порождённой группы всегда является конечно-порождённой.",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nТебе надо пройти https://github.com/AamindMandragora/lean4game до GroupWorld (L01_OneEqualsOne.lean) — и тогда станет ясно.\n#выкупается_игрой #lean4game\n1 час назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_49",
+      "in_local_storage": true,
+      "comment_btn_label": "2 комментария",
+      "post_text": "Пусть R и S - два кольца, выполняющих требование ассоциативности. Если существует эквивалентность категории левых модулей над R, R-Mod и категорий левых модулей над S, S-mod, то, поскольку R-Mod и S-Mod эквиаленты тогда и только тогда когда категории модулей Mod-R и Mod-S также эквивалентны, R и S изоморфны.",
+      "our_comments_count": 0,
+      "our_comments": []
+    },
+    {
+      "vk_id": "-137428927_41",
+      "in_local_storage": true,
+      "comment_btn_label": "1 комментарий",
+      "post_text": "Каждая гомологическая n-сфера гомеоморфна соответствующей n-сфере.",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nБаза: отсутствует в играх + надо, чтобы авторы разработали Lean настолько, чтобы туда вошёл мат. аппарат: «HomologySphere, Homeomorph». Они уже пытаются: https://github.com/leanprover-community/sphere-eversion, https://github.com/emilyriehl/infinity-cosmos, https://github.com/flo-van-doorn/spectral, 1Lab.\n#ждем_mathlib #рофл #алгебраическая_топология #sphere_eversion #infinity_cosmos #spectral #1lab\nПоказать ещё\n1 час назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_40",
+      "in_local_storage": true,
+      "comment_btn_label": "2 комментария",
+      "post_text": "Пусть K это ассоциативное кольцо с единичным элементом, а R подкольцо кольца K. Допустим что в K выполняется следующее условие обрыва возрастающих цепей: всякая последовательность идеалов (для некоммутативных колец — левых идеалов) p_1 ⊂ p_2 ⊂ ⋯ ⊂ p_n ⊂ … стабилизируется. Тогда в R также выполняется вышеуказанное условие.",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://adam.math.hhu.de/#/g/emilyriehl/reintroductio.. -> до уровня reintroductiontoproofs\n2. https://adam.math.hhu.de/#/g/githubavailable/programv.. -> до уровня programverificationgame\n3. https://github.com/ImperialCollegeLondon/formalising-.. -> до уровня Section21galoisTheory (Sheet6.lean)\n— и тогда станет ясно.\n#выкупается_связкой #рофл #алгебраическая_топология #reintroductiontoproofs #programverificationgame #formalising_mathematics_2024\nПоказать ещё\n1 час назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_35",
+      "in_local_storage": true,
+      "comment_btn_label": "2 комментария",
+      "post_text": "В категории групп (Grp) произведение и копроизведение любых двух групп G, H изоморфны и совпадают с G x H (прямым произведением).",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nТебе надо пройти https://github.com/AamindMandragora/lean4game до GroupWorld (L01_OneEqualsOne.lean) — и тогда станет ясно.\n#выкупается_игрой #lean4game\n1 час назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_33",
+      "in_local_storage": true,
+      "comment_btn_label": "2 комментария",
+      "post_text": "Пусть f: R → R удовлетворяет f(x + y) = f(x) + f(y) ∀ x, y ∈ R. Тогда f линейна.",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://adam.math.hhu.de/#/g/alexkontorovich/realanal.. -> до уровня realanalysisgame\n2. https://adam.math.hhu.de/#/g/djvelleman/stg4 -> до уровня stg4\n3. https://adam.math.hhu.de/#/g/zrtmrh/linearalgebragame -> до уровня linearalgebragame\n— и тогда станет ясно.\n#выкупается_связкой #realanalysisgame #stg4 #linearalgebragame\nПоказать ещё\n1 час назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_30",
+      "in_local_storage": true,
+      "comment_btn_label": "1 комментарий",
+      "post_text": "Коэффициенты кругового многочлена всегда равны ±1.",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nЧтобы выкупить задачу, пройди:\n1. https://github.com/kvanvels/TG4 -> до уровня ImageWorld (L02_image_union.lean)\n2. https://adam.math.hhu.de/#/g/emilyriehl/reintroductio.. -> до уровня reintroductiontoproofs\n3. https://github.com/matematiflo/HeidelbergLeanGame -> до уровня PrimeImpliesIrreducible (LV06_FinalBoss.lean)\n— и тогда станет ясно.\n#выкупается_связкой #рофл #анализ_и_вероятность #tg4 #reintroductiontoproofs #heidelbergleangame\nПоказать ещё\n1 час назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_21",
+      "in_local_storage": true,
+      "comment_btn_label": "6 комментариев",
+      "post_text": "Пусть Q, R являются формальными языками. Если Q является разрешимым по Тьюрингу, а R - рекурсивно перечислимым, тогда Q - R всегда является рекурсивно перечислимым.",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nТебе надо пройти https://github.com/nlohrer/proof-game-pumping-lemma до NonregProof (L01_First.lean) — и тогда станет ясно.\n#выкупается_игрой #proof_game_pumping_lemma\n1 час назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_14",
+      "in_local_storage": true,
+      "comment_btn_label": "1 комментарий",
+      "post_text": "Пусть X это открытое подмножество вещественных чисел, построенное таким образом что окрестность любого вещественного числа содержит в себе элемент подмножества X. Тогда множество R\\X имеет нулевую меру Лебега.",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nТебе надо пройти https://github.com/ImperialCollegeLondon/formalising-.. до Section13measureTheory (Sheet4.lean) — и тогда станет ясно.\n#выкупается_игрой #formalising_mathematics_2024\nПоказать ещё\n1 час назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_13",
+      "in_local_storage": true,
+      "comment_btn_label": "2 комментария",
+      "post_text": "Ортогональное дополнение ортогональнального дополнения подпространства W векторного пространства V всегда равно W.",
+      "our_comments_count": 0,
+      "our_comments": []
+    },
+    {
+      "vk_id": "-137428927_6",
+      "in_local_storage": true,
+      "comment_btn_label": "6 комментариев",
+      "post_text": "Композиция двух выпуклых функций всегда является выпуклой функцией.",
+      "our_comments_count": 0,
+      "our_comments": []
+    },
+    {
+      "vk_id": "-137428927_5",
+      "in_local_storage": true,
+      "comment_btn_label": "2 комментария",
+      "post_text": "Множество является компактным тогда и только тогда когда оно также является замкнутым и ограниченным.",
+      "our_comments_count": 0,
+      "our_comments": []
+    },
+    {
+      "vk_id": "-137428927_3",
+      "in_local_storage": true,
+      "comment_btn_label": "6 комментариев",
+      "post_text": "Мультипликативная группа кольца Z/(p^n), где p - простое число, является циклической.",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nТебе надо пройти https://adam.math.hhu.de/#/g/hhu-adam/robo до robo — и тогда станет ясно.\n#выкупается_игрой #robo\n1 час назад"
+      ]
+    },
+    {
+      "vk_id": "-137428927_2",
+      "in_local_storage": true,
+      "comment_btn_label": "2 комментария",
+      "post_text": "Каждая бесконечная группа имеет хотя бы одну истинную бесконечную подгруппу.",
+      "our_comments_count": 1,
+      "our_comments": [
+        "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.\nТебе надо пройти https://github.com/AamindMandragora/lean4game до GroupWorld (L01_OneEqualsOne.lean) — и тогда станет ясно.\n#выкупается_игрой #lean4game\n1 час назад"
+      ]
+    }
+  ]
+}
