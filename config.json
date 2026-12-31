@@ -158,6 +158,7 @@
         "IsCompact"
       ],
       "GroupTheory": [
+        "GroupTheory",
         "MyGroup",
         "IsSubgroup",
         "IsNormalSubgroup"
@@ -167,6 +168,7 @@
         "IsHeightOnePrime"
       ],
       "MeasureTheory": [
+        "MeasureTheory",
         "OuterMeasure"
       ],
       "Combinatorics.SimpleGraph": [
@@ -174,6 +176,50 @@
       ],
       "FieldTheory.Galois": [
         "IsSolvableByRad"
+      ],
+      "Group": [
+        "GroupTheory",
+        "MyGroup",
+        "IsSubgroup",
+        "IsNormalSubgroup"
+      ],
+      "Galois": [
+        "GaloisTheory",
+        "IsSolvableByRad"
+      ],
+      "Automata": [
+        "FormalLanguages",
+        "DFA"
+      ],
+      "FormalLanguages": [
+        "FormalLanguages",
+        "DFA"
+      ],
+      "SimpleGraph": [
+        "GraphTheory",
+        "SQG"
+      ],
+      "NumberTheory": [
+        "AlgebraicNumberTheory",
+        "IsHeightOnePrime"
+      ],
+      "LinearAlgebra": [
+        "LinearAlgebra"
+      ],
+      "Order": [
+        "Orderings"
+      ],
+      "Lattice": [
+        "Orderings"
+      ],
+      "Ring": [
+        "CommutativeAlgebra"
+      ],
+      "Ideal": [
+        "CommutativeAlgebra"
+      ],
+      "TopologicalSpace": [
+        "PointSetTopology"
       ]
     }
   }

@@ -29,9 +29,21 @@
   - Не открыто в инвентаре: `Vector Space` -> zrtmrh/linearalgebragame (zrtmrh/linearalgebragame, lvl 0); `Inner Product Space` -> zrtmrh/linearalgebragame (zrtmrh/linearalgebragame, lvl 0); `isSubspace` -> zrtmrh/linearalgebragame (zrtmrh/linearalgebragame, lvl 0); `orthogonal` -> zrtmrh/linearalgebragame (zrtmrh/linearalgebragame, lvl 0)
 
 ## 🟣 Покрывается квестами 2-й волны (GlimpseOfLean / FormalisingMath / Community Games)
+- **Пост #8** (28 июл 2018): Если на счётном множестве точек строить граф так, что при построении ребра между парой точек, каждый раз подбрасывать мо
+  - Требуемые типы: `GraphTheory, OUT_OF_GAMES`
+  - Квест-покрытие: `GraphTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section18graphTheory/Section18graphTheory/Sheet1.lean
+- **Пост #10** (16 июл 2018): Нильпотентность формального степенного ряда равносильна нильпотентности всех его коэффициентов.
+  - Требуемые типы: `CommutativeAlgebra, OUT_OF_GAMES`
+  - Квест-покрытие: `CommutativeAlgebra` -> PatrickMassot/GlimpseOfLean:Topics/Topics/RingTheory.lean
+- **Пост #11** (5 июл 2018): Пусть X_n - последовательность случайных величин таких что lim E[X_n] = 0. Тогда P[lim(X_n) = 0] = 1
+  - Требуемые типы: `MeasureTheory, SeqLim, OUT_OF_GAMES`
+  - Квест-покрытие: `MeasureTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section13measureTheory/Section13measureTheory/Sheet1.lean
 - **Пост #12** (5 июл 2018): В метрическом пространстве данный шар не может содержаться в шаре меньшего радиуса.
   - Требуемые типы: `Ball, OUT_OF_GAMES`
   - Квест-покрытие: `Ball` -> PatrickMassot/GlimpseOfLean:PatrickMassot/GlimpseOfLean/03Forall.lean
+- **Пост #13** (22 июн 2018): Спрямляемая кривая бросается случайным образом между двумя параллельными прямыми. Ее длина строго меньше расстояния межд
+  - Требуемые типы: `MeasureTheory, arcLength, OUT_OF_GAMES`
+  - Квест-покрытие: `MeasureTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section13measureTheory/Section13measureTheory/Sheet1.lean
 - **Пост #15** (2 апр 2018): Пусть k - конечное, ассоциативное, коммутативное кольцо с единицей. Тогда k[­[t]] компактно в естественной топологии (см
   - Требуемые типы: `IsCompact, OUT_OF_GAMES`
   - Квест-покрытие: `IsCompact` -> PatrickMassot/GlimpseOfLean:PatrickMassot/GlimpseOfLean/03Forall.lean
@@ -44,89 +56,195 @@
 - **Пост #26** (5 мар 2018): Если существуют непрерывные биективные f : X -> Y и g : Y -> X, где (Х и Y подмножества R), то Х гомеоморфно Y.
   - Требуемые типы: `Set, ⊆, FunCont, Bijective, OUT_OF_GAMES`
   - Квест-покрытие: `Set` -> timothy-all/FTAGame:Game/Game/Levels/WOPWorld/L01_WOP.lean
+- **Пост #27** (5 мар 2018): Если A — алгебра над кольцом R, то идеал алгебры А — идеал кольца А.
+  - Требуемые типы: `CommutativeAlgebra, OUT_OF_GAMES`
+  - Квест-покрытие: `CommutativeAlgebra` -> PatrickMassot/GlimpseOfLean:Topics/Topics/RingTheory.lean
 - **Пост #28** (6 фев 2018): Если I — собственный идеал в кольце многочленов от n переменных K, то алгебраическое множество V(I), опрелеляемое этим и
   - Требуемые типы: `MvPolynomial, OUT_OF_GAMES`
   - Квест-покрытие: `MvPolynomial` -> ImperialCollegeLondon/formalising-mathematics-2024:Section14UFDsAndPIDsEtc/Section14UFDsAndPIDsEtc/Sheet1.lean
+- **Пост #32** (13 янв 2018): Вектор X =(X_1, ... ,X_n) имеет многомерное нормальное распределение <=> его компоненты X_i имеют одномерное нормальное 
+  - Требуемые типы: `MeasureTheory, OUT_OF_GAMES`
+  - Квест-покрытие: `MeasureTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section13measureTheory/Section13measureTheory/Sheet1.lean
+- **Пост #34** (11 янв 2018): Конечные группы изоморфны тогда и только тогда, когда изоморфны их целочисленные групповые кольца.
+  - Требуемые типы: `GroupTheory, OUT_OF_GAMES`
+  - Квест-покрытие: `GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean
+- **Пост #39** (21 дек 2017): Группа S_n не может транзитивно действовать на m>n точках.
+  - Требуемые типы: `GroupTheory, Fin, Bijective, OUT_OF_GAMES`
+  - Квест-покрытие: `GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean
 - **Пост #41** (20 дек 2017): Если A и B - коммутативные кольца с единицей, и их кольца многочленов изоморфны, то A и B изоморфны. #коммутативная_алге
   - Требуемые типы: `MvPolynomial, OUT_OF_GAMES`
   - Квест-покрытие: `MvPolynomial` -> ImperialCollegeLondon/formalising-mathematics-2024:Section14UFDsAndPIDsEtc/Section14UFDsAndPIDsEtc/Sheet1.lean
+- **Пост #45** (23 ноя 2017): естественное отображение группы в её пронильпотентное пополнение — изоморфизм на факторах по членам нижнего центрального
+  - Требуемые типы: `GroupTheory, OUT_OF_GAMES`
+  - Квест-покрытие: `GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean
 - **Пост #54** (12 ноя 2017): Пусть A — линейный ограниченный оператор, действующий из гильбертова пространства U в гильбертовo пространствo V. Пусть 
-  - Требуемые типы: `Inner Product Space, is_linear_map_v, range_v, IsClosed, OUT_OF_GAMES`
+  - Требуемые типы: `LinearAlgebra, Inner Product Space, is_linear_map_v, range_v, IsClosed, OUT_OF_GAMES`
   - Квест-покрытие: `IsClosed` -> PatrickMassot/GlimpseOfLean:PatrickMassot/GlimpseOfLean/03Forall.lean
+- **Пост #56** (12 ноя 2017): Всякая подгруппа конечно порожденной группы конечно порождена   #алгебра
+  - Требуемые типы: `GroupTheory, OUT_OF_GAMES`
+  - Квест-покрытие: `GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean
+- **Пост #60** (9 ноя 2017): вот, кстати, по мотивам записи Рината.   Вот мой старый [студенческий вопрос]: почему бы для поля Q(sqrt(5)) вместо коль
+  - Требуемые типы: `AlgebraicNumberTheory, OUT_OF_GAMES`
+  - Квест-покрытие: `AlgebraicNumberTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section15numberTheory/Section15numberTheory/Sheet2.lean
 - **Пост #61** (9 ноя 2017): множество рекурсивно перечислимых множеств совпадает с множеством образов всюду определённых вычислимых отображений
   - Требуемые типы: `Set, range, OUT_OF_GAMES`
   - Квест-покрытие: `Set` -> timothy-all/FTAGame:Game/Game/Levels/WOPWorld/L01_WOP.lean
+- **Пост #62** (9 ноя 2017): Кольцо целых любого числового поля порождено одним элементом   #теория_чисел
+  - Требуемые типы: `AlgebraicNumberTheory, OUT_OF_GAMES`
+  - Квест-покрытие: `AlgebraicNumberTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section15numberTheory/Section15numberTheory/Sheet2.lean
+- **Пост #63** (8 ноя 2017): Всякий латинский квадрат является таблицей Кэли некоторой группы   #алгебра
+  - Требуемые типы: `GroupTheory, Fin, OUT_OF_GAMES`
+  - Квест-покрытие: `GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean
+- **Пост #65** (6 ноя 2017): Всякая модулярная решетка [в смысле теории упорядочения — м.л.] дистрибутивна
+  - Требуемые типы: `Orderings, OUT_OF_GAMES`
+  - Квест-покрытие: `Orderings` -> PatrickMassot/GlimpseOfLean:PatrickMassot/GlimpseOfLean/03Forall.lean
+- **Пост #76** (2 ноя 2017): Продолжение предыдущей записи: например, у прямой в характеристике p есть неразветвленное (!!) накрытие Галуа с группой 
+  - Требуемые типы: `GaloisTheory, OUT_OF_GAMES`
+  - Квест-покрытие: `GaloisTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section21galoisTheory/Section21galoisTheory/Sheet5.lean
+- **Пост #77** (1 ноя 2017): вот для разнообразия, меня удивило очень на втором или третьем курсе: фундаментальная группа прямой над конечным полем н
+  - Требуемые типы: `GaloisTheory, OUT_OF_GAMES`
+  - Квест-покрытие: `GaloisTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section21galoisTheory/Section21galoisTheory/Sheet5.lean
+- **Пост #79** (30 окт 2017): Пусть M - модуль над нётеревым кольцом R, I - идеал, порождённый элементами (x_1,...,x_n). Также i-ая группа гомологий к
+  - Требуемые типы: `CommutativeAlgebra, OUT_OF_GAMES`
+  - Квест-покрытие: `CommutativeAlgebra` -> PatrickMassot/GlimpseOfLean:Topics/Topics/RingTheory.lean
+- **Пост #82** (28 окт 2017): Любая конечная группа изоморфна фактору абсолютной группы Галуа $\bar{\mathbb{Q}}/\mathbb{Q}$
+  - Требуемые типы: `GaloisTheory, OUT_OF_GAMES`
+  - Квест-покрытие: `GaloisTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section21galoisTheory/Section21galoisTheory/Sheet5.lean
 - **Пост #88** (12 окт 2017): Множество действительных чисел можно разбить в более чем континуальное семейство попарно непересекающихся подмножеств.
   - Требуемые типы: `Set, ⊆, ∩, ⋃₀, OUT_OF_GAMES`
   - Квест-покрытие: `Set` -> timothy-all/FTAGame:Game/Game/Levels/WOPWorld/L01_WOP.lean
 - **Пост #92** (7 окт 2017): Если ограниченное открытое множество на вещественной прямой G есть сумма конечного или счетного числа открытых множеств 
-  - Требуемые типы: `IsOpen, ⋃₀, OUT_OF_GAMES`
-  - Квест-покрытие: `IsOpen` -> PatrickMassot/GlimpseOfLean:PatrickMassot/GlimpseOfLean/03Forall.lean
+  - Требуемые типы: `MeasureTheory, IsOpen, ⋃₀, OUT_OF_GAMES`
+  - Квест-покрытие: `MeasureTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section13measureTheory/Section13measureTheory/Sheet1.lean; `IsOpen` -> PatrickMassot/GlimpseOfLean:PatrickMassot/GlimpseOfLean/03Forall.lean
+- **Пост #95** (28 сен 2017): Всякое поле можно линейно упорядочить
+  - Требуемые типы: `Orderings, OUT_OF_GAMES`
+  - Квест-покрытие: `Orderings` -> PatrickMassot/GlimpseOfLean:PatrickMassot/GlimpseOfLean/03Forall.lean
+- **Пост #97** (15 сен 2017): Всякий бесконечный гиперграф с конечной четной степенью любой вершины, можно представить в виде объединения непересекающ
+  - Требуемые типы: `GraphTheory, OUT_OF_GAMES`
+  - Квест-покрытие: `GraphTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section18graphTheory/Section18graphTheory/Sheet1.lean
+- **Пост #98** (15 сен 2017): Если выборочное распределение нормально, то и генеральное распределение нормально
+  - Требуемые типы: `MeasureTheory, OUT_OF_GAMES`
+  - Квест-покрытие: `MeasureTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section13measureTheory/Section13measureTheory/Sheet1.lean
 - **Пост #105** (11 авг 2017): Для того чтобы топологическое пространство было компактным, необходимо и достаточно, чтобы любая последовательность его 
   - Требуемые типы: `IsCompact, SeqLim, OUT_OF_GAMES`
   - Квест-покрытие: `IsCompact` -> PatrickMassot/GlimpseOfLean:PatrickMassot/GlimpseOfLean/03Forall.lean
 - **Пост #108** (2 авг 2017): Подпространство компакта компактно в индуцированной топологии, если и только если оно замкнуто.
   - Требуемые типы: `IsCompact, IsClosed, ⊆, OUT_OF_GAMES`
   - Квест-покрытие: `IsCompact` -> PatrickMassot/GlimpseOfLean:PatrickMassot/GlimpseOfLean/03Forall.lean; `IsClosed` -> PatrickMassot/GlimpseOfLean:PatrickMassot/GlimpseOfLean/03Forall.lean
+- **Пост #110** (26 июл 2017): Пусть G — группа, K, K1, K2, ... ,Km, где m элемент N, последовательность нормальных подгрупп в G таких, что Km ⊆ ... ⊆ 
+  - Требуемые типы: `GroupTheory, ℕ, ⊆, OUT_OF_GAMES`
+  - Квест-покрытие: `GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean
+- **Пост #113** (29 июн 2017): Пусть H нормальная подгруппа в группе G, а К нормальная подгруппа в Н. Тогда К нормальная подгруппа в G.
+  - Требуемые типы: `GroupTheory, OUT_OF_GAMES`
+  - Квест-покрытие: `GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean
+- **Пост #114** (27 июн 2017): Пусть G - группа, H,K - подгруппы G. Тогда HK - подгруппа G.
+  - Требуемые типы: `GroupTheory, OUT_OF_GAMES`
+  - Квест-покрытие: `GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean
+- **Пост #115** (24 июн 2017): Пусть G - группа, H,K - подгруппы G. H изоморфна K. Тогда G/H изоморфна G/K.
+  - Требуемые типы: `GroupTheory, OUT_OF_GAMES`
+  - Квест-покрытие: `GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean
+- **Пост #117** (13 июн 2017): Пусть L - нормальное расширение поля K, M - нормальное расширение поля L, тогда M нормальное расширение поля K.
+  - Требуемые типы: `GaloisTheory, OUT_OF_GAMES`
+  - Квест-покрытие: `GaloisTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section21galoisTheory/Section21galoisTheory/Sheet5.lean
 - **Пост #119** (25 мая 2017): Любой метрический компакт можно непрерывно вложить в n-мерный гиперкуб для достаточно большого n.
   - Требуемые типы: `IsCompact, FunCont, Injective, OUT_OF_GAMES`
   - Квест-покрытие: `IsCompact` -> PatrickMassot/GlimpseOfLean:PatrickMassot/GlimpseOfLean/03Forall.lean
+- **Пост #120** (22 мая 2017): Сумма несчётного множества нулей равна единице
+  - Требуемые типы: `MeasureTheory, Series, SeriesLim, OUT_OF_GAMES`
+  - Квест-покрытие: `MeasureTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section13measureTheory/Section13measureTheory/Sheet1.lean
+- **Пост #124** (8 мая 2017): Легенькая, но занимательная (лже-)теоремка: влияет ли наличие дополнительной информации на независимость событий? Положи
+  - Требуемые типы: `MeasureTheory, OUT_OF_GAMES`
+  - Квест-покрытие: `MeasureTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section13measureTheory/Section13measureTheory/Sheet1.lean
+- **Пост #128** (13 апр 2017): Пусть G1 и G2 — две конечные группы. Тогда G1 изоморфна G2 тогда и только тогда, когда совпадают их порядки и порядки их
+  - Требуемые типы: `GroupTheory, Fin, OUT_OF_GAMES`
+  - Квест-покрытие: `GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean
+- **Пост #129** (13 апр 2017): Пусть ε - некоторая система подмножеств Ω, где Ω - некоторое пространство элементарных событий . Обозначим через ε' сист
+  - Требуемые типы: `MeasureTheory, ⊆, ᶜ, ∪, ⋃₀, OUT_OF_GAMES`
+  - Квест-покрытие: `MeasureTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section13measureTheory/Section13measureTheory/Sheet1.lean
+- **Пост #131** (7 апр 2017): Если M,N,P — конечнопорождённые модули над нётеровым коммутативным кольцом R, такие что M⊕P изоморфно N⊕P, то M изоморфн
+  - Требуемые типы: `CommutativeAlgebra, OUT_OF_GAMES`
+  - Квест-покрытие: `CommutativeAlgebra` -> PatrickMassot/GlimpseOfLean:Topics/Topics/RingTheory.lean
+- **Пост #132** (28 мар 2017): Если в конечнопорожденной группе существует натуральное N, такое, что для любого элемента g из группы G порядок элемента
+  - Требуемые типы: `GroupTheory, ℕ, Fin, OUT_OF_GAMES`
+  - Квест-покрытие: `GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean
 - **Пост #133** (23 мар 2017): Любая последовательность в компактном топологическом пространстве имеет сходящуюся подпоследовательность.
   - Требуемые типы: `IsCompact, Subseq, SeqLim, OUT_OF_GAMES`
   - Квест-покрытие: `IsCompact` -> PatrickMassot/GlimpseOfLean:PatrickMassot/GlimpseOfLean/03Forall.lean
 - **Пост #136** (14 мар 2017): В теории множеств Цермело-Френкеля любые два множества сравнимы по мощности.
   - Требуемые типы: `Set, Bijective, Injective, OUT_OF_GAMES`
   - Квест-покрытие: `Set` -> timothy-all/FTAGame:Game/Game/Levels/WOPWorld/L01_WOP.lean
+- **Пост #137** (13 мар 2017): Любой планарный граф является однозначно 5-раскрашиваемым
+  - Требуемые типы: `GraphTheory, OUT_OF_GAMES`
+  - Квест-покрытие: `GraphTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section18graphTheory/Section18graphTheory/Sheet1.lean
 - **Пост #139** (8 мар 2017): Пусть X - компактное, cвязное, однородное, несчётное подмножество множества R^2, тогда X гомеоморфно кругу (1-сфере).
   - Требуемые типы: `IsCompact, circle, ⊆, OUT_OF_GAMES`
   - Квест-покрытие: `IsCompact` -> PatrickMassot/GlimpseOfLean:PatrickMassot/GlimpseOfLean/03Forall.lean
+- **Пост #141** (8 мар 2017): Группа имеет конечную экспоненту тогда и только тогда, когда она является группой кручения.
+  - Требуемые типы: `GroupTheory, OUT_OF_GAMES`
+  - Квест-покрытие: `GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean
+- **Пост #142** (9 фев 2017): Подгруппа конечно-порождённой группы всегда является конечно-порождённой.
+  - Требуемые типы: `GroupTheory, OUT_OF_GAMES`
+  - Квест-покрытие: `GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean
+- **Пост #145** (15 янв 2017): Пусть K это ассоциативное кольцо с единичным элементом, а R подкольцо кольца K. Допустим что в K выполняется следующее у
+  - Требуемые типы: `CommutativeAlgebra, OUT_OF_GAMES`
+  - Квест-покрытие: `CommutativeAlgebra` -> PatrickMassot/GlimpseOfLean:Topics/Topics/RingTheory.lean
+- **Пост #146** (14 янв 2017): В категории групп (Grp) произведение и копроизведение любых двух групп G, H изоморфны и совпадают с G x H (прямым произв
+  - Требуемые типы: `GroupTheory, OUT_OF_GAMES`
+  - Квест-покрытие: `GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean
+- **Пост #148** (13 янв 2017): Коэффициенты кругового многочлена всегда равны ±1.
+  - Требуемые типы: `CommutativeAlgebra, OUT_OF_GAMES`
+  - Квест-покрытие: `CommutativeAlgebra` -> PatrickMassot/GlimpseOfLean:Topics/Topics/RingTheory.lean
+- **Пост #149** (13 янв 2017): Пусть Q, R являются формальными языками. Если Q является разрешимым по Тьюрингу, а R - рекурсивно перечислимым, тогда Q 
+  - Требуемые типы: `FormalLanguages, OUT_OF_GAMES`
+  - Квест-покрытие: `FormalLanguages` -> nlohrer/proof-game-pumping-lemma:Game/Game/FormalLanguages/Automata.lean
 - **Пост #150** (12 янв 2017): Пусть X это открытое подмножество вещественных чисел, построенное таким образом что окрестность любого вещественного чис
-  - Требуемые типы: `IsOpen, ⊆, OUT_OF_GAMES`
-  - Квест-покрытие: `IsOpen` -> PatrickMassot/GlimpseOfLean:PatrickMassot/GlimpseOfLean/03Forall.lean
+  - Требуемые типы: `MeasureTheory, IsOpen, ⊆, OUT_OF_GAMES`
+  - Квест-покрытие: `MeasureTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section13measureTheory/Section13measureTheory/Sheet1.lean; `IsOpen` -> PatrickMassot/GlimpseOfLean:PatrickMassot/GlimpseOfLean/03Forall.lean
 - **Пост #153** (12 янв 2017): Множество является компактным тогда и только тогда когда оно также является замкнутым и ограниченным.
   - Требуемые типы: `IsCompact, IsClosed, SeqBdd, OUT_OF_GAMES`
   - Квест-покрытие: `IsCompact` -> PatrickMassot/GlimpseOfLean:PatrickMassot/GlimpseOfLean/03Forall.lean; `IsClosed` -> PatrickMassot/GlimpseOfLean:PatrickMassot/GlimpseOfLean/03Forall.lean
 - **Пост #154** (12 янв 2017): Мультипликативная группа кольца Z/(p^n), где p - простое число, является циклической.
-  - Требуемые типы: `Prime, a ≡ b (mod m), OUT_OF_GAMES`
-  - Квест-покрытие: `Prime` -> timothy-all/FTAGame:Game/Game/Levels/PrimeWorld/L01_prime.lean
+  - Требуемые типы: `AlgebraicNumberTheory, Prime, a ≡ b (mod m), OUT_OF_GAMES`
+  - Квест-покрытие: `AlgebraicNumberTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section15numberTheory/Section15numberTheory/Sheet2.lean; `Prime` -> timothy-all/FTAGame:Game/Game/Levels/PrimeWorld/L01_prime.lean
+- **Пост #155** (12 янв 2017): Каждая бесконечная группа имеет хотя бы одну истинную бесконечную подгруппу.
+  - Требуемые типы: `GroupTheory, OUT_OF_GAMES`
+  - Квест-покрытие: `GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean
 
 ## ⛔ Частично покрыто играми, но упирается в Mathlib
 - **Пост #5** (19 янв 2019): Для любого бесконечномерного векторного пространства L, также как и в конечномерном случае, существует канонический изом
-  - Требуемые типы: `Vector Space, isomorphism_v, OUT_OF_GAMES`
+  - Требуемые типы: `LinearAlgebra, Vector Space, isomorphism_v, OUT_OF_GAMES`
 - **Пост #6** (16 янв 2019): В каждом сепарабельном банаховом пространстве существует базис Шаудера.
-  - Требуемые типы: `Vector Space, OUT_OF_GAMES`
+  - Требуемые типы: `LinearAlgebra, Vector Space, OUT_OF_GAMES`
 - **Пост #7** (16 янв 2019): На n-элементном множестве существует n^n^2 различных магм
   - Требуемые типы: `Fin, card, OUT_OF_GAMES`
-- **Пост #11** (5 июл 2018): Пусть X_n - последовательность случайных величин таких что lim E[X_n] = 0. Тогда P[lim(X_n) = 0] = 1
-  - Требуемые типы: `SeqLim, OUT_OF_GAMES`
-- **Пост #13** (22 июн 2018): Спрямляемая кривая бросается случайным образом между двумя параллельными прямыми. Ее длина строго меньше расстояния межд
-  - Требуемые типы: `arcLength, OUT_OF_GAMES`
+- **Пост #9** (16 июл 2018): Для произвольных пространств X и Y верно, что любой путь в Y^X будет гомотопией из X в Y
+  - Требуемые типы: `PointSetTopology, OUT_OF_GAMES`
 - **Пост #24** (10 мар 2018): В продолжение предыдущей темы ... Итак, пусть у нас снова имеется ассоциативное, коммутативное кольцо k = ( K, +, * ) с 
   - Требуемые типы: `SeriesConv, SeqLim, OUT_OF_GAMES`
 - **Пост #25** (6 мар 2018): Пусть k = ( K, +, * ) - ассоциативное и коммутативное кольцо с единицей ( 0 - нуль в k, 1 - единица в k ). Пусть s - бук
   - Требуемые типы: `SeqLim, OUT_OF_GAMES`
 - **Пост #30** (21 янв 2018): Над любым банаховым пространством существует нетривиальный ограниченный линейный функционал.
-  - Требуемые типы: `Vector Space, Norm, OUT_OF_GAMES`
+  - Требуемые типы: `LinearAlgebra, Vector Space, Norm, OUT_OF_GAMES`
 - **Пост #31** (16 янв 2018): Кривизна определяет метрику (т.е. росток тензора кривизны — полный локальный метрический инвариант). В частности, если в
   - Требуемые типы: `curvature, OUT_OF_GAMES`
 - **Пост #35** (9 янв 2018): Задача минимизации интеграла Дирихле   \iint |grad u|^2 dx dy   в области G в R^2 для функций, удовлетворяющих граничном
   - Требуемые типы: `gradient, IntervalIntegrable, OUT_OF_GAMES`
-- **Пост #39** (21 дек 2017): Группа S_n не может транзитивно действовать на m>n точках.
-  - Требуемые типы: `Fin, Bijective, OUT_OF_GAMES`
-- **Пост #63** (8 ноя 2017): Всякий латинский квадрат является таблицей Кэли некоторой группы   #алгебра
-  - Требуемые типы: `Fin, OUT_OF_GAMES`
+- **Пост #42** (12 дек 2017): Если K — (хаусдорфово) топологическое поле, плотное в хаусдорфовом топологическом кольце L, то и L поле. В частности, по
+  - Требуемые типы: `PointSetTopology, OUT_OF_GAMES`
 - **Пост #66** (6 ноя 2017): эпиморфизм из артинова кольца сюрьективен
   - Требуемые типы: `Surjective, OUT_OF_GAMES`
+- **Пост #67** (5 ноя 2017): Предупреждение: этот пост содержит (ложный) контрпример из общей топологии.   Существует такое топологическое пространст
+  - Требуемые типы: `PointSetTopology, OUT_OF_GAMES`
 - **Пост #70** (3 ноя 2017): Если линейный оператор определен на [всем] Гильбертовом пространстве, то он ограничен.   #функциональный_анализ
-  - Требуемые типы: `Inner Product Space, is_linear_map_v, Norm, OUT_OF_GAMES`
+  - Требуемые типы: `LinearAlgebra, Inner Product Space, is_linear_map_v, Norm, OUT_OF_GAMES`
 - **Пост #80** (30 окт 2017): Пусть R — кольцо, I — непустое подмножество R: IR ⊆ I. Тогда I — правый идеал R.
   - Требуемые типы: `⊆, Nonempty, OUT_OF_GAMES`
 - **Пост #81** (29 окт 2017): Максимальный идеал единственен
   - Требуемые типы: `∃!, OUT_OF_GAMES`
 - **Пост #84** (21 окт 2017): Формула dim(V_1+V_2)=dim(V_1)+dim(V_2)-dim(V_1V_2) обобщается на n-мерные пространства, как формула включений-исключений
-  - Требуемые типы: `Vector Space, isSubspace, span, OUT_OF_GAMES`
+  - Требуемые типы: `LinearAlgebra, Vector Space, isSubspace, span, OUT_OF_GAMES`
 - **Пост #89** (11 окт 2017): В каждом сепарабельном банаховом пространстве существует базис Шаудера
-  - Требуемые типы: `Vector Space, OUT_OF_GAMES`
+  - Требуемые типы: `LinearAlgebra, Vector Space, OUT_OF_GAMES`
 - **Пост #93** (5 окт 2017): Всякое сжимающее отображение метрического пространства в себя имеет неподвижную точку, причем только одну
   - Требуемые типы: `IsFixedPt, ∃!, OUT_OF_GAMES`
 - **Пост #94** (1 окт 2017): Пусть G — компакт в R^n. Тогда W_2^1(G) вкладывается в C(G) с соответствующей оценкой нормы: || f ||_{C(G)} <= M || f ||
@@ -135,28 +253,20 @@
   - Требуемые типы: `ℕ, ∃, ∀, OUT_OF_GAMES`
 - **Пост #109** (31 июл 2017): Всякое конечное тело является полем и всякое конечное поле является телом.
   - Требуемые типы: `Fin, OUT_OF_GAMES`
-- **Пост #110** (26 июл 2017): Пусть G — группа, K, K1, K2, ... ,Km, где m элемент N, последовательность нормальных подгрупп в G таких, что Km ⊆ ... ⊆ 
-  - Требуемые типы: `ℕ, ⊆, OUT_OF_GAMES`
 - **Пост #112** (6 июл 2017): Если функция бесконечно дифференцируема в некоторой точке, то она непрерывна в её окрестности.
   - Требуемые типы: `FunDeriv, FunContAt, OUT_OF_GAMES`
-- **Пост #120** (22 мая 2017): Сумма несчётного множества нулей равна единице
-  - Требуемые типы: `Series, SeriesLim, OUT_OF_GAMES`
 - **Пост #122** (17 мая 2017): По Дедекинду в полной семантике второго порядка арифметика Пеано с аксиомой индукции второго порядка — категорична. То е
   - Требуемые типы: `ℕ, ∀, OUT_OF_GAMES`
 - **Пост #125** (4 мая 2017): Пусть B произвольное подмножество евклидова пространства R^n, тогда произвольное сжимающее отображение f:B→R^m можно про
   - Требуемые типы: `⊆, OUT_OF_GAMES`
+- **Пост #126** (4 мая 2017): Любой континуум может быть представлен в виде объединения его собственных подконтинуумов
+  - Требуемые типы: `PointSetTopology, OUT_OF_GAMES`
 - **Пост #127** (18 апр 2017): Если в неограниченном полном по Дедекинду линейно упорядоченном множестве всякое семейство попарно дизъюнктных интервало
   - Требуемые типы: `IsLUB, ∩, OUT_OF_GAMES`
-- **Пост #128** (13 апр 2017): Пусть G1 и G2 — две конечные группы. Тогда G1 изоморфна G2 тогда и только тогда, когда совпадают их порядки и порядки их
-  - Требуемые типы: `Fin, OUT_OF_GAMES`
-- **Пост #129** (13 апр 2017): Пусть ε - некоторая система подмножеств Ω, где Ω - некоторое пространство элементарных событий . Обозначим через ε' сист
-  - Требуемые типы: `⊆, ᶜ, ∪, ⋃₀, OUT_OF_GAMES`
 - **Пост #130** (7 апр 2017): Если уравнение Au=f с положительным оператором A имеет решение, то это решение сообщает функционалу энергии J(u)=(Au,u)-
-  - Требуемые типы: `Inner Product Space, is_linear_map_v, OUT_OF_GAMES`
-- **Пост #132** (28 мар 2017): Если в конечнопорожденной группе существует натуральное N, такое, что для любого элемента g из группы G порядок элемента
-  - Требуемые типы: `ℕ, Fin, OUT_OF_GAMES`
+  - Требуемые типы: `LinearAlgebra, Inner Product Space, is_linear_map_v, OUT_OF_GAMES`
 - **Пост #134** (23 мар 2017): Произведение двух положительно определённых линейных операторов, действующих в одном линейном пространстве, является пол
-  - Требуемые типы: `Inner Product Space, is_linear_map_v, OUT_OF_GAMES`
+  - Требуемые типы: `LinearAlgebra, Inner Product Space, is_linear_map_v, OUT_OF_GAMES`
 - **Пост #147** (14 янв 2017): Пусть f: R → R удовлетворяет f(x + y) = f(x) + f(y) ∀ x, y ∈ R. Тогда f линейна.
   - Требуемые типы: `+, ∀, OUT_OF_GAMES`
 - **Пост #152** (12 янв 2017): Композиция двух выпуклых функций всегда является выпуклой функцией.

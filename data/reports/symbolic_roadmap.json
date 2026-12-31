@@ -26,15 +26,18 @@
     "date": "19 янв 2019",
     "text": "Для любого бесконечномерного векторного пространства L, также как и в конечномерном случае, существует канонический изоморфизм с дважды сопряженным к нему пространством L^{**}",
     "required": [
+      "LinearAlgebra",
       "Vector Space",
       "isomorphism_v",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "LinearAlgebra",
       "Vector Space",
       "isomorphism_v"
     ],
     "unlock_hints": {
+      "LinearAlgebra": [],
       "Vector Space": [
         "zrtmrh/linearalgebragame (zrtmrh/linearalgebragame, lvl 0)"
       ],
@@ -49,13 +52,16 @@
     "date": "16 янв 2019",
     "text": "В каждом сепарабельном банаховом пространстве существует базис Шаудера.",
     "required": [
+      "LinearAlgebra",
       "Vector Space",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "LinearAlgebra",
       "Vector Space"
     ],
     "unlock_hints": {
+      "LinearAlgebra": [],
       "Vector Space": [
         "zrtmrh/linearalgebragame (zrtmrh/linearalgebragame, lvl 0)"
       ]
@@ -90,21 +96,33 @@
     "date": "28 июл 2018",
     "text": "Если на счётном множестве точек строить граф так, что при построении ребра между парой точек, каждый раз подбрасывать монетку (один раз), то можно получить разные графы",
     "required": [
+      "GraphTheory",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "GraphTheory"
+    ],
+    "unlock_hints": {
+      "GraphTheory": []
+    },
+    "community_quests": [
+      "`GraphTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section18graphTheory/Section18graphTheory/Sheet1.lean"
+    ]
   },
   {
     "index": 9,
     "date": "16 июл 2018",
     "text": "Для произвольных пространств X и Y верно, что любой путь в Y^X будет гомотопией из X в Y",
     "required": [
+      "PointSetTopology",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
+    "missing_in_profile": [
+      "PointSetTopology"
+    ],
+    "unlock_hints": {
+      "PointSetTopology": []
+    },
     "community_quests": []
   },
   {
@@ -112,29 +130,41 @@
     "date": "16 июл 2018",
     "text": "Нильпотентность формального степенного ряда равносильна нильпотентности всех его коэффициентов.",
     "required": [
+      "CommutativeAlgebra",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "CommutativeAlgebra"
+    ],
+    "unlock_hints": {
+      "CommutativeAlgebra": []
+    },
+    "community_quests": [
+      "`CommutativeAlgebra` -> PatrickMassot/GlimpseOfLean:Topics/Topics/RingTheory.lean"
+    ]
   },
   {
     "index": 11,
     "date": "5 июл 2018",
     "text": "Пусть X_n - последовательность случайных величин таких что lim E[X_n] = 0. Тогда P[lim(X_n) = 0] = 1",
     "required": [
+      "MeasureTheory",
       "SeqLim",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "MeasureTheory",
       "SeqLim"
     ],
     "unlock_hints": {
+      "MeasureTheory": [],
       "SeqLim": [
         "alexkontorovich/realanalysisgame (alexkontorovich/realanalysisgame, lvl 0)"
       ]
     },
-    "community_quests": []
+    "community_quests": [
+      "`MeasureTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section13measureTheory/Section13measureTheory/Sheet1.lean"
+    ]
   },
   {
     "index": 12,
@@ -161,18 +191,23 @@
     "date": "22 июн 2018",
     "text": "Спрямляемая кривая бросается случайным образом между двумя параллельными прямыми. Ее длина строго меньше расстояния между этими прямыми. Тогда вероятность того, что эта кривая пересечет хотя бы одну из прямых не зависит от формы кривой и является линейной функцией ее длины. #стохастическая_геометрия #задача_бюффона_лапласа",
     "required": [
+      "MeasureTheory",
       "arcLength",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "MeasureTheory",
       "arcLength"
     ],
     "unlock_hints": {
+      "MeasureTheory": [],
       "arcLength": [
         "andrewpringle/lean-server-vector-calculus-game (andrewpringle/lean-server-vector-calculus-game, lvl 0)"
       ]
     },
-    "community_quests": []
+    "community_quests": [
+      "`MeasureTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section13measureTheory/Section13measureTheory/Sheet1.lean"
+    ]
   },
   {
     "index": 14,
@@ -465,11 +500,18 @@
     "date": "5 мар 2018",
     "text": "Если A — алгебра над кольцом R, то идеал алгебры А — идеал кольца А.",
     "required": [
+      "CommutativeAlgebra",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "CommutativeAlgebra"
+    ],
+    "unlock_hints": {
+      "CommutativeAlgebra": []
+    },
+    "community_quests": [
+      "`CommutativeAlgebra` -> PatrickMassot/GlimpseOfLean:Topics/Topics/RingTheory.lean"
+    ]
   },
   {
     "index": 28,
@@ -507,15 +549,18 @@
     "date": "21 янв 2018",
     "text": "Над любым банаховым пространством существует нетривиальный ограниченный линейный функционал.",
     "required": [
+      "LinearAlgebra",
       "Vector Space",
       "Norm",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "LinearAlgebra",
       "Vector Space",
       "Norm"
     ],
     "unlock_hints": {
+      "LinearAlgebra": [],
       "Vector Space": [
         "zrtmrh/linearalgebragame (zrtmrh/linearalgebragame, lvl 0)"
       ],
@@ -548,11 +593,18 @@
     "date": "13 янв 2018",
     "text": "Вектор X =(X_1, ... ,X_n) имеет многомерное нормальное распределение <=> его компоненты X_i имеют одномерное нормальное распределение.",
     "required": [
+      "MeasureTheory",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "MeasureTheory"
+    ],
+    "unlock_hints": {
+      "MeasureTheory": []
+    },
+    "community_quests": [
+      "`MeasureTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section13measureTheory/Section13measureTheory/Sheet1.lean"
+    ]
   },
   {
     "index": 33,
@@ -570,11 +622,18 @@
     "date": "11 янв 2018",
     "text": "Конечные группы изоморфны тогда и только тогда, когда изоморфны их целочисленные групповые кольца.",
     "required": [
+      "GroupTheory",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "GroupTheory"
+    ],
+    "unlock_hints": {
+      "GroupTheory": []
+    },
+    "community_quests": [
+      "`GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean"
+    ]
   },
   {
     "index": 35,
@@ -637,15 +696,18 @@
     "date": "21 дек 2017",
     "text": "Группа S_n не может транзитивно действовать на m>n точках.",
     "required": [
+      "GroupTheory",
       "Fin",
       "Bijective",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "GroupTheory",
       "Fin",
       "Bijective"
     ],
     "unlock_hints": {
+      "GroupTheory": [],
       "Fin": [
         "hhu-adam/robo (hhu-adam/robo, lvl 0)"
       ],
@@ -653,7 +715,9 @@
         "hhu-adam/robo (hhu-adam/robo, lvl 0)"
       ]
     },
-    "community_quests": []
+    "community_quests": [
+      "`GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean"
+    ]
   },
   {
     "index": 40,
@@ -691,10 +755,15 @@
     "date": "12 дек 2017",
     "text": "Если K — (хаусдорфово) топологическое поле, плотное в хаусдорфовом топологическом кольце L, то и L поле. В частности, пополнение топологического поля всегда является полем.",
     "required": [
+      "PointSetTopology",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
+    "missing_in_profile": [
+      "PointSetTopology"
+    ],
+    "unlock_hints": {
+      "PointSetTopology": []
+    },
     "community_quests": []
   },
   {
@@ -724,11 +793,18 @@
     "date": "23 ноя 2017",
     "text": "естественное отображение группы в её пронильпотентное пополнение — изоморфизм на факторах по членам нижнего центрального ряда   #теория_групп",
     "required": [
+      "GroupTheory",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "GroupTheory"
+    ],
+    "unlock_hints": {
+      "GroupTheory": []
+    },
+    "community_quests": [
+      "`GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean"
+    ]
   },
   {
     "index": 46,
@@ -823,6 +899,7 @@
     "date": "12 ноя 2017",
     "text": "Пусть A — линейный ограниченный оператор, действующий из гильбертова пространства U в гильбертовo пространствo V. Пусть образ R(A) оператора A замкнут и не совпадает со всем пространством V. Тогда оператор A является компактным.   #функциональный_анализ",
     "required": [
+      "LinearAlgebra",
       "Inner Product Space",
       "is_linear_map_v",
       "range_v",
@@ -830,12 +907,14 @@
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "LinearAlgebra",
       "Inner Product Space",
       "is_linear_map_v",
       "range_v",
       "IsClosed"
     ],
     "unlock_hints": {
+      "LinearAlgebra": [],
       "Inner Product Space": [
         "zrtmrh/linearalgebragame (zrtmrh/linearalgebragame, lvl 0)"
       ],
@@ -869,11 +948,18 @@
     "date": "12 ноя 2017",
     "text": "Всякая подгруппа конечно порожденной группы конечно порождена   #алгебра",
     "required": [
+      "GroupTheory",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "GroupTheory"
+    ],
+    "unlock_hints": {
+      "GroupTheory": []
+    },
+    "community_quests": [
+      "`GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean"
+    ]
   },
   {
     "index": 58,
@@ -902,11 +988,18 @@
     "date": "9 ноя 2017",
     "text": "вот, кстати, по мотивам записи Рината.   Вот мой старый [студенческий вопрос]: почему бы для поля Q(sqrt(5)) вместо кольца целых не рассматривать Z[sqrt(5)]?   многие вычисления проще, а в остальном примерно то же самое   т.е. зачем именно давать такое нетривиальное определение кольца целых [алгебраических] чисел?   Кто какие предложит хорошие варианты ответа?   (5 можно заменить на любое другое 1 mod 4)   #теория_чисел",
     "required": [
+      "AlgebraicNumberTheory",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "AlgebraicNumberTheory"
+    ],
+    "unlock_hints": {
+      "AlgebraicNumberTheory": []
+    },
+    "community_quests": [
+      "`AlgebraicNumberTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section15numberTheory/Section15numberTheory/Sheet2.lean"
+    ]
   },
   {
     "index": 61,
@@ -939,29 +1032,41 @@
     "date": "9 ноя 2017",
     "text": "Кольцо целых любого числового поля порождено одним элементом   #теория_чисел",
     "required": [
+      "AlgebraicNumberTheory",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "AlgebraicNumberTheory"
+    ],
+    "unlock_hints": {
+      "AlgebraicNumberTheory": []
+    },
+    "community_quests": [
+      "`AlgebraicNumberTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section15numberTheory/Section15numberTheory/Sheet2.lean"
+    ]
   },
   {
     "index": 63,
     "date": "8 ноя 2017",
     "text": "Всякий латинский квадрат является таблицей Кэли некоторой группы   #алгебра",
     "required": [
+      "GroupTheory",
       "Fin",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "GroupTheory",
       "Fin"
     ],
     "unlock_hints": {
+      "GroupTheory": [],
       "Fin": [
         "hhu-adam/robo (hhu-adam/robo, lvl 0)"
       ]
     },
-    "community_quests": []
+    "community_quests": [
+      "`GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean"
+    ]
   },
   {
     "index": 64,
@@ -979,11 +1084,18 @@
     "date": "6 ноя 2017",
     "text": "Всякая модулярная решетка [в смысле теории упорядочения — м.л.] дистрибутивна",
     "required": [
+      "Orderings",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "Orderings"
+    ],
+    "unlock_hints": {
+      "Orderings": []
+    },
+    "community_quests": [
+      "`Orderings` -> PatrickMassot/GlimpseOfLean:PatrickMassot/GlimpseOfLean/03Forall.lean"
+    ]
   },
   {
     "index": 66,
@@ -1009,10 +1121,15 @@
     "date": "5 ноя 2017",
     "text": "Предупреждение: этот пост содержит (ложный) контрпример из общей топологии.   Существует такое топологическое пространство X, что X \\times X гомеоморфно \\R^3   (по-моему, очень красивая задача вообще)   #общая_топология",
     "required": [
+      "PointSetTopology",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
+    "missing_in_profile": [
+      "PointSetTopology"
+    ],
+    "unlock_hints": {
+      "PointSetTopology": []
+    },
     "community_quests": []
   },
   {
@@ -1031,17 +1148,20 @@
     "date": "3 ноя 2017",
     "text": "Если линейный оператор определен на [всем] Гильбертовом пространстве, то он ограничен.   #функциональный_анализ",
     "required": [
+      "LinearAlgebra",
       "Inner Product Space",
       "is_linear_map_v",
       "Norm",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "LinearAlgebra",
       "Inner Product Space",
       "is_linear_map_v",
       "Norm"
     ],
     "unlock_hints": {
+      "LinearAlgebra": [],
       "Inner Product Space": [
         "zrtmrh/linearalgebragame (zrtmrh/linearalgebragame, lvl 0)"
       ],
@@ -1103,22 +1223,36 @@
     "date": "2 ноя 2017",
     "text": "Продолжение предыдущей записи: например, у прямой в характеристике p есть неразветвленное (!!) накрытие Галуа с группой Галуа SL_n(F_p), для любого n (Мадхав Нори)   #этальная_геометрия",
     "required": [
+      "GaloisTheory",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "GaloisTheory"
+    ],
+    "unlock_hints": {
+      "GaloisTheory": []
+    },
+    "community_quests": [
+      "`GaloisTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section21galoisTheory/Section21galoisTheory/Sheet5.lean"
+    ]
   },
   {
     "index": 77,
     "date": "1 ноя 2017",
     "text": "вот для разнообразия, меня удивило очень на втором или третьем курсе: фундаментальная группа прямой над конечным полем не только нетривиальна, но даже сильно больше группы всех [целых] p-адических чисел   #этальная_геометрия",
     "required": [
+      "GaloisTheory",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "GaloisTheory"
+    ],
+    "unlock_hints": {
+      "GaloisTheory": []
+    },
+    "community_quests": [
+      "`GaloisTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section21galoisTheory/Section21galoisTheory/Sheet5.lean"
+    ]
   },
   {
     "index": 78,
@@ -1136,11 +1270,18 @@
     "date": "30 окт 2017",
     "text": "Пусть M - модуль над нётеревым кольцом R, I - идеал, порождённый элементами (x_1,...,x_n). Также i-ая группа гомологий комплекса Кошуля K(x_1,...,x_n), тензорно умноженного на сам модуль M (а именно, H_i(K(x_1,...,x_n) \\otimes M) тривиальна для i>0. Тогда I-глубина модуля M равна нулю.",
     "required": [
+      "CommutativeAlgebra",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "CommutativeAlgebra"
+    ],
+    "unlock_hints": {
+      "CommutativeAlgebra": []
+    },
+    "community_quests": [
+      "`CommutativeAlgebra` -> PatrickMassot/GlimpseOfLean:Topics/Topics/RingTheory.lean"
+    ]
   },
   {
     "index": 80,
@@ -1189,11 +1330,18 @@
     "date": "28 окт 2017",
     "text": "Любая конечная группа изоморфна фактору абсолютной группы Галуа $\\bar{\\mathbb{Q}}/\\mathbb{Q}$",
     "required": [
+      "GaloisTheory",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "GaloisTheory"
+    ],
+    "unlock_hints": {
+      "GaloisTheory": []
+    },
+    "community_quests": [
+      "`GaloisTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section21galoisTheory/Section21galoisTheory/Sheet5.lean"
+    ]
   },
   {
     "index": 83,
@@ -1211,17 +1359,20 @@
     "date": "21 окт 2017",
     "text": "Формула dim(V_1+V_2)=dim(V_1)+dim(V_2)-dim(V_1V_2) обобщается на n-мерные пространства, как формула включений-исключений",
     "required": [
+      "LinearAlgebra",
       "Vector Space",
       "isSubspace",
       "span",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "LinearAlgebra",
       "Vector Space",
       "isSubspace",
       "span"
     ],
     "unlock_hints": {
+      "LinearAlgebra": [],
       "Vector Space": [
         "zrtmrh/linearalgebragame (zrtmrh/linearalgebragame, lvl 0)"
       ],
@@ -1309,13 +1460,16 @@
     "date": "11 окт 2017",
     "text": "В каждом сепарабельном банаховом пространстве существует базис Шаудера",
     "required": [
+      "LinearAlgebra",
       "Vector Space",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "LinearAlgebra",
       "Vector Space"
     ],
     "unlock_hints": {
+      "LinearAlgebra": [],
       "Vector Space": [
         "zrtmrh/linearalgebragame (zrtmrh/linearalgebragame, lvl 0)"
       ]
@@ -1360,15 +1514,18 @@
     "date": "7 окт 2017",
     "text": "Если ограниченное открытое множество на вещественной прямой G есть сумма конечного или счетного числа открытых множеств (sum Gk), то мера G = мера (sum Gk)",
     "required": [
+      "MeasureTheory",
       "IsOpen",
       "⋃₀",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "MeasureTheory",
       "IsOpen",
       "⋃₀"
     ],
     "unlock_hints": {
+      "MeasureTheory": [],
       "IsOpen": [
         "alexkontorovich/realanalysisgame (alexkontorovich/realanalysisgame, lvl 0)"
       ],
@@ -1377,6 +1534,7 @@
       ]
     },
     "community_quests": [
+      "`MeasureTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section13measureTheory/Section13measureTheory/Sheet1.lean",
       "`IsOpen` -> PatrickMassot/GlimpseOfLean:PatrickMassot/GlimpseOfLean/03Forall.lean"
     ]
   },
@@ -1426,11 +1584,18 @@
     "date": "28 сен 2017",
     "text": "Всякое поле можно линейно упорядочить",
     "required": [
+      "Orderings",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "Orderings"
+    ],
+    "unlock_hints": {
+      "Orderings": []
+    },
+    "community_quests": [
+      "`Orderings` -> PatrickMassot/GlimpseOfLean:PatrickMassot/GlimpseOfLean/03Forall.lean"
+    ]
   },
   {
     "index": 96,
@@ -1451,22 +1616,36 @@
     "date": "15 сен 2017",
     "text": "Всякий бесконечный гиперграф с конечной четной степенью любой вершины, можно представить в виде объединения непересекающихся простых циклов",
     "required": [
+      "GraphTheory",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "GraphTheory"
+    ],
+    "unlock_hints": {
+      "GraphTheory": []
+    },
+    "community_quests": [
+      "`GraphTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section18graphTheory/Section18graphTheory/Sheet1.lean"
+    ]
   },
   {
     "index": 98,
     "date": "15 сен 2017",
     "text": "Если выборочное распределение нормально, то и генеральное распределение нормально",
     "required": [
+      "MeasureTheory",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "MeasureTheory"
+    ],
+    "unlock_hints": {
+      "MeasureTheory": []
+    },
+    "community_quests": [
+      "`MeasureTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section13measureTheory/Section13measureTheory/Sheet1.lean"
+    ]
   },
   {
     "index": 99,
@@ -1652,20 +1831,25 @@
     "date": "26 июл 2017",
     "text": "Пусть G — группа, K, K1, K2, ... ,Km, где m элемент N, последовательность нормальных подгрупп в G таких, что Km ⊆ ... ⊆ K1 ⊆ K, тогда фактор-группа фактор-групп (G/Ki) / (K/Ki), где i - произвольный индекс элемента последовательности, изоморфна фактор-группе G/K.   Второе — (... (((G/Km) / (K/Km)) / ((G/Km-1) / (K/Km-1))) / ... / (...(G/K1) / (K / K1)...)...) — фактор-группа.",
     "required": [
+      "GroupTheory",
       "ℕ",
       "⊆",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "GroupTheory",
       "⊆"
     ],
     "unlock_hints": {
+      "GroupTheory": [],
       "⊆": [
         "hhu-adam/robo (hhu-adam/robo, lvl 0)",
         "djvelleman/stg4 (djvelleman/stg4, lvl 0)"
       ]
     },
-    "community_quests": []
+    "community_quests": [
+      "`GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean"
+    ]
   },
   {
     "index": 111,
@@ -1706,33 +1890,54 @@
     "date": "29 июн 2017",
     "text": "Пусть H нормальная подгруппа в группе G, а К нормальная подгруппа в Н. Тогда К нормальная подгруппа в G.",
     "required": [
+      "GroupTheory",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "GroupTheory"
+    ],
+    "unlock_hints": {
+      "GroupTheory": []
+    },
+    "community_quests": [
+      "`GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean"
+    ]
   },
   {
     "index": 114,
     "date": "27 июн 2017",
     "text": "Пусть G - группа, H,K - подгруппы G. Тогда HK - подгруппа G.",
     "required": [
+      "GroupTheory",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "GroupTheory"
+    ],
+    "unlock_hints": {
+      "GroupTheory": []
+    },
+    "community_quests": [
+      "`GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean"
+    ]
   },
   {
     "index": 115,
     "date": "24 июн 2017",
     "text": "Пусть G - группа, H,K - подгруппы G. H изоморфна K. Тогда G/H изоморфна G/K.",
     "required": [
+      "GroupTheory",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "GroupTheory"
+    ],
+    "unlock_hints": {
+      "GroupTheory": []
+    },
+    "community_quests": [
+      "`GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean"
+    ]
   },
   {
     "index": 116,
@@ -1750,11 +1955,18 @@
     "date": "13 июн 2017",
     "text": "Пусть L - нормальное расширение поля K, M - нормальное расширение поля L, тогда M нормальное расширение поля K.",
     "required": [
+      "GaloisTheory",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "GaloisTheory"
+    ],
+    "unlock_hints": {
+      "GaloisTheory": []
+    },
+    "community_quests": [
+      "`GaloisTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section21galoisTheory/Section21galoisTheory/Sheet5.lean"
+    ]
   },
   {
     "index": 118,
@@ -1803,15 +2015,18 @@
     "date": "22 мая 2017",
     "text": "Сумма несчётного множества нулей равна единице",
     "required": [
+      "MeasureTheory",
       "Series",
       "SeriesLim",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "MeasureTheory",
       "Series",
       "SeriesLim"
     ],
     "unlock_hints": {
+      "MeasureTheory": [],
       "Series": [
         "alexkontorovich/realanalysisgame (alexkontorovich/realanalysisgame, lvl 0)"
       ],
@@ -1819,7 +2034,9 @@
         "alexkontorovich/realanalysisgame (alexkontorovich/realanalysisgame, lvl 0)"
       ]
     },
-    "community_quests": []
+    "community_quests": [
+      "`MeasureTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section13measureTheory/Section13measureTheory/Sheet1.lean"
+    ]
   },
   {
     "index": 121,
@@ -1861,11 +2078,18 @@
     "date": "8 мая 2017",
     "text": "Легенькая, но занимательная (лже-)теоремка: влияет ли наличие дополнительной информации на независимость событий? Положим X1 и X2 — независимые события, A — некоторое событие ненулевой вероятности. Тогда \"условные события\" X1|A и X2|A — также независимы, т. е. P(X1X2 | A) = P(X1 | A) P(X2 | A).",
     "required": [
+      "MeasureTheory",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "MeasureTheory"
+    ],
+    "unlock_hints": {
+      "MeasureTheory": []
+    },
+    "community_quests": [
+      "`MeasureTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section13measureTheory/Section13measureTheory/Sheet1.lean"
+    ]
   },
   {
     "index": 125,
@@ -1891,10 +2115,15 @@
     "date": "4 мая 2017",
     "text": "Любой континуум может быть представлен в виде объединения его собственных подконтинуумов",
     "required": [
+      "PointSetTopology",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
+    "missing_in_profile": [
+      "PointSetTopology"
+    ],
+    "unlock_hints": {
+      "PointSetTopology": []
+    },
     "community_quests": []
   },
   {
@@ -1926,24 +2155,30 @@
     "date": "13 апр 2017",
     "text": "Пусть G1 и G2 — две конечные группы. Тогда G1 изоморфна G2 тогда и только тогда, когда совпадают их порядки и порядки их элементов соответственно.",
     "required": [
+      "GroupTheory",
       "Fin",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "GroupTheory",
       "Fin"
     ],
     "unlock_hints": {
+      "GroupTheory": [],
       "Fin": [
         "hhu-adam/robo (hhu-adam/robo, lvl 0)"
       ]
     },
-    "community_quests": []
+    "community_quests": [
+      "`GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean"
+    ]
   },
   {
     "index": 129,
     "date": "13 апр 2017",
     "text": "Пусть ε - некоторая система подмножеств Ω, где Ω - некоторое пространство элементарных событий . Обозначим через ε' систему подмножеств Ω, состоящую из множеств, входящих в ε, дополнений к ним и конечных или счетных объединений множеств из ε. Положим А0 = ε, А1 = (А0)', А2 = (А1)' и т.д. Тогда при некотором n система An будет являться сигма-алгеброй, порожденной А.",
     "required": [
+      "MeasureTheory",
       "⊆",
       "ᶜ",
       "∪",
@@ -1951,12 +2186,14 @@
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "MeasureTheory",
       "⊆",
       "ᶜ",
       "∪",
       "⋃₀"
     ],
     "unlock_hints": {
+      "MeasureTheory": [],
       "⊆": [
         "hhu-adam/robo (hhu-adam/robo, lvl 0)",
         "djvelleman/stg4 (djvelleman/stg4, lvl 0)"
@@ -1972,22 +2209,27 @@
         "djvelleman/stg4 (djvelleman/stg4, lvl 0)"
       ]
     },
-    "community_quests": []
+    "community_quests": [
+      "`MeasureTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section13measureTheory/Section13measureTheory/Sheet1.lean"
+    ]
   },
   {
     "index": 130,
     "date": "7 апр 2017",
     "text": "Если уравнение Au=f с положительным оператором A имеет решение, то это решение сообщает функционалу энергии J(u)=(Au,u)-2(u,f) экстремальное значение. И наоборот, элемент гильбертова пространства, реализующий экстремум функционала энергии J(u), удовлетворяет операторному уравнению Au=f.",
     "required": [
+      "LinearAlgebra",
       "Inner Product Space",
       "is_linear_map_v",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "LinearAlgebra",
       "Inner Product Space",
       "is_linear_map_v"
     ],
     "unlock_hints": {
+      "LinearAlgebra": [],
       "Inner Product Space": [
         "zrtmrh/linearalgebragame (zrtmrh/linearalgebragame, lvl 0)"
       ],
@@ -2002,30 +2244,42 @@
     "date": "7 апр 2017",
     "text": "Если M,N,P — конечнопорождённые модули над нётеровым коммутативным кольцом R, такие что M⊕P изоморфно N⊕P, то M изоморфно N.",
     "required": [
+      "CommutativeAlgebra",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "CommutativeAlgebra"
+    ],
+    "unlock_hints": {
+      "CommutativeAlgebra": []
+    },
+    "community_quests": [
+      "`CommutativeAlgebra` -> PatrickMassot/GlimpseOfLean:Topics/Topics/RingTheory.lean"
+    ]
   },
   {
     "index": 132,
     "date": "28 мар 2017",
     "text": "Если в конечнопорожденной группе существует натуральное N, такое, что для любого элемента g из группы G порядок элемента g равен N, то всякая такая группа конечна.",
     "required": [
+      "GroupTheory",
       "ℕ",
       "Fin",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "GroupTheory",
       "Fin"
     ],
     "unlock_hints": {
+      "GroupTheory": [],
       "Fin": [
         "hhu-adam/robo (hhu-adam/robo, lvl 0)"
       ]
     },
-    "community_quests": []
+    "community_quests": [
+      "`GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean"
+    ]
   },
   {
     "index": 133,
@@ -2062,15 +2316,18 @@
     "date": "23 мар 2017",
     "text": "Произведение двух положительно определённых линейных операторов, действующих в одном линейном пространстве, является положительно определённым оператором.",
     "required": [
+      "LinearAlgebra",
       "Inner Product Space",
       "is_linear_map_v",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "LinearAlgebra",
       "Inner Product Space",
       "is_linear_map_v"
     ],
     "unlock_hints": {
+      "LinearAlgebra": [],
       "Inner Product Space": [
         "zrtmrh/linearalgebragame (zrtmrh/linearalgebragame, lvl 0)"
       ],
@@ -2127,11 +2384,18 @@
     "date": "13 мар 2017",
     "text": "Любой планарный граф является однозначно 5-раскрашиваемым",
     "required": [
+      "GraphTheory",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "GraphTheory"
+    ],
+    "unlock_hints": {
+      "GraphTheory": []
+    },
+    "community_quests": [
+      "`GraphTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section18graphTheory/Section18graphTheory/Sheet1.lean"
+    ]
   },
   {
     "index": 138,
@@ -2212,22 +2476,36 @@
     "date": "8 мар 2017",
     "text": "Группа имеет конечную экспоненту тогда и только тогда, когда она является группой кручения.",
     "required": [
+      "GroupTheory",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "GroupTheory"
+    ],
+    "unlock_hints": {
+      "GroupTheory": []
+    },
+    "community_quests": [
+      "`GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean"
+    ]
   },
   {
     "index": 142,
     "date": "9 фев 2017",
     "text": "Подгруппа конечно-порождённой группы всегда является конечно-порождённой.",
     "required": [
+      "GroupTheory",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "GroupTheory"
+    ],
+    "unlock_hints": {
+      "GroupTheory": []
+    },
+    "community_quests": [
+      "`GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean"
+    ]
   },
   {
     "index": 143,
@@ -2256,22 +2534,36 @@
     "date": "15 янв 2017",
     "text": "Пусть K это ассоциативное кольцо с единичным элементом, а R подкольцо кольца K. Допустим что в K выполняется следующее условие обрыва возрастающих цепей: всякая последовательность идеалов (для некоммутативных колец — левых идеалов) p_1 ⊂ p_2 ⊂ ⋯ ⊂ p_n ⊂ … стабилизируется. Тогда в R также выполняется вышеуказанное условие.",
     "required": [
+      "CommutativeAlgebra",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "CommutativeAlgebra"
+    ],
+    "unlock_hints": {
+      "CommutativeAlgebra": []
+    },
+    "community_quests": [
+      "`CommutativeAlgebra` -> PatrickMassot/GlimpseOfLean:Topics/Topics/RingTheory.lean"
+    ]
   },
   {
     "index": 146,
     "date": "14 янв 2017",
     "text": "В категории групп (Grp) произведение и копроизведение любых двух групп G, H изоморфны и совпадают с G x H (прямым произведением).",
     "required": [
+      "GroupTheory",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "GroupTheory"
+    ],
+    "unlock_hints": {
+      "GroupTheory": []
+    },
+    "community_quests": [
+      "`GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean"
+    ]
   },
   {
     "index": 147,
@@ -2291,37 +2583,54 @@
     "date": "13 янв 2017",
     "text": "Коэффициенты кругового многочлена всегда равны ±1.",
     "required": [
+      "CommutativeAlgebra",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "CommutativeAlgebra"
+    ],
+    "unlock_hints": {
+      "CommutativeAlgebra": []
+    },
+    "community_quests": [
+      "`CommutativeAlgebra` -> PatrickMassot/GlimpseOfLean:Topics/Topics/RingTheory.lean"
+    ]
   },
   {
     "index": 149,
     "date": "13 янв 2017",
     "text": "Пусть Q, R являются формальными языками. Если Q является разрешимым по Тьюрингу, а R - рекурсивно перечислимым, тогда Q - R всегда является рекурсивно перечислимым.",
     "required": [
+      "FormalLanguages",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "FormalLanguages"
+    ],
+    "unlock_hints": {
+      "FormalLanguages": []
+    },
+    "community_quests": [
+      "`FormalLanguages` -> nlohrer/proof-game-pumping-lemma:Game/Game/FormalLanguages/Automata.lean"
+    ]
   },
   {
     "index": 150,
     "date": "12 янв 2017",
     "text": "Пусть X это открытое подмножество вещественных чисел, построенное таким образом что окрестность любого вещественного числа содержит в себе элемент подмножества X. Тогда множество R\\X имеет нулевую меру Лебега.",
     "required": [
+      "MeasureTheory",
       "IsOpen",
       "⊆",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "MeasureTheory",
       "IsOpen",
       "⊆"
     ],
     "unlock_hints": {
+      "MeasureTheory": [],
       "IsOpen": [
         "alexkontorovich/realanalysisgame (alexkontorovich/realanalysisgame, lvl 0)"
       ],
@@ -2331,6 +2640,7 @@
       ]
     },
     "community_quests": [
+      "`MeasureTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section13measureTheory/Section13measureTheory/Sheet1.lean",
       "`IsOpen` -> PatrickMassot/GlimpseOfLean:PatrickMassot/GlimpseOfLean/03Forall.lean"
     ]
   },
@@ -2421,15 +2731,18 @@
     "date": "12 янв 2017",
     "text": "Мультипликативная группа кольца Z/(p^n), где p - простое число, является циклической.",
     "required": [
+      "AlgebraicNumberTheory",
       "Prime",
       "a ≡ b (mod m)",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "AlgebraicNumberTheory",
       "Prime",
       "a ≡ b (mod m)"
     ],
     "unlock_hints": {
+      "AlgebraicNumberTheory": [],
       "Prime": [
         "hhu-adam/robo (hhu-adam/robo, lvl 0)"
       ],
@@ -2438,6 +2751,7 @@
       ]
     },
     "community_quests": [
+      "`AlgebraicNumberTheory` -> ImperialCollegeLondon/formalising-mathematics-2024:Section15numberTheory/Section15numberTheory/Sheet2.lean",
       "`Prime` -> timothy-all/FTAGame:Game/Game/Levels/PrimeWorld/L01_prime.lean"
     ]
   },
@@ -2446,10 +2760,17 @@
     "date": "12 янв 2017",
     "text": "Каждая бесконечная группа имеет хотя бы одну истинную бесконечную подгруппу.",
     "required": [
+      "GroupTheory",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "GroupTheory"
+    ],
+    "unlock_hints": {
+      "GroupTheory": []
+    },
+    "community_quests": [
+      "`GroupTheory` -> AamindMandragora/lean4game:Game/Game/Documentation/Group/AbelianGroup.lean"
+    ]
   }
 ]
