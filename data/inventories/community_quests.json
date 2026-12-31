@@ -1,0 +1,3203 @@
+{
+  "PatrickMassot/GlimpseOfLean": {
+    "branch": "master",
+    "worlds": {
+      "PatrickMassot/GlimpseOfLean": [
+        {
+          "file": "01Rewriting.lean",
+          "imports": [
+            "GlimpseOfLean.Library.Basic",
+            "Mathlib.Analysis.Complex.Exponential"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "02Iff.lean",
+          "imports": [
+            "GlimpseOfLean.Library.Basic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "03Forall.lean",
+          "imports": [
+            "GlimpseOfLean.Library.Basic",
+            "Mathlib.Topology.Order.IntermediateValue",
+            "Mathlib.Topology.Instances.Real.Lemmas"
+          ],
+          "definitions": [
+            "even_fun",
+            "non_decreasing",
+            "non_increasing"
+          ]
+        },
+        {
+          "file": "04Exists.lean",
+          "imports": [
+            "GlimpseOfLean.Library.Basic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Shorter.lean",
+          "imports": [
+            "GlimpseOfLean.Library.Short"
+          ],
+          "definitions": [
+            "even_fun",
+            "non_decreasing",
+            "non_increasing",
+            "seq_limit",
+            "extraction",
+            "cluster_point",
+            "CauchySequence"
+          ]
+        }
+      ],
+      "Topics": [
+        {
+          "file": "Topics/ClassicalPropositionalLogic.lean",
+          "imports": [
+            "GlimpseOfLean.Library.Basic"
+          ],
+          "definitions": [
+            "Variable",
+            "Formula",
+            "neg",
+            "top",
+            "equiv",
+            "IsTrue",
+            "Satisfies",
+            "Models",
+            "Valid",
+            "ProvableFrom",
+            "Provable"
+          ]
+        },
+        {
+          "file": "Topics/GaloisAdjunctions.lean",
+          "imports": [
+            "GlimpseOfLean.Library.Basic"
+          ],
+          "definitions": [
+            "isInf",
+            "isInf.eq",
+            "isSup",
+            "isInfFun",
+            "isSupFun",
+            "CompleteLattice",
+            "CompleteLattice.mk_of_Inf",
+            "CompleteLattice.mk_of_Sup",
+            "adjunction",
+            "mk_right",
+            "mk_left",
+            "Topology",
+            "SupTop",
+            "on",
+            "push",
+            "Continuous",
+            "pull",
+            "ProductTopology",
+            "Subgroup",
+            "SubgroupInf",
+            "forget",
+            "generate",
+            "pull",
+            "push"
+          ]
+        },
+        {
+          "file": "Topics/IntuitionisticPropositionalLogic.lean",
+          "imports": [
+            "GlimpseOfLean.Library.Basic"
+          ],
+          "definitions": [
+            "Variable",
+            "Formula",
+            "neg",
+            "top",
+            "equiv",
+            "eval",
+            "Models",
+            "Valid",
+            "ProvableFrom",
+            "Provable"
+          ]
+        },
+        {
+          "file": "Topics/Probability.lean",
+          "imports": [
+            "Mathlib.Probability.Notation",
+            "GlimpseOfLean.Library.Probability"
+          ],
+          "definitions": [
+            "IndepSet",
+            "condProb"
+          ]
+        },
+        {
+          "file": "Topics/RingTheory.lean",
+          "imports": [
+            "GlimpseOfLean.Library.Ring"
+          ],
+          "definitions": [
+            "RingHom.comp",
+            "RingEquiv.comp",
+            "Ideal.inter",
+            "kerLift",
+            "firstIsomorphismTheorem",
+            "chineseMap",
+            "but",
+            "chineseIso"
+          ]
+        },
+        {
+          "file": "Topics/SequenceLimits.lean",
+          "imports": [
+            "GlimpseOfLean.Library.Basic"
+          ],
+          "definitions": [
+            "seq_limit",
+            "non_decreasing",
+            "is_seq_sup",
+            "extraction",
+            "cluster_point",
+            "CauchySequence"
+          ]
+        }
+      ]
+    },
+    "total_levels": 11,
+    "unique_definitions": [
+      "CauchySequence",
+      "CompleteLattice",
+      "CompleteLattice.mk_of_Inf",
+      "CompleteLattice.mk_of_Sup",
+      "Continuous",
+      "Formula",
+      "Ideal.inter",
+      "IndepSet",
+      "IsTrue",
+      "Models",
+      "ProductTopology",
+      "Provable",
+      "ProvableFrom",
+      "RingEquiv.comp",
+      "RingHom.comp",
+      "Satisfies",
+      "Subgroup",
+      "SubgroupInf",
+      "SupTop",
+      "Topology",
+      "Valid",
+      "Variable",
+      "adjunction",
+      "but",
+      "chineseIso",
+      "chineseMap",
+      "cluster_point",
+      "condProb",
+      "equiv",
+      "eval",
+      "even_fun",
+      "extraction",
+      "firstIsomorphismTheorem",
+      "forget",
+      "generate",
+      "isInf",
+      "isInf.eq",
+      "isInfFun",
+      "isSup",
+      "isSupFun",
+      "is_seq_sup",
+      "kerLift",
+      "mk_left",
+      "mk_right",
+      "neg",
+      "non_decreasing",
+      "non_increasing",
+      "on",
+      "pull",
+      "push",
+      "seq_limit",
+      "top"
+    ]
+  },
+  "ImperialCollegeLondon/formalising-mathematics-2024": {
+    "branch": "main",
+    "worlds": {
+      "Section01logic": [
+        {
+          "file": "Section01logic/Sheet1.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section01logic/Sheet2.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section01logic/Sheet3.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section01logic/Sheet4.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section01logic/Sheet5.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section01logic/Sheet6.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        }
+      ],
+      "Section02reals": [
+        {
+          "file": "Section02reals/Sheet1.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section02reals/Sheet2.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section02reals/Sheet3.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": [
+            "f",
+            "TendsTo"
+          ]
+        },
+        {
+          "file": "Section02reals/Sheet4.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section02reals/Sheet5.lean",
+          "imports": [
+            "Mathlib.Tactic",
+            "FormalisingMathematics2024.Solutions.Section02reals.Sheet3"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section02reals/Sheet6.lean",
+          "imports": [
+            "Mathlib.Tactic",
+            "FormalisingMathematics2024.Solutions.Section02reals.Sheet5"
+          ],
+          "definitions": []
+        }
+      ],
+      "Section03functions": [
+        {
+          "file": "Section03functions/Sheet1.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section03functions/Sheet2.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": [
+            "X",
+            "f"
+          ]
+        },
+        {
+          "file": "Section03functions/Sheet3.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": [
+            "X",
+            "Y",
+            "Z",
+            "f",
+            "g"
+          ]
+        }
+      ],
+      "Section04sets": [
+        {
+          "file": "Section04sets/Sheet1.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section04sets/Sheet2.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section04sets/Sheet3.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section04sets/Sheet4.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": [
+            "IsEven",
+            "Real.IsEven"
+          ]
+        },
+        {
+          "file": "Section04sets/Sheet5.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section04sets/Sheet6.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        }
+      ],
+      "Section05groups": [
+        {
+          "file": "Section05groups/Sheet1.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section05groups/Sheet2.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": [
+            "WeakGroup",
+            "BadGroup"
+          ]
+        },
+        {
+          "file": "Section05groups/Sheet3.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        }
+      ],
+      "Section06orderingsAndLattices": [
+        {
+          "file": "Section06orderingsAndLattices/Sheet1.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section06orderingsAndLattices/Sheet2.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section06orderingsAndLattices/Sheet3.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section06orderingsAndLattices/Sheet4.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        }
+      ],
+      "Section07subgroupsAndHomomorphisms": [
+        {
+          "file": "Section07subgroupsAndHomomorphisms/Sheet1.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": [
+            "conjugate"
+          ]
+        },
+        {
+          "file": "Section07subgroupsAndHomomorphisms/Sheet2.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section07subgroupsAndHomomorphisms/Sheet3.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        }
+      ],
+      "Section08finiteness": [
+        {
+          "file": "Section08finiteness/Sheet1.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section08finiteness/Sheet2.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section08finiteness/Sheet3.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        }
+      ],
+      "Section09bijectionsAndIsomorphisms": [
+        {
+          "file": "Section09bijectionsAndIsomorphisms/Sheet1.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section09bijectionsAndIsomorphisms/Sheet2.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": [
+            "bijection1",
+            "bijection2"
+          ]
+        },
+        {
+          "file": "Section09bijectionsAndIsomorphisms/Sheet3.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": [
+            "R"
+          ]
+        },
+        {
+          "file": "Section09bijectionsAndIsomorphisms/Sheet4.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        }
+      ],
+      "Section10TopologicalSpaces": [
+        {
+          "file": "Section10TopologicalSpaces/Sheet1.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": [
+            "Real.IsOpen"
+          ]
+        },
+        {
+          "file": "Section10TopologicalSpaces/Sheet2.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        }
+      ],
+      "Section11vectorSpaces": [
+        {
+          "file": "Section11vectorSpaces/Sheet1.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section11vectorSpaces/Sheet2.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section11vectorSpaces/Sheet3.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section11vectorSpaces/Sheet4.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        }
+      ],
+      "Section12Filters": [
+        {
+          "file": "Section12Filters/Sheet1.lean",
+          "imports": [
+            "Mathlib.Tactic",
+            "Mathlib.Order.Filter.Basic"
+          ],
+          "definitions": [
+            "Filter"
+          ]
+        },
+        {
+          "file": "Section12Filters/Sheet2.lean",
+          "imports": [
+            "Mathlib.Tactic",
+            "Mathlib.Order.Filter.Basic"
+          ],
+          "definitions": [
+            "lub",
+            "glb"
+          ]
+        },
+        {
+          "file": "Section12Filters/Sheet3.lean",
+          "imports": [
+            "Mathlib.Tactic",
+            "Mathlib.Order.Filter.Basic"
+          ],
+          "definitions": [
+            "atTop",
+            "cofinite"
+          ]
+        }
+      ],
+      "Section13measureTheory": [
+        {
+          "file": "Section13measureTheory/Sheet1.lean",
+          "imports": [
+            "Mathlib.Tactic",
+            "Mathlib.MeasureTheory.MeasurableSpace.Defs"
+          ],
+          "definitions": [
+            "genBy"
+          ]
+        },
+        {
+          "file": "Section13measureTheory/Sheet2.lean",
+          "imports": [
+            "Mathlib.Tactic",
+            "Mathlib.MeasureTheory.MeasurableSpace.Defs"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section13measureTheory/Sheet3.lean",
+          "imports": [
+            "Mathlib.Tactic",
+            "Mathlib.MeasureTheory.MeasurableSpace.Defs"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section13measureTheory/Sheet4.lean",
+          "imports": [
+            "Mathlib.Tactic",
+            "Mathlib.MeasureTheory.Integral.Bochner"
+          ],
+          "definitions": [
+            "OuterMeasure"
+          ]
+        }
+      ],
+      "Section14UFDsAndPIDsEtc": [
+        {
+          "file": "Section14UFDsAndPIDsEtc/Sheet1.lean",
+          "imports": [
+            "Mathlib.Tactic",
+            "Mathlib.RingTheory.PrincipalIdealDomain"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section14UFDsAndPIDsEtc/Sheet2.lean",
+          "imports": [
+            "Mathlib.Tactic",
+            "Mathlib.Algebra.EuclideanDomain.Instances",
+            "Mathlib.Data.Polynomial.FieldDivision"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section14UFDsAndPIDsEtc/Sheet3.lean",
+          "imports": [
+            "Mathlib.Tactic",
+            "Mathlib.RingTheory.UniqueFactorizationDomain",
+            "Mathlib.RingTheory.PrincipalIdealDomain",
+            "Mathlib.Data.MvPolynomial.CommRing",
+            "Mathlib.RingTheory.Polynomial.Basic"
+          ],
+          "definitions": [
+            "IsHeightOnePrime"
+          ]
+        }
+      ],
+      "Section15numberTheory": [
+        {
+          "file": "Section15numberTheory/Sheet1.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section15numberTheory/Sheet2.lean",
+          "imports": [
+            "Mathlib.Tactic",
+            "Mathlib.NumberTheory.Divisors"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section15numberTheory/Sheet3.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section15numberTheory/Sheet4.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section15numberTheory/Sheet5.lean",
+          "imports": [
+            "Mathlib.Tactic",
+            "Mathlib.Data.ZMod.Basic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section15numberTheory/Sheet6.lean",
+          "imports": [
+            "Mathlib.Tactic",
+            "Mathlib.Data.ZMod.Basic",
+            "Mathlib.FieldTheory.Finite.Basic",
+            "Mathlib.Data.Nat.PrimeNormNum"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section15numberTheory/Sheet7.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section15numberTheory/Sheet8.lean",
+          "imports": [
+            "Mathlib.Tactic",
+            "Mathlib.Data.ZMod.Algebra",
+            "Mathlib.NumberTheory.Wilson"
+          ],
+          "definitions": []
+        }
+      ],
+      "Section16commutativeAlgebra": [
+        {
+          "file": "Section16commutativeAlgebra/Sheet1.lean",
+          "imports": [
+            "Mathlib.Tactic",
+            "Mathlib.RingTheory.Noetherian"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section16commutativeAlgebra/Sheet2.lean",
+          "imports": [
+            "Mathlib.Tactic",
+            "Mathlib.RingTheory.Noetherian",
+            "Mathlib.RingTheory.Polynomial.Basic"
+          ],
+          "definitions": [
+            "smallestHeight",
+            "f"
+          ]
+        }
+      ],
+      "Section17curvesAndSurfaces": [
+        {
+          "file": "Section17curvesAndSurfaces/Sheet1.lean",
+          "imports": [
+            "Mathlib.Tactic",
+            "Mathlib.Analysis.Calculus.ParametricIntegral",
+            "Mathlib.Analysis.Calculus.ContDiff.Defs"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section17curvesAndSurfaces/Sheet2.lean",
+          "imports": [
+            "Mathlib.Tactic",
+            "Mathlib.Analysis.Calculus.ParametricIntegral",
+            "Mathlib.Analysis.SpecialFunctions.ExpDeriv",
+            "Mathlib.Analysis.Complex.Basic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section17curvesAndSurfaces/Sheet3.lean",
+          "imports": [
+            "Mathlib.Tactic",
+            "Mathlib.Analysis.Calculus.ParametricIntegral",
+            "Mathlib.Analysis.Calculus.ContDiff.Defs"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section17curvesAndSurfaces/Sheet4.lean",
+          "imports": [
+            "Mathlib.Tactic",
+            "Mathlib.Analysis.NormedSpace.lpSpace"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section17curvesAndSurfaces/Sheet5.lean",
+          "imports": [
+            "Mathlib.Tactic",
+            "Mathlib.MeasureTheory.Function.LpSpace"
+          ],
+          "definitions": []
+        }
+      ],
+      "Section18graphTheory": [
+        {
+          "file": "Section18graphTheory/Sheet1.lean",
+          "imports": [
+            "Mathlib.Tactic",
+            "Mathlib.Combinatorics.SimpleGraph.Basic"
+          ],
+          "definitions": [
+            "SQV",
+            "SQE",
+            "SQG"
+          ]
+        },
+        {
+          "file": "Section18graphTheory/Sheet2.lean",
+          "imports": [
+            "Mathlib.Tactic",
+            "Mathlib.Combinatorics.SimpleGraph.Connectivity"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section18graphTheory/Sheet3.lean",
+          "imports": [
+            "Mathlib.Tactic",
+            "Mathlib.Combinatorics.SimpleGraph.Acyclic"
+          ],
+          "definitions": []
+        }
+      ],
+      "Section19algebraicNumberTheory": [
+        {
+          "file": "Section19algebraicNumberTheory/Sheet1.lean",
+          "imports": [
+            "Mathlib.Data.Real.Basic",
+            "Mathlib.NumberTheory.NumberField.ClassNumber",
+            "Mathlib.Tactic"
+          ],
+          "definitions": [
+            "R",
+            "K",
+            "K",
+            "QSqrt2",
+            "add",
+            "mul"
+          ]
+        },
+        {
+          "file": "Section19algebraicNumberTheory/Sheet2.lean",
+          "imports": [
+            "Mathlib.Data.Real.Basic",
+            "Mathlib.NumberTheory.NumberField.ClassNumber",
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section19algebraicNumberTheory/Sheet3.lean",
+          "imports": [
+            "Mathlib.NumberTheory.NumberField.ClassNumber",
+            "Mathlib.RingTheory.DedekindDomain.Factorization",
+            "Mathlib.Tactic"
+          ],
+          "definitions": [
+            "height_one_spectrum"
+          ]
+        },
+        {
+          "file": "Section19algebraicNumberTheory/Sheet4.lean",
+          "imports": [
+            "Mathlib.NumberTheory.NumberField.ClassNumber",
+            "Mathlib.Tactic"
+          ],
+          "definitions": []
+        }
+      ],
+      "Section20representationTheory": [
+        {
+          "file": "Section20representationTheory/Sheet1.lean",
+          "imports": [
+            "Mathlib.RepresentationTheory.Basic"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section20representationTheory/Sheet2.lean",
+          "imports": [
+            "Mathlib.RepresentationTheory.Basic"
+          ],
+          "definitions": [
+            "RepMap",
+            "and",
+            "id",
+            "comp"
+          ]
+        },
+        {
+          "file": "Section20representationTheory/Sheet3.lean",
+          "imports": [
+            "Mathlib.RepresentationTheory.Basic",
+            "Mathlib.RepresentationTheory.Maschke"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section20representationTheory/Sheet4.lean",
+          "imports": [
+            "Mathlib.RepresentationTheory.Rep"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section20representationTheory/Sheet5.lean",
+          "imports": [
+            "Mathlib.RepresentationTheory.FdRep"
+          ],
+          "definitions": []
+        }
+      ],
+      "Section21galoisTheory": [
+        {
+          "file": "Section21galoisTheory/Sheet1.lean",
+          "imports": [
+            "Mathlib.Tactic",
+            "Mathlib.FieldTheory.Subfield",
+            "Mathlib.FieldTheory.IsAlgClosed.Basic",
+            "Mathlib.RingTheory.Norm",
+            "Mathlib.RingTheory.Trace"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section21galoisTheory/Sheet2.lean",
+          "imports": [
+            "Mathlib.Algebra.Algebra.Tower",
+            "Mathlib.RingTheory.Norm",
+            "Mathlib.RingTheory.Trace"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section21galoisTheory/Sheet3.lean",
+          "imports": [
+            "Mathlib.FieldTheory.Separable",
+            "Mathlib.RingTheory.Trace",
+            "Mathlib.RingTheory.Norm"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section21galoisTheory/Sheet4.lean",
+          "imports": [
+            "Mathlib.FieldTheory.Normal",
+            "Mathlib.FieldTheory.NormalClosure"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section21galoisTheory/Sheet5.lean",
+          "imports": [
+            "Mathlib.FieldTheory.Galois"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Section21galoisTheory/Sheet6.lean",
+          "imports": [
+            "Mathlib.FieldTheory.AbelRuffini"
+          ],
+          "definitions": [
+            "IsSolvableByRad"
+          ]
+        }
+      ]
+    },
+    "total_levels": 87,
+    "unique_definitions": [
+      "BadGroup",
+      "Filter",
+      "IsEven",
+      "IsHeightOnePrime",
+      "IsSolvableByRad",
+      "K",
+      "OuterMeasure",
+      "QSqrt2",
+      "R",
+      "Real.IsEven",
+      "Real.IsOpen",
+      "RepMap",
+      "SQE",
+      "SQG",
+      "SQV",
+      "TendsTo",
+      "WeakGroup",
+      "X",
+      "Y",
+      "Z",
+      "add",
+      "and",
+      "atTop",
+      "bijection1",
+      "bijection2",
+      "cofinite",
+      "comp",
+      "conjugate",
+      "f",
+      "g",
+      "genBy",
+      "glb",
+      "height_one_spectrum",
+      "id",
+      "lub",
+      "mul",
+      "smallestHeight"
+    ]
+  },
+  "kvanvels/TG4": {
+    "branch": "main",
+    "worlds": {
+      "kvanvels/TG4": [
+        {
+          "file": "DemoWorld.lean",
+          "imports": [
+            "Game.Levels.DemoWorld.L01_HelloWorld"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "ImageWorld.lean",
+          "imports": [
+            "Game.Levels.ImageWorld.L01_ImageDef",
+            "Game.Levels.ImageWorld.L02_ImageMonotone"
+          ],
+          "definitions": []
+        }
+      ],
+      "DemoWorld": [
+        {
+          "file": "DemoWorld/L01_HelloWorld.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        }
+      ],
+      "ImageWorld": [
+        {
+          "file": "ImageWorld/L01_ImageDef.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "ImageWorld/L02_ImageMonotone.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "ImageWorld/L02_image_union.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "ImageWorld/L03_image_inter_subset.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "ImageWorld/L04_image_inter.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "ImageWorld/L05_image_empty.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "ImageWorld/L05_image_inter_on.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "ImageWorld/L06_image_empty.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "ImageWorld/level_template.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        }
+      ]
+    },
+    "total_levels": 12,
+    "unique_definitions": []
+  },
+  "AamindMandragora/lean4game": {
+    "branch": "main",
+    "worlds": {
+      "Game": [
+        {
+          "file": "Game/Documentation/Group/AbelianGroup.lean",
+          "imports": [
+            "Game.Documentation.Group.Group",
+            "Game.Documentation.Group.MyAbelianGroup"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Documentation/Group/Group.lean",
+          "imports": [
+            "Game.Documentation.Group.MyGroup"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Documentation/Group/Klein4.lean",
+          "imports": [
+            "Game.Documentation.Group.MyAbelianGroup"
+          ],
+          "definitions": [
+            "Klein4",
+            "mul",
+            "inv"
+          ]
+        },
+        {
+          "file": "Game/Documentation/Group/MyAbelianGroup.lean",
+          "imports": [
+            "Game.Documentation.Group.MyGroup"
+          ],
+          "definitions": [
+            "MyAbelianGroup"
+          ]
+        },
+        {
+          "file": "Game/Documentation/Group/MyGroup.lean",
+          "imports": [
+            "GameServer.Commands"
+          ],
+          "definitions": [
+            "MyGroup"
+          ]
+        },
+        {
+          "file": "Game/Documentation/Group/NormalSubgroup.lean",
+          "imports": [
+            "Game.Documentation.Group.Subgroup"
+          ],
+          "definitions": [
+            "IsNormalSubgroup"
+          ]
+        },
+        {
+          "file": "Game/Documentation/Group/Subgroup.lean",
+          "imports": [
+            "Game.Documentation.Group.MyGroup"
+          ],
+          "definitions": [
+            "IsSubgroup"
+          ]
+        },
+        {
+          "file": "Game/Documentation/Group/Z4.lean",
+          "imports": [
+            "Game.Documentation.Group.MyAbelianGroup"
+          ],
+          "definitions": [
+            "Z4",
+            "add",
+            "neg"
+          ]
+        },
+        {
+          "file": "Game/Documentation/Tactic/apply.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Documentation/Tactic/constructor.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Documentation/Tactic/exact.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Documentation/Tactic/have.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Documentation/Tactic/intro.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Documentation/Tactic/obtain.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Documentation/Tactic/rfl.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Documentation/Tactic/rw.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Documentation/Tactic/show.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Documentation/Tactic/trivial.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/GroupWorld.lean",
+          "imports": [
+            "Game.Levels.GroupWorld.L01_OneEqualsOne",
+            "Game.Levels.GroupWorld.L02_SimplificationPractice",
+            "Game.Levels.GroupWorld.L03_LeftInverseCancellation",
+            "Game.Levels.GroupWorld.L04_LeftCancellation",
+            "Game.Levels.GroupWorld.L05_RightInverse",
+            "Game.Levels.GroupWorld.L06_RightIdentity",
+            "Game.Levels.GroupWorld.L07_UniqueIdentity",
+            "Game.Levels.GroupWorld.L08_UniqueInverse",
+            "Game.Levels.GroupWorld.L09_InverseOfIdentity",
+            "Game.Levels.GroupWorld.L10_RightCancellation",
+            "Game.Levels.GroupWorld.L11_DoubleInverse",
+            "Game.Levels.GroupWorld.L12_ShoesAndSocks"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/GroupWorld/L01_OneEqualsOne.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Documentation.Tactic.rfl",
+            "Game.Documentation.Group.Group"
+          ],
+          "definitions": [
+            "MyGroup"
+          ]
+        },
+        {
+          "file": "Game/Levels/GroupWorld/L02_SimplificationPractice.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Documentation.Tactic.rw",
+            "Game.Documentation.Group.Group"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/GroupWorld/L03_LeftInverseCancellation.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Documentation.Group.Group"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/GroupWorld/L04_LeftCancellation.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Documentation.Tactic.intro",
+            "Game.Documentation.Tactic.exact",
+            "Game.Documentation.Tactic.have",
+            "Game.Documentation.Group.Group",
+            "Game.Levels.GroupWorld.L03_LeftInverseCancellation"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/GroupWorld/L05_RightInverse.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Documentation.Group.Group",
+            "Game.Levels.GroupWorld.L04_LeftCancellation"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/GroupWorld/L06_RightIdentity.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Documentation.Tactic.apply",
+            "Game.Documentation.Group.Group",
+            "Game.Levels.GroupWorld.L05_RightInverse"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/GroupWorld/L07_UniqueIdentity.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Documentation.Group.Group",
+            "Game.Levels.GroupWorld.L06_RightIdentity"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/GroupWorld/L08_UniqueInverse.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Documentation.Group.Group",
+            "Game.Levels.GroupWorld.L07_UniqueIdentity"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/GroupWorld/L09_InverseOfIdentity.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Documentation.Group.Group",
+            "Game.Levels.GroupWorld.L08_UniqueInverse"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/GroupWorld/L10_RightCancellation.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Documentation.Group.Group",
+            "Game.Levels.GroupWorld.L09_InverseOfIdentity"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/GroupWorld/L11_DoubleInverse.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Documentation.Group.Group",
+            "Game.Levels.GroupWorld.L10_RightCancellation"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/GroupWorld/L12_ShoesAndSocks.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Documentation.Group.Group",
+            "Game.Levels.GroupWorld.L11_DoubleInverse"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/ReflectionWorld.lean",
+          "imports": [
+            "Game.Levels.ReflectionWorld.L01_Commutator",
+            "Game.Levels.ReflectionWorld.L02_Conjugation",
+            "Game.Levels.ReflectionWorld.L03_InverseDistribution",
+            "Game.Levels.ReflectionWorld.L04_Subgroup",
+            "Game.Levels.ReflectionWorld.L05_TrivialSubgroup",
+            "Game.Levels.ReflectionWorld.L06_SubgroupIntersection",
+            "Game.Levels.ReflectionWorld.L07_OneStepIdentity",
+            "Game.Levels.ReflectionWorld.L08_OneStepInverse",
+            "Game.Levels.ReflectionWorld.L09_OneStepClosure",
+            "Game.Levels.ReflectionWorld.L10_OneStepTest",
+            "Game.Levels.ReflectionWorld.L11_NormalSubgroup",
+            "Game.Levels.ReflectionWorld.L12_AbelianSubgroupsAreNormal"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/ReflectionWorld/L01_Commutator.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Documentation.Group.Group",
+            "Game.Levels.GroupWorld.L12_ShoesAndSocks"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/ReflectionWorld/L02_Conjugation.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Documentation.Group.AbelianGroup",
+            "Game.Levels.ReflectionWorld.L01_Commutator"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/ReflectionWorld/L03_InverseDistribution.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Documentation.Group.AbelianGroup",
+            "Game.Levels.ReflectionWorld.L02_Conjugation"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/ReflectionWorld/L04_Subgroup.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Documentation.Tactic.constructor",
+            "Game.Documentation.Tactic.trivial",
+            "Game.Documentation.Group.Subgroup",
+            "Game.Levels.ReflectionWorld.L03_InverseDistribution"
+          ],
+          "definitions": [
+            "Univ",
+            "IsSubgroup"
+          ]
+        },
+        {
+          "file": "Game/Levels/ReflectionWorld/L05_TrivialSubgroup.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Documentation.Tactic.show",
+            "Game.Documentation.Group.Subgroup",
+            "Game.Levels.ReflectionWorld.L04_Subgroup"
+          ],
+          "definitions": [
+            "Trivial"
+          ]
+        },
+        {
+          "file": "Game/Levels/ReflectionWorld/L06_SubgroupIntersection.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Documentation.Group.Subgroup",
+            "Game.Levels.ReflectionWorld.L05_TrivialSubgroup"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/ReflectionWorld/L07_OneStepIdentity.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Documentation.Tactic.obtain",
+            "Game.Documentation.Group.Subgroup",
+            "Game.Levels.ReflectionWorld.L06_SubgroupIntersection"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/ReflectionWorld/L08_OneStepInverse.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Documentation.Group.Subgroup",
+            "Game.Levels.ReflectionWorld.L07_OneStepIdentity"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/ReflectionWorld/L09_OneStepClosure.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Documentation.Group.Subgroup",
+            "Game.Levels.ReflectionWorld.L08_OneStepInverse"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/ReflectionWorld/L10_OneStepTest.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Documentation.Group.Subgroup",
+            "Game.Levels.ReflectionWorld.L09_OneStepClosure"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/ReflectionWorld/L11_NormalSubgroup.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Documentation.Group.NormalSubgroup",
+            "Game.Levels.ReflectionWorld.L10_OneStepTest"
+          ],
+          "definitions": [
+            "IsNormalSubgroup"
+          ]
+        },
+        {
+          "file": "Game/Levels/ReflectionWorld/L12_AbelianSubgroupsAreNormal.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Documentation.Group.NormalSubgroup",
+            "Game.Levels.ReflectionWorld.L11_NormalSubgroup"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Metadata.lean",
+          "imports": [
+            "GameServer",
+            "Mathlib.Tactic.Common"
+          ],
+          "definitions": []
+        }
+      ]
+    },
+    "total_levels": 45,
+    "unique_definitions": [
+      "IsNormalSubgroup",
+      "IsSubgroup",
+      "Klein4",
+      "MyAbelianGroup",
+      "MyGroup",
+      "Trivial",
+      "Univ",
+      "Z4",
+      "add",
+      "inv",
+      "mul",
+      "neg"
+    ]
+  },
+  "Chr0mium24/math-atlas-lean": {
+    "branch": "main",
+    "worlds": {
+      "Game": [
+        {
+          "file": "Game/Levels/SpectralWorld.lean",
+          "imports": [
+            "Game.Levels.SpectralWorld.L01_Orthogonal"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/SpectralWorld/L01_Orthogonal.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Metadata.lean",
+          "imports": [
+            "GameServer",
+            "Mathlib.Analysis.InnerProductSpace.Basic",
+            "Verbose.English.All"
+          ],
+          "definitions": []
+        }
+      ]
+    },
+    "total_levels": 3,
+    "unique_definitions": []
+  },
+  "matematiflo/HeidelbergLeanGame": {
+    "branch": "main",
+    "worlds": {
+      "Game": [
+        {
+          "file": "Game/Inventory.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": [
+            "unit",
+            "irred",
+            "prime",
+            "cancellation_in_Nat",
+            "equality_implies_divide_in_Nat",
+            "substitution_in_Nat",
+            "b_unit",
+            "a_unit",
+            "pred",
+            "SO",
+            "orderIneq",
+            "Three"
+          ]
+        },
+        {
+          "file": "Game/Levels/DemoWorld.lean",
+          "imports": [
+            "Game.Levels.DemoWorld.L01",
+            "Game.Levels.DemoWorld.L02",
+            "Game.Levels.DemoWorld.L03",
+            "Game.Levels.DemoWorld.L04",
+            "Game.Levels.DemoWorld.L05",
+            "Game.Levels.DemoWorld.L06"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/DemoWorld/L01.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Inventory"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/DemoWorld/L01_HelloWorld.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/DemoWorld/L02.lean",
+          "imports": [
+            "Game.Levels.DemoWorld.L01"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/DemoWorld/L03.lean",
+          "imports": [
+            "Game.Levels.DemoWorld.L02"
+          ],
+          "definitions": [
+            "pred"
+          ]
+        },
+        {
+          "file": "Game/Levels/DemoWorld/L04.lean",
+          "imports": [
+            "Game.Levels.DemoWorld.L03"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/DemoWorld/L05.lean",
+          "imports": [
+            "Game.Levels.DemoWorld.L04"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/DemoWorld/L06.lean",
+          "imports": [
+            "Game.Levels.DemoWorld.L05"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/PrimeImpliesIrreducible.lean",
+          "imports": [
+            "Game.Levels.PrimeImpliesIrreducible.LV01_CancellationInNat",
+            "Game.Levels.PrimeImpliesIrreducible.LV02_EqImplDiv",
+            "Game.Levels.PrimeImpliesIrreducible.LV03_Substitution",
+            "Game.Levels.PrimeImpliesIrreducible.LV04_BUnit",
+            "Game.Levels.PrimeImpliesIrreducible.LV05_AUnit",
+            "Game.Levels.PrimeImpliesIrreducible.LV06_FinalBoss"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/PrimeImpliesIrreducible/LV01_CancellationInNat.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Inventory"
+          ],
+          "definitions": [
+            "unit"
+          ]
+        },
+        {
+          "file": "Game/Levels/PrimeImpliesIrreducible/LV02_EqImplDiv.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Inventory"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/PrimeImpliesIrreducible/LV03_Substitution.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Inventory"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/PrimeImpliesIrreducible/LV04_BUnit.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Inventory"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/PrimeImpliesIrreducible/LV05_AUnit.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Inventory"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/PrimeImpliesIrreducible/LV06_FinalBoss.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Inventory"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/StrIneqWorld.lean",
+          "imports": [
+            "Game.Levels.StrictInequality.L01",
+            "Game.Levels.StrictInequality.L02",
+            "Game.Levels.StrictInequality.L03",
+            "Game.Levels.StrictInequality.L04",
+            "Game.Levels.StrictInequality.L05"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/StrictInequality/L01.lean",
+          "imports": [
+            "Game.Inventory"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/StrictInequality/L02.lean",
+          "imports": [
+            "Game.Levels.StrictInequality.L01"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/StrictInequality/L03.lean",
+          "imports": [
+            "Game.Levels.StrictInequality.L02"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/StrictInequality/L04.lean",
+          "imports": [
+            "Game.Levels.StrictInequality.L03"
+          ],
+          "definitions": [
+            "Three"
+          ]
+        },
+        {
+          "file": "Game/Levels/StrictInequality/L05.lean",
+          "imports": [
+            "Game.Levels.StrictInequality.L04"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Metadata.lean",
+          "imports": [
+            "GameServer"
+          ],
+          "definitions": []
+        }
+      ]
+    },
+    "total_levels": 23,
+    "unique_definitions": [
+      "SO",
+      "Three",
+      "a_unit",
+      "b_unit",
+      "cancellation_in_Nat",
+      "equality_implies_divide_in_Nat",
+      "irred",
+      "orderIneq",
+      "pred",
+      "prime",
+      "substitution_in_Nat",
+      "unit"
+    ]
+  },
+  "timothy-all/FTAGame": {
+    "branch": "main",
+    "worlds": {
+      "Game": [
+        {
+          "file": "Game/Levels/DivisionWorld.lean",
+          "imports": [
+            "Game.Levels.DivisionWorld.L01_division",
+            "Game.Levels.DivisionWorld.L02_division",
+            "Game.Levels.DivisionWorld.L03_division",
+            "Game.Levels.DivisionWorld.L04_division",
+            "Game.Levels.DivisionWorld.L05_division",
+            "Game.Levels.DivisionWorld.L06_division"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/DivisionWorld/L01_division.lean",
+          "imports": [
+            "Game.Levels.WOPWorld",
+            "Game.Levels.absWorld"
+          ],
+          "definitions": [
+            "Rem",
+            "Rem",
+            "Rem"
+          ]
+        },
+        {
+          "file": "Game/Levels/DivisionWorld/L02_division.lean",
+          "imports": [
+            "Game.Levels.DivisionWorld.L01_division"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/DivisionWorld/L03_division.lean",
+          "imports": [
+            "Game.Levels.DivisionWorld.L02_division"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/DivisionWorld/L04_division.lean",
+          "imports": [
+            "Game.Levels.DivisionWorld.L03_division"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/DivisionWorld/L05_division.lean",
+          "imports": [
+            "Game.Levels.DivisionWorld.L04_division"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/DivisionWorld/L05a_division.lean",
+          "imports": [
+            "Game.Levels.DivisionWorld.L04_division"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/DivisionWorld/L06_division.lean",
+          "imports": [
+            "Game.Levels.DivisionWorld.L05_division"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/DivisionWorld/L07_division.lean",
+          "imports": [
+            "Game.Levels.DivisionWorld.L06_division"
+          ],
+          "definitions": [
+            "divalg",
+            "DivAlg",
+            "divalg",
+            "divalg"
+          ]
+        },
+        {
+          "file": "Game/Levels/DivisionWorld/L08_division.lean",
+          "imports": [
+            "Game.Levels.DivisionWorld.L07_division"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/FTAWorld.lean",
+          "imports": [
+            "Game.Levels.FTAWorld.L01_FTA",
+            "Game.Levels.FTAWorld.L02_FTA",
+            "Game.Levels.FTAWorld.L03_FTA",
+            "Game.Levels.FTAWorld.L04_FTA",
+            "Game.Levels.FTAWorld.L05_FTA",
+            "Game.Levels.FTAWorld.L06_FTA",
+            "Game.Levels.FTAWorld.L07_FTA",
+            "Game.Levels.FTAWorld.L08_FTA",
+            "Game.Levels.FTAWorld.L09_FTA",
+            "Game.Levels.FTAWorld.L10_FTA",
+            "Game.Levels.FTAWorld.L11_FTA",
+            "Game.Levels.FTAWorld.L12_FTA",
+            "Game.Levels.FTAWorld.L13_FTA"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/FTAWorld/L01_FTA.lean",
+          "imports": [
+            "Game.Levels.GCDWorld",
+            "Game.Levels.PrimeWorld"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/FTAWorld/L02_FTA.lean",
+          "imports": [
+            "Game.Levels.FTAWorld.L01_FTA"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/FTAWorld/L03_FTA.lean",
+          "imports": [
+            "Game.Levels.FTAWorld.L02_FTA"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/FTAWorld/L04_FTA.lean",
+          "imports": [
+            "Game.Levels.FTAWorld.L03_FTA"
+          ],
+          "definitions": [
+            "List.Mem.tail"
+          ]
+        },
+        {
+          "file": "Game/Levels/FTAWorld/L05_FTA.lean",
+          "imports": [
+            "Game.Levels.FTAWorld.L04_FTA"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/FTAWorld/L06_FTA.lean",
+          "imports": [
+            "Game.Levels.FTAWorld.L05_FTA"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/FTAWorld/L07_FTA.lean",
+          "imports": [
+            "Game.Levels.FTAWorld.L06_FTA"
+          ],
+          "definitions": [
+            "List.Perm"
+          ]
+        },
+        {
+          "file": "Game/Levels/FTAWorld/L08_FTA.lean",
+          "imports": [
+            "Game.Levels.FTAWorld.L07_FTA"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/FTAWorld/L09_FTA.lean",
+          "imports": [
+            "Game.Levels.FTAWorld.L08_FTA"
+          ],
+          "definitions": [
+            "List.Perm.symm"
+          ]
+        },
+        {
+          "file": "Game/Levels/FTAWorld/L10_FTA.lean",
+          "imports": [
+            "Game.Levels.FTAWorld.L09_FTA"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/FTAWorld/L11_FTA.lean",
+          "imports": [
+            "Game.Levels.FTAWorld.L10_FTA"
+          ],
+          "definitions": [
+            "NUF",
+            "NUF",
+            "NUF"
+          ]
+        },
+        {
+          "file": "Game/Levels/FTAWorld/L12_FTA.lean",
+          "imports": [
+            "Game.Levels.FTAWorld.L11_FTA"
+          ],
+          "definitions": [
+            "Eq.subst"
+          ]
+        },
+        {
+          "file": "Game/Levels/FTAWorld/L13_FTA.lean",
+          "imports": [
+            "Game.Levels.FTAWorld.L12_FTA"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/GCDWorld.lean",
+          "imports": [
+            "Game.Levels.GCDWorld.L01_GCD",
+            "Game.Levels.GCDWorld.L02_GCD",
+            "Game.Levels.GCDWorld.L03_GCD",
+            "Game.Levels.GCDWorld.L04_GCD",
+            "Game.Levels.GCDWorld.L05_GCD",
+            "Game.Levels.GCDWorld.L06_GCD",
+            "Game.Levels.GCDWorld.L07_GCD",
+            "Game.Levels.GCDWorld.L08_GCD",
+            "Game.Levels.GCDWorld.L09_GCD",
+            "Game.Levels.GCDWorld.L10_GCD"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/GCDWorld/L01_GCD.lean",
+          "imports": [
+            "Game.Levels.DivisionWorld"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/GCDWorld/L02_GCD.lean",
+          "imports": [
+            "Game.Levels.GCDWorld.L01_GCD"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/GCDWorld/L03_GCD.lean",
+          "imports": [
+            "Game.Levels.GCDWorld.L02_GCD"
+          ],
+          "definitions": [
+            "gcd",
+            "GCD",
+            "gcd",
+            "gcd"
+          ]
+        },
+        {
+          "file": "Game/Levels/GCDWorld/L04_GCD.lean",
+          "imports": [
+            "Game.Levels.GCDWorld.L03_GCD"
+          ],
+          "definitions": [
+            "Bez",
+            "Bez",
+            "Bez"
+          ]
+        },
+        {
+          "file": "Game/Levels/GCDWorld/L05_GCD.lean",
+          "imports": [
+            "Game.Levels.GCDWorld.L04_GCD"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/GCDWorld/L06_GCD.lean",
+          "imports": [
+            "Game.Levels.GCDWorld.L05_GCD"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/GCDWorld/L06a_GCD.lean",
+          "imports": [
+            "Game.Levels.GCDWorld.L05_GCD"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/GCDWorld/L07_GCD.lean",
+          "imports": [
+            "Game.Levels.GCDWorld.L06_GCD"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/GCDWorld/L08_GCD.lean",
+          "imports": [
+            "Game.Levels.GCDWorld.L07_GCD"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/GCDWorld/L09_GCD.lean",
+          "imports": [
+            "Game.Levels.GCDWorld.L08_GCD"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/GCDWorld/L10_GCD.lean",
+          "imports": [
+            "Game.Levels.GCDWorld.L09_GCD"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/OrderWorld.lean",
+          "imports": [
+            "Game.Levels.OrderWorld.L01_order",
+            "Game.Levels.OrderWorld.L02_order",
+            "Game.Levels.OrderWorld.L03_order",
+            "Game.Levels.OrderWorld.L04_order",
+            "Game.Levels.OrderWorld.L05_order",
+            "Game.Levels.OrderWorld.L06_order",
+            "Game.Levels.OrderWorld.L07_order",
+            "Game.Levels.OrderWorld.L08_order",
+            "Game.Levels.OrderWorld.L09_order",
+            "Game.Levels.OrderWorld.L10_order",
+            "Game.Levels.OrderWorld.L11_order",
+            "Game.Levels.OrderWorld.L12_order",
+            "Game.Levels.OrderWorld.L13_order",
+            "Game.Levels.OrderWorld.L14_order",
+            "Game.Levels.OrderWorld.L15_order"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/OrderWorld/L01_order.lean",
+          "imports": [
+            "Game.Levels.TestWorld"
+          ],
+          "definitions": [
+            "Zplus"
+          ]
+        },
+        {
+          "file": "Game/Levels/OrderWorld/L02_order.lean",
+          "imports": [
+            "Game.Levels.OrderWorld.L01_order"
+          ],
+          "definitions": [
+            "le_def"
+          ]
+        },
+        {
+          "file": "Game/Levels/OrderWorld/L03_order.lean",
+          "imports": [
+            "Game.Levels.OrderWorld.L02_order"
+          ],
+          "definitions": [
+            "pos_nonempty"
+          ]
+        },
+        {
+          "file": "Game/Levels/OrderWorld/L04_order.lean",
+          "imports": [
+            "Game.Levels.OrderWorld.L03_order"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/OrderWorld/L05_order.lean",
+          "imports": [
+            "Game.Levels.OrderWorld.L04_order"
+          ],
+          "definitions": [
+            "trichotomy"
+          ]
+        },
+        {
+          "file": "Game/Levels/OrderWorld/L06_order.lean",
+          "imports": [
+            "Game.Levels.OrderWorld.L05_order"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/OrderWorld/L07_order.lean",
+          "imports": [
+            "Game.Levels.OrderWorld.L06_order"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/OrderWorld/L08_order.lean",
+          "imports": [
+            "Game.Levels.OrderWorld.L07_order"
+          ],
+          "definitions": [
+            "mul_closure"
+          ]
+        },
+        {
+          "file": "Game/Levels/OrderWorld/L09_order.lean",
+          "imports": [
+            "Game.Levels.OrderWorld.L08_order"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/OrderWorld/L10_order.lean",
+          "imports": [
+            "Game.Levels.OrderWorld.L09_order"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/OrderWorld/L11_order.lean",
+          "imports": [
+            "Game.Levels.OrderWorld.L10_order"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/OrderWorld/L11a_order.lean",
+          "imports": [
+            "Game.Levels.OrderWorld.L10_order"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/OrderWorld/L12_order.lean",
+          "imports": [
+            "Game.Levels.OrderWorld.L11_order"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/OrderWorld/L13_order.lean",
+          "imports": [
+            "Game.Levels.OrderWorld.L12_order"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/OrderWorld/L14_order.lean",
+          "imports": [
+            "Game.Levels.OrderWorld.L13_order"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/OrderWorld/L15_order.lean",
+          "imports": [
+            "Game.Levels.OrderWorld.L14_order"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/PrimeWorld.lean",
+          "imports": [
+            "Game.Levels.PrimeWorld.L01_prime",
+            "Game.Levels.PrimeWorld.L02_prime",
+            "Game.Levels.PrimeWorld.L03_prime",
+            "Game.Levels.PrimeWorld.L04_prime",
+            "Game.Levels.PrimeWorld.L05_prime",
+            "Game.Levels.PrimeWorld.L06_prime",
+            "Game.Levels.PrimeWorld.L07_prime",
+            "Game.Levels.PrimeWorld.L08_prime",
+            "Game.Levels.PrimeWorld.L09_prime",
+            "Game.Levels.PrimeWorld.L10_prime",
+            "Game.Levels.PrimeWorld.L11_prime"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/PrimeWorld/L01_prime.lean",
+          "imports": [
+            "Game.Levels.WOPWorld"
+          ],
+          "definitions": [
+            "Prime",
+            "Prime"
+          ]
+        },
+        {
+          "file": "Game/Levels/PrimeWorld/L02_prime.lean",
+          "imports": [
+            "Game.Levels.PrimeWorld.L01_prime"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/PrimeWorld/L03_prime.lean",
+          "imports": [
+            "Game.Levels.PrimeWorld.L02_prime"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/PrimeWorld/L04_prime.lean",
+          "imports": [
+            "Game.Levels.PrimeWorld.L03_prime"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/PrimeWorld/L05_prime.lean",
+          "imports": [
+            "Game.Levels.PrimeWorld.L04_prime"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/PrimeWorld/L06_prime.lean",
+          "imports": [
+            "Game.Levels.PrimeWorld.L05_prime"
+          ],
+          "definitions": [
+            "List.prod",
+            "List.prime",
+            "List"
+          ]
+        },
+        {
+          "file": "Game/Levels/PrimeWorld/L07_prime.lean",
+          "imports": [
+            "Game.Levels.PrimeWorld.L06_prime"
+          ],
+          "definitions": [
+            "List.Mem.head"
+          ]
+        },
+        {
+          "file": "Game/Levels/PrimeWorld/L08_prime.lean",
+          "imports": [
+            "Game.Levels.PrimeWorld.L07_prime"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/PrimeWorld/L09_prime.lean",
+          "imports": [
+            "Game.Levels.PrimeWorld.L08_prime"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/PrimeWorld/L10_prime.lean",
+          "imports": [
+            "Game.Levels.PrimeWorld.L09_prime"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/PrimeWorld/L11_prime.lean",
+          "imports": [
+            "Game.Levels.PrimeWorld.L10_prime"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/TestWorld.lean",
+          "imports": [
+            "Game.Levels.TestWorld.L16_test",
+            "Game.Levels.TestWorld.L15_test",
+            "Game.Levels.TestWorld.L14_test",
+            "Game.Levels.TestWorld.L13_test",
+            "Game.Levels.TestWorld.L12_test",
+            "Game.Levels.TestWorld.L11_test",
+            "Game.Levels.TestWorld.L10_test",
+            "Game.Levels.TestWorld.L09_test",
+            "Game.Levels.TestWorld.L08_test",
+            "Game.Levels.TestWorld.L07_test",
+            "Game.Levels.TestWorld.L06_test",
+            "Game.Levels.TestWorld.L05_test",
+            "Game.Levels.TestWorld.L04_test",
+            "Game.Levels.TestWorld.L03_test",
+            "Game.Levels.TestWorld.L02_test",
+            "Game.Levels.TestWorld.L01_test"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/TestWorld/L01_test.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/TestWorld/L02_test.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Levels.TestWorld.L01_test"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/TestWorld/L03_test.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Levels.TestWorld.L02_test"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/TestWorld/L04_test.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Levels.TestWorld.L03_test"
+          ],
+          "definitions": [
+            "add_zero"
+          ]
+        },
+        {
+          "file": "Game/Levels/TestWorld/L05_test.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Levels.TestWorld.L04_test"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/TestWorld/L06_test.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Levels.TestWorld.L05_test"
+          ],
+          "definitions": [
+            "add_assoc"
+          ]
+        },
+        {
+          "file": "Game/Levels/TestWorld/L07_test.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Levels.TestWorld.L06_test"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/TestWorld/L08_test.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Levels.TestWorld.L07_test"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/TestWorld/L09_test.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Levels.TestWorld.L08_test"
+          ],
+          "definitions": [
+            "mul_add"
+          ]
+        },
+        {
+          "file": "Game/Levels/TestWorld/L10_test.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Levels.TestWorld.L09_test"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/TestWorld/L11_test.lean",
+          "imports": [
+            "Game.Metadata",
+            "Game.Levels.TestWorld.L10_test"
+          ],
+          "definitions": [
+            "mul_comm"
+          ]
+        },
+        {
+          "file": "Game/Levels/TestWorld/L12_test.lean",
+          "imports": [
+            "Game.Levels.TestWorld.L11_test"
+          ],
+          "definitions": [
+            "dvd_def"
+          ]
+        },
+        {
+          "file": "Game/Levels/TestWorld/L13_test.lean",
+          "imports": [
+            "Game.Levels.TestWorld.L12_test"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/TestWorld/L14_test.lean",
+          "imports": [
+            "Game.Levels.TestWorld.L13_test"
+          ],
+          "definitions": [
+            "mul_assoc"
+          ]
+        },
+        {
+          "file": "Game/Levels/TestWorld/L15_test.lean",
+          "imports": [
+            "Game.Levels.TestWorld.L14_test"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/TestWorld/L16_test.lean",
+          "imports": [
+            "Game.Levels.TestWorld.L15_test"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/WOPWorld.lean",
+          "imports": [
+            "Game.Levels.WOPWorld.L01_WOP",
+            "Game.Levels.WOPWorld.L02_WOP",
+            "Game.Levels.WOPWorld.L03_WOP",
+            "Game.Levels.WOPWorld.L04_WOP",
+            "Game.Levels.WOPWorld.L05_WOP",
+            "Game.Levels.WOPWorld.L06_WOP",
+            "Game.Levels.WOPWorld.L07_WOP",
+            "Game.Levels.WOPWorld.L08_WOP",
+            "Game.Levels.WOPWorld.L09_WOP",
+            "Game.Levels.WOPWorld.L10_WOP"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/WOPWorld/L01_WOP.lean",
+          "imports": [
+            "Game.Levels.OrderWorld"
+          ],
+          "definitions": [
+            "Set",
+            "Set"
+          ]
+        },
+        {
+          "file": "Game/Levels/WOPWorld/L02_WOP.lean",
+          "imports": [
+            "Game.Levels.WOPWorld.L01_WOP"
+          ],
+          "definitions": [
+            "Set.nonempty",
+            "Set.subset",
+            "Set.empty",
+            "Set.notsubset",
+            "Set.nonempty"
+          ]
+        },
+        {
+          "file": "Game/Levels/WOPWorld/L03_WOP.lean",
+          "imports": [
+            "Game.Levels.WOPWorld.L02_WOP"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/WOPWorld/L04_WOP.lean",
+          "imports": [
+            "Game.Levels.WOPWorld.L03_WOP"
+          ],
+          "definitions": [
+            "WOP"
+          ]
+        },
+        {
+          "file": "Game/Levels/WOPWorld/L05_WOP.lean",
+          "imports": [
+            "Game.Levels.WOPWorld.L04_WOP"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/WOPWorld/L06_WOP.lean",
+          "imports": [
+            "Game.Levels.WOPWorld.L05_WOP"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/WOPWorld/L07_WOP.lean",
+          "imports": [
+            "Game.Levels.WOPWorld.L06_WOP"
+          ],
+          "definitions": [
+            "And.intro"
+          ]
+        },
+        {
+          "file": "Game/Levels/WOPWorld/L08_WOP.lean",
+          "imports": [
+            "Game.Levels.WOPWorld.L07_WOP"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/WOPWorld/L09_WOP.lean",
+          "imports": [
+            "Game.Levels.WOPWorld.L08_WOP"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/WOPWorld/L10_WOP.lean",
+          "imports": [
+            "Game.Levels.WOPWorld.L09_WOP"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/WOPWorld/L11_WOP.lean",
+          "imports": [
+            "Game.Levels.WOPWorld.L10_WOP"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/absWorld.lean",
+          "imports": [
+            "Game.Levels.absWorld.L01_abs",
+            "Game.Levels.absWorld.L02_abs",
+            "Game.Levels.absWorld.L03_abs",
+            "Game.Levels.absWorld.L04_abs",
+            "Game.Levels.absWorld.L05_abs"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/absWorld/L01_abs.lean",
+          "imports": [
+            "Game.Levels.OrderWorld"
+          ],
+          "definitions": [
+            "abs",
+            "abs"
+          ]
+        },
+        {
+          "file": "Game/Levels/absWorld/L02_abs.lean",
+          "imports": [
+            "Game.Levels.absWorld.L01_abs"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/absWorld/L03_abs.lean",
+          "imports": [
+            "Game.Levels.absWorld.L02_abs"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/absWorld/L04_abs.lean",
+          "imports": [
+            "Game.Levels.absWorld.L03_abs"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/absWorld/L05_abs.lean",
+          "imports": [
+            "Game.Levels.absWorld.L04_abs"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Metadata.lean",
+          "imports": [
+            "GameServer"
+          ],
+          "definitions": [
+            "Set",
+            "Set.subset",
+            "Set.notsubset",
+            "Set.nonempty",
+            "Set.empty",
+            "delabSetMk",
+            "RossRing",
+            "Zplus",
+            "Prime",
+            "List.prod",
+            "List.prime",
+            "abs",
+            "GCD",
+            "DivAlg"
+          ]
+        }
+      ]
+    },
+    "total_levels": 101,
+    "unique_definitions": [
+      "And.intro",
+      "Bez",
+      "DivAlg",
+      "Eq.subst",
+      "GCD",
+      "List",
+      "List.Mem.head",
+      "List.Mem.tail",
+      "List.Perm",
+      "List.Perm.symm",
+      "List.prime",
+      "List.prod",
+      "NUF",
+      "Prime",
+      "Rem",
+      "RossRing",
+      "Set",
+      "Set.empty",
+      "Set.nonempty",
+      "Set.notsubset",
+      "Set.subset",
+      "WOP",
+      "Zplus",
+      "abs",
+      "add_assoc",
+      "add_zero",
+      "delabSetMk",
+      "divalg",
+      "dvd_def",
+      "gcd",
+      "le_def",
+      "mul_add",
+      "mul_assoc",
+      "mul_closure",
+      "mul_comm",
+      "pos_nonempty",
+      "trichotomy"
+    ]
+  },
+  "nlohrer/proof-game-pumping-lemma": {
+    "branch": "main",
+    "worlds": {
+      "Game": [
+        {
+          "file": "Game/FormalLanguages/Automata.lean",
+          "imports": [
+            "Mathlib.Data.Set.Basic",
+            "Mathlib.Data.Nat.Defs",
+            "Game.FormalLanguages.BasicDefinitions",
+            "Mathlib.Computability.DFA"
+          ],
+          "definitions": [
+            "charListToWord",
+            "stringToWord",
+            "DFA",
+            "example_dfa",
+            "processFrom",
+            "process",
+            "stateSequenceFrom",
+            "stateSequence",
+            "ex_word",
+            "ex_word2",
+            "accepted_lang",
+            "dfa_pumping"
+          ]
+        },
+        {
+          "file": "Game/FormalLanguages/BasicDefinitions.lean",
+          "imports": [
+            "Mathlib.Data.Set.Basic",
+            "Mathlib.Data.Nat.Defs"
+          ],
+          "definitions": [
+            "ex_alphabet",
+            "Word",
+            "w",
+            "w",
+            "Word.chars",
+            "Language",
+            "Word.count",
+            "Word.length",
+            "Word.cat",
+            "Word.pow",
+            "Symbol.pow",
+            "anbn",
+            "anbn_lang",
+            "pumping_property"
+          ]
+        },
+        {
+          "file": "Game/FormalLanguages/Lemmas.lean",
+          "imports": [
+            "Game.FormalLanguages.BasicDefinitions"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/LeanBasics.lean",
+          "imports": [
+            "Game.Levels.LeanBasics.L01_rfl",
+            "Game.Levels.LeanBasics.L02_exact",
+            "Game.Levels.LeanBasics.L03_rw",
+            "Game.Levels.LeanBasics.L04_intro",
+            "Game.Levels.LeanBasics.L05_apply",
+            "Game.Levels.LeanBasics.L06_have",
+            "Game.Levels.LeanBasics.L07_clear",
+            "Game.Levels.LeanBasics.L08_constructor",
+            "Game.Levels.LeanBasics.L09_simp",
+            "Game.Levels.LeanBasics.L10_simp_all",
+            "Game.Levels.LeanBasics.L11_omega",
+            "Game.Levels.LeanBasics.L12_split_ifs",
+            "Game.Levels.LeanBasics.L13_use",
+            "Game.Levels.LeanBasics.L14_induction",
+            "Game.Levels.LeanBasics.L15_rcases"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/LeanBasics/L01_rfl.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/LeanBasics/L02_exact.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/LeanBasics/L03_rw.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/LeanBasics/L04_intro.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/LeanBasics/L05_apply.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/LeanBasics/L06_have.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/LeanBasics/L07_clear.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/LeanBasics/L08_constructor.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/LeanBasics/L09_simp.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/LeanBasics/L10_simp_all.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/LeanBasics/L11_omega.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/LeanBasics/L12_split_ifs.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/LeanBasics/L13_use.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/LeanBasics/L14_induction.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/LeanBasics/L15_rcases.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/Lemmas.lean",
+          "imports": [
+            "Game.Levels.Lemmas.L01_Introduction",
+            "Game.Levels.Lemmas.L02_cat_eps",
+            "Game.Levels.Lemmas.L03_cat_assoc",
+            "Game.Levels.Lemmas.L04_cat_chars",
+            "Game.Levels.Lemmas.L05_cons_cat_cancel",
+            "Game.Levels.Lemmas.L06_cat_count",
+            "Game.Levels.Lemmas.L07_cat_count_zero",
+            "Game.Levels.Lemmas.L08_cat_len",
+            "Game.Levels.Lemmas.L09_pow_len",
+            "Game.Levels.Lemmas.L10_pow_count",
+            "Game.Levels.Lemmas.L11_pow_cons_count_eq",
+            "Game.Levels.Lemmas.L12_pow_cons_count_uneq"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/Lemmas/L01_Introduction.lean",
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": [
+            "Word",
+            "Word.cat",
+            "Word",
+            "Word.cat",
+            "Regular.Word"
+          ]
+        },
+        {
+          "file": "Game/Levels/Lemmas/L02_cat_eps.lean",
+          "imports": [
+            "Game.Levels.Lemmas.L01_Introduction",
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/Lemmas/L03_cat_assoc.lean",
+          "imports": [
+            "Game.Levels.Lemmas.L02_cat_eps",
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/Lemmas/L04_cat_chars.lean",
+          "imports": [
+            "Game.Levels.Lemmas.L03_cat_assoc",
+            "Game.Metadata"
+          ],
+          "definitions": [
+            "Word.chars",
+            "Word.chars",
+            "Regular.Word.chars"
+          ]
+        },
+        {
+          "file": "Game/Levels/Lemmas/L05_cons_cat_cancel.lean",
+          "imports": [
+            "Game.Levels.Lemmas.L04_cat_chars",
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/Lemmas/L06_cat_count.lean",
+          "imports": [
+            "Game.Levels.Lemmas.L05_cons_cat_cancel",
+            "Game.Metadata"
+          ],
+          "definitions": [
+            "Word.count",
+            "Word.count",
+            "Regular.Word.count"
+          ]
+        },
+        {
+          "file": "Game/Levels/Lemmas/L07_cat_count_zero.lean",
+          "imports": [
+            "Game.Levels.Lemmas.L06_cat_count",
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/Lemmas/L08_cat_len.lean",
+          "imports": [
+            "Game.Levels.Lemmas.L07_cat_count_zero",
+            "Game.Metadata"
+          ],
+          "definitions": [
+            "Word.length",
+            "Word.length",
+            "Regular.Word.length"
+          ]
+        },
+        {
+          "file": "Game/Levels/Lemmas/L09_pow_len.lean",
+          "imports": [
+            "Game.Levels.Lemmas.L08_cat_len",
+            "Game.Metadata"
+          ],
+          "definitions": [
+            "Symbol.pow",
+            "Symbol.pow",
+            "Word.pow",
+            "Regular.Symbol.pow"
+          ]
+        },
+        {
+          "file": "Game/Levels/Lemmas/L10_pow_count.lean",
+          "imports": [
+            "Game.Levels.Lemmas.L09_pow_len",
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/Lemmas/L11_pow_cons_count_eq.lean",
+          "imports": [
+            "Game.Levels.Lemmas.L10_pow_count",
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/Lemmas/L12_pow_cons_count_uneq.lean",
+          "imports": [
+            "Game.Levels.Lemmas.L11_pow_cons_count_eq",
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/NonregProof.lean",
+          "imports": [
+            "Game.Levels.NonregProof.L01_First",
+            "Game.Levels.NonregProof.L02_Proof"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Levels/NonregProof/L01_First.lean",
+          "imports": [
+            "Game.Levels.Lemmas.L12_pow_cons_count_uneq",
+            "Game.Metadata"
+          ],
+          "definitions": [
+            "Language",
+            "pumping_property",
+            "Language",
+            "anbn",
+            "anbn",
+            "pumping_property",
+            "Regular.Language"
+          ]
+        },
+        {
+          "file": "Game/Levels/NonregProof/L02_Proof.lean",
+          "imports": [
+            "Game.Levels.NonregProof.L01_First",
+            "Game.Metadata"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Metadata.lean",
+          "imports": [
+            "GameServer.Commands",
+            "Game.FormalLanguages.BasicDefinitions",
+            "Mathlib.Tactic.Common",
+            "Game.Tactics.Have"
+          ],
+          "definitions": []
+        },
+        {
+          "file": "Game/Tactics/Have.lean",
+          "imports": [
+            "Lean"
+          ],
+          "definitions": [
+            "Lean.Parser.Term.haveIdLhs",
+            "haveLetCore"
+          ]
+        }
+      ]
+    },
+    "total_levels": 37,
+    "unique_definitions": [
+      "DFA",
+      "Language",
+      "Lean.Parser.Term.haveIdLhs",
+      "Regular.Language",
+      "Regular.Symbol.pow",
+      "Regular.Word",
+      "Regular.Word.chars",
+      "Regular.Word.count",
+      "Regular.Word.length",
+      "Symbol.pow",
+      "Word",
+      "Word.cat",
+      "Word.chars",
+      "Word.count",
+      "Word.length",
+      "Word.pow",
+      "accepted_lang",
+      "anbn",
+      "anbn_lang",
+      "charListToWord",
+      "dfa_pumping",
+      "ex_alphabet",
+      "ex_word",
+      "ex_word2",
+      "example_dfa",
+      "haveLetCore",
+      "process",
+      "processFrom",
+      "pumping_property",
+      "stateSequence",
+      "stateSequenceFrom",
+      "stringToWord",
+      "w"
+    ]
+  },
+  "Mezzovilla/proofquest": {
+    "branch": "main",
+    "worlds": {
+      "tests": [
+        {
+          "file": "tests/toy_example/Basic.lean",
+          "imports": [
+            "Mathlib.Tactic"
+          ],
+          "definitions": [
+            "A",
+            "B"
+          ]
+        }
+      ]
+    },
+    "total_levels": 1,
+    "unique_definitions": [
+      "A",
+      "B"
+    ]
+  }
+}

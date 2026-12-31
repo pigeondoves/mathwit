@@ -7,15 +7,13 @@
     "user_agent": "Mozilla/5.0"
   },
   "paths": {
-    "games_db": "data/processed/games_db.json",
-    "posts": "data/processed/posts.json",
-    "out_md": "data/processed/INVENTORY_FIT.md",
-    "out_json": "data/processed/inventory_fit.json",
-    "media_dir": "data/media",
-    "media_manifest": "data/processed/media_manifest.json",
-    "post_types": "data/processed/post_types.json",
-    "symbolic_md": "data/processed/SYMBOLIC_ROADMAP.md",
-    "symbolic_json": "data/processed/symbolic_roadmap.json"
+    "posts": "data/memorial/posts.json",
+    "post_types": "data/memorial/post_types.json",
+    "games_db": "data/inventories/official_14_games.json",
+    "ontology_catalog": "data/inventories/official_ontology.json",
+    "community_quests": "data/inventories/community_quests.json",
+    "symbolic_md": "data/reports/SYMBOLIC_ROADMAP.md",
+    "symbolic_json": "data/reports/symbolic_roadmap.json"
   },
   "model": {
     "repo_id": "Xenova/paraphrase-multilingual-MiniLM-L12-v2",
@@ -96,5 +94,87 @@
       68,
       74
     ]
+  },
+  "mathlib_quests": {
+    "api_proto": "https",
+    "api_host": "https://api.github.com",
+    "raw_host": "https://raw.githubusercontent.com",
+    "timeout_sec": 20,
+    "delay_sec": 0.1,
+    "user_agent": "Mozilla/5.0",
+    "repos": [
+      {
+        "id": "AamindMandragora/lean4game",
+        "branch": "main",
+        "prefix": ""
+      },
+      {
+        "id": "Chr0mium24/math-atlas-lean",
+        "branch": "main",
+        "prefix": ""
+      },
+      {
+        "id": "matematiflo/HeidelbergLeanGame",
+        "branch": "main",
+        "prefix": ""
+      },
+      {
+        "id": "timothy-all/FTAGame",
+        "branch": "main",
+        "prefix": ""
+      },
+      {
+        "id": "nlohrer/proof-game-pumping-lemma",
+        "branch": "main",
+        "prefix": ""
+      },
+      {
+        "id": "Mezzovilla/proofquest",
+        "branch": "main",
+        "prefix": ""
+      }
+    ],
+    "import_re": "^import\\s+([A-Za-z0-9_.]+)",
+    "decl_re": "^(?:noncomputable\\s+)?(?:def|structure|class|inductive|abbrev|NewDefinition)\\s+([A-Za-z0-9_.]+)",
+    "out_path": "data/inventories/community_quests.json",
+    "msg_start": "Fetching topology & Mathlib quest levels from {count} repos...",
+    "msg_repo": "  [OK] {repo} -> worlds: {worlds}, levels: {levels}, definitions: {defs}",
+    "msg_err": "  [ERR] {repo}: {err}",
+    "msg_done": "Done! Saved quest metrics to {path}"
+  },
+  "community_mapping": {
+    "enabled": true,
+    "sec_quest": "## 🟣 Покрывается квестами 2-й волны (GlimpseOfLean / FormalisingMath / Community Games)",
+    "fmt_quest_hit": "  - Квест-покрытие: {quests}",
+    "import_domains": {
+      "Topology": [
+        "IsOpen",
+        "IsClosed",
+        "IsCompact",
+        "Ball"
+      ],
+      "MetricSpace": [
+        "Ball",
+        "IsCompact"
+      ],
+      "GroupTheory": [
+        "MyGroup",
+        "IsSubgroup",
+        "IsNormalSubgroup"
+      ],
+      "RingTheory": [
+        "MvPolynomial",
+        "IsHeightOnePrime"
+      ],
+      "MeasureTheory": [
+        "OuterMeasure"
+      ],
+      "Combinatorics.SimpleGraph": [
+        "SQG"
+      ],
+      "FieldTheory.Galois": [
+        "IsSolvableByRad"
+      ]
+    }
   }
 }
