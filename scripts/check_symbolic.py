@@ -1,6 +1,7 @@
 import re
 import sys
 import json
+import sqlite3
 from pathlib import Path
 from collections import deque
 
@@ -68,18 +69,32 @@ def index_official(db, profile):
 
     return unlocked, locations
 
-def index_community(qdb, cmap):
+def index_community_sqlite(sqlite_path, cmap, flt):
     quest_hits = {}
     if not cmap.get("enabled"):
         return quest_hits
 
-    for repo_id, rdata in qdb.items():
-        for wname, lvls in rdata.get("worlds", {}).items():
-            for lvl in lvls:
-                tag = f"{repo_id} ({wname}, lvl {lvl.get('level', 0)})"
-                for bucket in ("definitions", "new_theorems", "statements"):
-                    for item in lvl.get(bucket, []):
-                        quest_hits.setdefault(item, []).append(tag)
+    conn = sqlite3.connect(sqlite_path)
+    kinds = flt["allowed_kinds"]
+    placeholders = ",".join("?" for _ in kinds)
+    query = f"""
+        SELECT l.repo_id, l.world, l.level_num, l.file_path, i.name
+        FROM inventory_items i
+        JOIN levels l ON i.level_id = l.id
+        WHERE i.kind IN ({placeholders})
+        ORDER BY l.repo_id, l.level_num, l.file_path
+    """
+    min_len = flt["min_name_len"]
+    ign_pref = tuple(flt["ignore_prefixes"])
+    ign_exact = set(flt["ignore_exact"])
+
+    for repo_id, world, lvl_num, fpath, name in conn.execute(query, kinds):
+        if len(name) < min_len or name in ign_exact or any(name.startswith(pr) for pr in ign_pref):
+            continue
+        loc = f"{repo_id} -> {fpath}" if lvl_num == 0 else f"{repo_id} ({world}, lvl {lvl_num})"
+        lst = quest_hits.setdefault(name, [])
+        if loc not in lst:
+            lst.append(loc)
     return quest_hits
 
 def main():
@@ -87,16 +102,16 @@ def main():
     paths = cfg["paths"]
     sym = cfg["symbolic"]
     cmap = cfg.get("community_mapping", {})
+    flt = cfg["sqlite_filter"]
     ood_tok = sym["ood_token"]
     noise_tok = sym["noise_token"]
 
     db = json.loads(Path(paths["games_db"]).read_text(encoding="utf-8"))
-    qdb = json.loads(Path(paths["community_quests"]).read_text(encoding="utf-8"))
     posts = json.loads(Path(paths["posts"]).read_text(encoding="utf-8"))
     ptypes = json.loads(Path(paths["post_types"]).read_text(encoding="utf-8"))
 
     unlocked, locations = index_official(db, cfg["profile"])
-    quest_hits = index_community(qdb, cmap)
+    quest_hits = index_community_sqlite(paths["community_sqlite"], cmap, flt)
     sig_re = cfg["nlp"]["clean_signature_re"]
 
     ok_list, lock_list, quest_list, ood_partial = [], [], [], []

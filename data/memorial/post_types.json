@@ -131,6 +131,7 @@
     "OUT_OF_GAMES"
   ],
   "34": [
+    "MyGroup",
     "OUT_OF_GAMES"
   ],
   "35": [
@@ -148,6 +149,7 @@
     "OUT_OF_GAMES"
   ],
   "39": [
+    "MyGroup",
     "Fin",
     "Bijective",
     "OUT_OF_GAMES"
@@ -169,6 +171,7 @@
     "OUT_OF_GAMES"
   ],
   "45": [
+    "MyGroup",
     "OUT_OF_GAMES"
   ],
   "46": [
@@ -206,6 +209,7 @@
     "OUT_OF_GAMES"
   ],
   "56": [
+    "MyGroup",
     "OUT_OF_GAMES"
   ],
   "57": [
@@ -229,6 +233,7 @@
     "OUT_OF_GAMES"
   ],
   "63": [
+    "MyGroup",
     "Fin",
     "OUT_OF_GAMES"
   ],
@@ -294,6 +299,7 @@
     "OUT_OF_GAMES"
   ],
   "82": [
+    "IsSolvableByRad",
     "OUT_OF_GAMES"
   ],
   "83": [
@@ -333,6 +339,7 @@
     "OUT_OF_GAMES"
   ],
   "92": [
+    "OuterMeasure",
     "IsOpen",
     "⋃₀",
     "OUT_OF_GAMES"
@@ -380,6 +387,7 @@
     "OUT_OF_GAMES"
   ],
   "105": [
+    "Filter",
     "IsCompact",
     "SeqLim",
     "OUT_OF_GAMES"
@@ -403,6 +411,8 @@
     "OUT_OF_GAMES"
   ],
   "110": [
+    "IsNormalSubgroup",
+    "IsSubgroup",
     "ℕ",
     "⊆",
     "OUT_OF_GAMES"
@@ -416,18 +426,25 @@
     "OUT_OF_GAMES"
   ],
   "113": [
+    "IsNormalSubgroup",
+    "IsSubgroup",
     "OUT_OF_GAMES"
   ],
   "114": [
+    "IsNormalSubgroup",
+    "IsSubgroup",
     "OUT_OF_GAMES"
   ],
   "115": [
+    "IsNormalSubgroup",
+    "IsSubgroup",
     "OUT_OF_GAMES"
   ],
   "116": [
     "OUT_OF_GAMES"
   ],
   "117": [
+    "IsSolvableByRad",
     "OUT_OF_GAMES"
   ],
   "118": [
@@ -440,6 +457,7 @@
     "OUT_OF_GAMES"
   ],
   "120": [
+    "OuterMeasure",
     "Series",
     "SeriesLim",
     "OUT_OF_GAMES"
@@ -471,6 +489,7 @@
     "OUT_OF_GAMES"
   ],
   "128": [
+    "MyGroup",
     "Fin",
     "OUT_OF_GAMES"
   ],
@@ -490,11 +509,13 @@
     "OUT_OF_GAMES"
   ],
   "132": [
+    "MyGroup",
     "ℕ",
     "Fin",
     "OUT_OF_GAMES"
   ],
   "133": [
+    "Filter",
     "IsCompact",
     "Subseq",
     "SeqLim",
@@ -533,9 +554,11 @@
     "OUT_OF_GAMES"
   ],
   "141": [
+    "MyGroup",
     "OUT_OF_GAMES"
   ],
   "142": [
+    "MyGroup",
     "OUT_OF_GAMES"
   ],
   "143": [
@@ -548,6 +571,7 @@
     "OUT_OF_GAMES"
   ],
   "146": [
+    "MyGroup",
     "OUT_OF_GAMES"
   ],
   "147": [
@@ -559,9 +583,11 @@
     "OUT_OF_GAMES"
   ],
   "149": [
+    "Regular.pumping_property",
     "OUT_OF_GAMES"
   ],
   "150": [
+    "OuterMeasure",
     "IsOpen",
     "⊆",
     "OUT_OF_GAMES"
@@ -588,6 +614,7 @@
     "OUT_OF_GAMES"
   ],
   "155": [
+    "MyGroup",
     "OUT_OF_GAMES"
   ]
 }

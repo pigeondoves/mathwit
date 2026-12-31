@@ -562,11 +562,18 @@
     "date": "11 янв 2018",
     "text": "Конечные группы изоморфны тогда и только тогда, когда изоморфны их целочисленные групповые кольца.",
     "required": [
+      "MyGroup",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "MyGroup"
+    ],
+    "unlock_hints": {
+      "MyGroup": []
+    },
+    "community_quests": [
+      "`MyGroup` -> AamindMandragora/lean4game -> Game/Documentation/Group/MyGroup.lean"
+    ]
   },
   {
     "index": 35,
@@ -629,15 +636,18 @@
     "date": "21 дек 2017",
     "text": "Группа S_n не может транзитивно действовать на m>n точках.",
     "required": [
+      "MyGroup",
       "Fin",
       "Bijective",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "MyGroup",
       "Fin",
       "Bijective"
     ],
     "unlock_hints": {
+      "MyGroup": [],
       "Fin": [
         "hhu-adam/robo (hhu-adam/robo, lvl 0)"
       ],
@@ -645,7 +655,9 @@
         "hhu-adam/robo (hhu-adam/robo, lvl 0)"
       ]
     },
-    "community_quests": []
+    "community_quests": [
+      "`MyGroup` -> AamindMandragora/lean4game -> Game/Documentation/Group/MyGroup.lean"
+    ]
   },
   {
     "index": 40,
@@ -714,11 +726,18 @@
     "date": "23 ноя 2017",
     "text": "естественное отображение группы в её пронильпотентное пополнение — изоморфизм на факторах по членам нижнего центрального ряда   #теория_групп",
     "required": [
+      "MyGroup",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "MyGroup"
+    ],
+    "unlock_hints": {
+      "MyGroup": []
+    },
+    "community_quests": [
+      "`MyGroup` -> AamindMandragora/lean4game -> Game/Documentation/Group/MyGroup.lean"
+    ]
   },
   {
     "index": 46,
@@ -857,11 +876,18 @@
     "date": "12 ноя 2017",
     "text": "Всякая подгруппа конечно порожденной группы конечно порождена   #алгебра",
     "required": [
+      "MyGroup",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "MyGroup"
+    ],
+    "unlock_hints": {
+      "MyGroup": []
+    },
+    "community_quests": [
+      "`MyGroup` -> AamindMandragora/lean4game -> Game/Documentation/Group/MyGroup.lean"
+    ]
   },
   {
     "index": 58,
@@ -938,18 +964,23 @@
     "date": "8 ноя 2017",
     "text": "Всякий латинский квадрат является таблицей Кэли некоторой группы   #алгебра",
     "required": [
+      "MyGroup",
       "Fin",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "MyGroup",
       "Fin"
     ],
     "unlock_hints": {
+      "MyGroup": [],
       "Fin": [
         "hhu-adam/robo (hhu-adam/robo, lvl 0)"
       ]
     },
-    "community_quests": []
+    "community_quests": [
+      "`MyGroup` -> AamindMandragora/lean4game -> Game/Documentation/Group/MyGroup.lean"
+    ]
   },
   {
     "index": 64,
@@ -1177,11 +1208,18 @@
     "date": "28 окт 2017",
     "text": "Любая конечная группа изоморфна фактору абсолютной группы Галуа $\\bar{\\mathbb{Q}}/\\mathbb{Q}$",
     "required": [
+      "IsSolvableByRad",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "IsSolvableByRad"
+    ],
+    "unlock_hints": {
+      "IsSolvableByRad": []
+    },
+    "community_quests": [
+      "`IsSolvableByRad` -> ImperialCollegeLondon/formalising-mathematics-2024 -> FormalisingMathematics2024/Section21galoisTheory/Sheet6.lean"
+    ]
   },
   {
     "index": 83,
@@ -1348,15 +1386,18 @@
     "date": "7 окт 2017",
     "text": "Если ограниченное открытое множество на вещественной прямой G есть сумма конечного или счетного числа открытых множеств (sum Gk), то мера G = мера (sum Gk)",
     "required": [
+      "OuterMeasure",
       "IsOpen",
       "⋃₀",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "OuterMeasure",
       "IsOpen",
       "⋃₀"
     ],
     "unlock_hints": {
+      "OuterMeasure": [],
       "IsOpen": [
         "alexkontorovich/realanalysisgame (alexkontorovich/realanalysisgame, lvl 0)"
       ],
@@ -1364,7 +1405,9 @@
         "djvelleman/stg4 (djvelleman/stg4, lvl 0)"
       ]
     },
-    "community_quests": []
+    "community_quests": [
+      "`OuterMeasure` -> ImperialCollegeLondon/formalising-mathematics-2024 -> FormalisingMathematics2024/Section13measureTheory/Sheet4.lean"
+    ]
   },
   {
     "index": 93,
@@ -1525,15 +1568,18 @@
     "date": "11 авг 2017",
     "text": "Для того чтобы топологическое пространство было компактным, необходимо и достаточно, чтобы любая последовательность его элементов имела хотя бы одну точку сгущения.",
     "required": [
+      "Filter",
       "IsCompact",
       "SeqLim",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "Filter",
       "IsCompact",
       "SeqLim"
     ],
     "unlock_hints": {
+      "Filter": [],
       "IsCompact": [
         "alexkontorovich/realanalysisgame (alexkontorovich/realanalysisgame, lvl 0)"
       ],
@@ -1541,7 +1587,9 @@
         "alexkontorovich/realanalysisgame (alexkontorovich/realanalysisgame, lvl 0)"
       ]
     },
-    "community_quests": []
+    "community_quests": [
+      "`Filter` -> ImperialCollegeLondon/formalising-mathematics-2024 -> FormalisingMathematics2024/Section12Filters/Sheet1.lean"
+    ]
   },
   {
     "index": 106,
@@ -1633,20 +1681,29 @@
     "date": "26 июл 2017",
     "text": "Пусть G — группа, K, K1, K2, ... ,Km, где m элемент N, последовательность нормальных подгрупп в G таких, что Km ⊆ ... ⊆ K1 ⊆ K, тогда фактор-группа фактор-групп (G/Ki) / (K/Ki), где i - произвольный индекс элемента последовательности, изоморфна фактор-группе G/K.   Второе — (... (((G/Km) / (K/Km)) / ((G/Km-1) / (K/Km-1))) / ... / (...(G/K1) / (K / K1)...)...) — фактор-группа.",
     "required": [
+      "IsNormalSubgroup",
+      "IsSubgroup",
       "ℕ",
       "⊆",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "IsNormalSubgroup",
+      "IsSubgroup",
       "⊆"
     ],
     "unlock_hints": {
+      "IsNormalSubgroup": [],
+      "IsSubgroup": [],
       "⊆": [
         "hhu-adam/robo (hhu-adam/robo, lvl 0)",
         "djvelleman/stg4 (djvelleman/stg4, lvl 0)"
       ]
     },
-    "community_quests": []
+    "community_quests": [
+      "`IsNormalSubgroup` -> AamindMandragora/lean4game -> Game/Documentation/Group/NormalSubgroup.lean",
+      "`IsSubgroup` -> AamindMandragora/lean4game -> Game/Documentation/Group/Subgroup.lean"
+    ]
   },
   {
     "index": 111,
@@ -1687,33 +1744,66 @@
     "date": "29 июн 2017",
     "text": "Пусть H нормальная подгруппа в группе G, а К нормальная подгруппа в Н. Тогда К нормальная подгруппа в G.",
     "required": [
+      "IsNormalSubgroup",
+      "IsSubgroup",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "IsNormalSubgroup",
+      "IsSubgroup"
+    ],
+    "unlock_hints": {
+      "IsNormalSubgroup": [],
+      "IsSubgroup": []
+    },
+    "community_quests": [
+      "`IsNormalSubgroup` -> AamindMandragora/lean4game -> Game/Documentation/Group/NormalSubgroup.lean",
+      "`IsSubgroup` -> AamindMandragora/lean4game -> Game/Documentation/Group/Subgroup.lean"
+    ]
   },
   {
     "index": 114,
     "date": "27 июн 2017",
     "text": "Пусть G - группа, H,K - подгруппы G. Тогда HK - подгруппа G.",
     "required": [
+      "IsNormalSubgroup",
+      "IsSubgroup",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "IsNormalSubgroup",
+      "IsSubgroup"
+    ],
+    "unlock_hints": {
+      "IsNormalSubgroup": [],
+      "IsSubgroup": []
+    },
+    "community_quests": [
+      "`IsNormalSubgroup` -> AamindMandragora/lean4game -> Game/Documentation/Group/NormalSubgroup.lean",
+      "`IsSubgroup` -> AamindMandragora/lean4game -> Game/Documentation/Group/Subgroup.lean"
+    ]
   },
   {
     "index": 115,
     "date": "24 июн 2017",
     "text": "Пусть G - группа, H,K - подгруппы G. H изоморфна K. Тогда G/H изоморфна G/K.",
     "required": [
+      "IsNormalSubgroup",
+      "IsSubgroup",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "IsNormalSubgroup",
+      "IsSubgroup"
+    ],
+    "unlock_hints": {
+      "IsNormalSubgroup": [],
+      "IsSubgroup": []
+    },
+    "community_quests": [
+      "`IsNormalSubgroup` -> AamindMandragora/lean4game -> Game/Documentation/Group/NormalSubgroup.lean",
+      "`IsSubgroup` -> AamindMandragora/lean4game -> Game/Documentation/Group/Subgroup.lean"
+    ]
   },
   {
     "index": 116,
@@ -1731,11 +1821,18 @@
     "date": "13 июн 2017",
     "text": "Пусть L - нормальное расширение поля K, M - нормальное расширение поля L, тогда M нормальное расширение поля K.",
     "required": [
+      "IsSolvableByRad",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "IsSolvableByRad"
+    ],
+    "unlock_hints": {
+      "IsSolvableByRad": []
+    },
+    "community_quests": [
+      "`IsSolvableByRad` -> ImperialCollegeLondon/formalising-mathematics-2024 -> FormalisingMathematics2024/Section21galoisTheory/Sheet6.lean"
+    ]
   },
   {
     "index": 118,
@@ -1782,15 +1879,18 @@
     "date": "22 мая 2017",
     "text": "Сумма несчётного множества нулей равна единице",
     "required": [
+      "OuterMeasure",
       "Series",
       "SeriesLim",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "OuterMeasure",
       "Series",
       "SeriesLim"
     ],
     "unlock_hints": {
+      "OuterMeasure": [],
       "Series": [
         "alexkontorovich/realanalysisgame (alexkontorovich/realanalysisgame, lvl 0)"
       ],
@@ -1798,7 +1898,9 @@
         "alexkontorovich/realanalysisgame (alexkontorovich/realanalysisgame, lvl 0)"
       ]
     },
-    "community_quests": []
+    "community_quests": [
+      "`OuterMeasure` -> ImperialCollegeLondon/formalising-mathematics-2024 -> FormalisingMathematics2024/Section13measureTheory/Sheet4.lean"
+    ]
   },
   {
     "index": 121,
@@ -1905,18 +2007,23 @@
     "date": "13 апр 2017",
     "text": "Пусть G1 и G2 — две конечные группы. Тогда G1 изоморфна G2 тогда и только тогда, когда совпадают их порядки и порядки их элементов соответственно.",
     "required": [
+      "MyGroup",
       "Fin",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "MyGroup",
       "Fin"
     ],
     "unlock_hints": {
+      "MyGroup": [],
       "Fin": [
         "hhu-adam/robo (hhu-adam/robo, lvl 0)"
       ]
     },
-    "community_quests": []
+    "community_quests": [
+      "`MyGroup` -> AamindMandragora/lean4game -> Game/Documentation/Group/MyGroup.lean"
+    ]
   },
   {
     "index": 129,
@@ -1992,36 +2099,44 @@
     "date": "28 мар 2017",
     "text": "Если в конечнопорожденной группе существует натуральное N, такое, что для любого элемента g из группы G порядок элемента g равен N, то всякая такая группа конечна.",
     "required": [
+      "MyGroup",
       "ℕ",
       "Fin",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "MyGroup",
       "Fin"
     ],
     "unlock_hints": {
+      "MyGroup": [],
       "Fin": [
         "hhu-adam/robo (hhu-adam/robo, lvl 0)"
       ]
     },
-    "community_quests": []
+    "community_quests": [
+      "`MyGroup` -> AamindMandragora/lean4game -> Game/Documentation/Group/MyGroup.lean"
+    ]
   },
   {
     "index": 133,
     "date": "23 мар 2017",
     "text": "Любая последовательность в компактном топологическом пространстве имеет сходящуюся подпоследовательность.",
     "required": [
+      "Filter",
       "IsCompact",
       "Subseq",
       "SeqLim",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "Filter",
       "IsCompact",
       "Subseq",
       "SeqLim"
     ],
     "unlock_hints": {
+      "Filter": [],
       "IsCompact": [
         "alexkontorovich/realanalysisgame (alexkontorovich/realanalysisgame, lvl 0)"
       ],
@@ -2032,7 +2147,9 @@
         "alexkontorovich/realanalysisgame (alexkontorovich/realanalysisgame, lvl 0)"
       ]
     },
-    "community_quests": []
+    "community_quests": [
+      "`Filter` -> ImperialCollegeLondon/formalising-mathematics-2024 -> FormalisingMathematics2024/Section12Filters/Sheet1.lean"
+    ]
   },
   {
     "index": 134,
@@ -2187,22 +2304,36 @@
     "date": "8 мар 2017",
     "text": "Группа имеет конечную экспоненту тогда и только тогда, когда она является группой кручения.",
     "required": [
+      "MyGroup",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "MyGroup"
+    ],
+    "unlock_hints": {
+      "MyGroup": []
+    },
+    "community_quests": [
+      "`MyGroup` -> AamindMandragora/lean4game -> Game/Documentation/Group/MyGroup.lean"
+    ]
   },
   {
     "index": 142,
     "date": "9 фев 2017",
     "text": "Подгруппа конечно-порождённой группы всегда является конечно-порождённой.",
     "required": [
+      "MyGroup",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "MyGroup"
+    ],
+    "unlock_hints": {
+      "MyGroup": []
+    },
+    "community_quests": [
+      "`MyGroup` -> AamindMandragora/lean4game -> Game/Documentation/Group/MyGroup.lean"
+    ]
   },
   {
     "index": 143,
@@ -2242,11 +2373,18 @@
     "date": "14 янв 2017",
     "text": "В категории групп (Grp) произведение и копроизведение любых двух групп G, H изоморфны и совпадают с G x H (прямым произведением).",
     "required": [
+      "MyGroup",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "MyGroup"
+    ],
+    "unlock_hints": {
+      "MyGroup": []
+    },
+    "community_quests": [
+      "`MyGroup` -> AamindMandragora/lean4game -> Game/Documentation/Group/MyGroup.lean"
+    ]
   },
   {
     "index": 147,
@@ -2277,26 +2415,36 @@
     "date": "13 янв 2017",
     "text": "Пусть Q, R являются формальными языками. Если Q является разрешимым по Тьюрингу, а R - рекурсивно перечислимым, тогда Q - R всегда является рекурсивно перечислимым.",
     "required": [
+      "Regular.pumping_property",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "Regular.pumping_property"
+    ],
+    "unlock_hints": {
+      "Regular.pumping_property": []
+    },
+    "community_quests": [
+      "`Regular.pumping_property` -> nlohrer/proof-game-pumping-lemma (NonregProof, lvl 1)"
+    ]
   },
   {
     "index": 150,
     "date": "12 янв 2017",
     "text": "Пусть X это открытое подмножество вещественных чисел, построенное таким образом что окрестность любого вещественного числа содержит в себе элемент подмножества X. Тогда множество R\\X имеет нулевую меру Лебега.",
     "required": [
+      "OuterMeasure",
       "IsOpen",
       "⊆",
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "OuterMeasure",
       "IsOpen",
       "⊆"
     ],
     "unlock_hints": {
+      "OuterMeasure": [],
       "IsOpen": [
         "alexkontorovich/realanalysisgame (alexkontorovich/realanalysisgame, lvl 0)"
       ],
@@ -2305,7 +2453,9 @@
         "djvelleman/stg4 (djvelleman/stg4, lvl 0)"
       ]
     },
-    "community_quests": []
+    "community_quests": [
+      "`OuterMeasure` -> ImperialCollegeLondon/formalising-mathematics-2024 -> FormalisingMathematics2024/Section13measureTheory/Sheet4.lean"
+    ]
   },
   {
     "index": 151,
@@ -2416,10 +2566,17 @@
     "date": "12 янв 2017",
     "text": "Каждая бесконечная группа имеет хотя бы одну истинную бесконечную подгруппу.",
     "required": [
+      "MyGroup",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {},
-    "community_quests": []
+    "missing_in_profile": [
+      "MyGroup"
+    ],
+    "unlock_hints": {
+      "MyGroup": []
+    },
+    "community_quests": [
+      "`MyGroup` -> AamindMandragora/lean4game -> Game/Documentation/Group/MyGroup.lean"
+    ]
   }
 ]

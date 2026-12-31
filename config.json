@@ -11,9 +11,10 @@
     "post_types": "data/memorial/post_types.json",
     "games_db": "data/inventories/official_14_games.json",
     "ontology_catalog": "data/inventories/official_ontology.json",
-    "community_quests": "data/inventories/community_quests.json",
     "symbolic_md": "data/reports/SYMBOLIC_ROADMAP.md",
-    "symbolic_json": "data/reports/symbolic_roadmap.json"
+    "symbolic_json": "data/reports/symbolic_roadmap.json",
+    "community_sqlite": "data/inventories/community_games.sqlite",
+    "combined_defs": "data/inventories/combined_allowed_defs.json"
   },
   "model": {
     "repo_id": "Xenova/paraphrase-multilingual-MiniLM-L12-v2",
@@ -104,34 +105,9 @@
     "user_agent": "Mozilla/5.0",
     "repos": [
       {
-        "id": "AamindMandragora/lean4game",
-        "branch": "main",
-        "prefix": ""
-      },
-      {
-        "id": "Chr0mium24/math-atlas-lean",
-        "branch": "main",
-        "prefix": ""
-      },
-      {
-        "id": "matematiflo/HeidelbergLeanGame",
-        "branch": "main",
-        "prefix": ""
-      },
-      {
-        "id": "timothy-all/FTAGame",
-        "branch": "main",
-        "prefix": ""
-      },
-      {
-        "id": "nlohrer/proof-game-pumping-lemma",
-        "branch": "main",
-        "prefix": ""
-      },
-      {
-        "id": "Mezzovilla/proofquest",
-        "branch": "main",
-        "prefix": ""
+        "id": "leanprover-community/mathematics_in_lean",
+        "branch": "master",
+        "prefix": "MIL/"
       }
     ],
     "import_re": "^import\\s+([A-Za-z0-9_.]+)",
@@ -150,17 +126,52 @@
     "skip_prefixes": [
       ".sofi-test-folders/",
       "vendor/",
-      "FormalisingMathematics2024/Solutions/"
+      "FormalisingMathematics2024/Solutions/",
+      "MIL/C01_Introduction/"
     ],
     "skip_files": [
       "Game.lean",
       "lakefile.lean",
       "Game/Metadata.lean"
-    ]
+    ],
+    "skip_substrings": [
+      "/solutions/"
+    ],
+    "msg_sqlite_done": "Done! SQLite DB ready at {db} | Repos: {repos}, Levels: {levels}, Items: {items}"
   },
   "community_mapping": {
     "enabled": true,
     "sec_quest": "## 🟣 Покрывается инвентарём комьюнити-игр (NewDefinition / NewTheorem / Statement)",
     "fmt_quest_hit": "  - Найдено в комьюнити-инвентаре: {quests}"
+  },
+  "sqlite_filter": {
+    "min_name_len": 3,
+    "allowed_kinds": [
+      "definition",
+      "theorem",
+      "statement"
+    ],
+    "ignore_prefixes": [
+      "Game.",
+      "MIL.",
+      "GlimpseOfLean.",
+      "FormalisingMathematics2024.",
+      "one_step_",
+      "ex_",
+      "example_",
+      "test_"
+    ],
+    "ignore_exact": [
+      "BadGroup",
+      "WeakGroup",
+      "Three",
+      "Three.x",
+      "Three.y",
+      "Three.z",
+      "SQV",
+      "SQE",
+      "SQG"
+    ],
+    "msg_built": "Done! Combined closed vocabulary saved to {out} (official: {off}, community: {comm}, total: {tot})"
   }
 }
