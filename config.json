@@ -583,6 +583,11 @@
       "-137428927_5"
     ],
     "max_per_session": 25,
-    "author_strip_re": "\\s+от\\s+[^\\n#]+$"
+    "author_strip_re": "\\s+от\\s+[^\\n#]+$",
+    "fnv1a": {
+      "offset_basis": 2166136261,
+      "prime": 16777619,
+      "mask32": 4294967295
+    }
   }
 }

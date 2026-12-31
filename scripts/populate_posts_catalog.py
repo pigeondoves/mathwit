@@ -8,6 +8,20 @@ def load_cfg():
     cfg_file = sys.argv.pop(1) if len(sys.argv) > 1 else "config.json"
     return json.loads(Path(cfg_file).read_text(encoding="utf-8"))
 
+def calc_post_checksum(s, vp):
+    fnv = vp.get("fnv1a")
+    cleaned = re.sub(vp.get("author_strip_re"), "", (s or "").strip(), flags=re.I)
+    cleaned = re.sub(r"\s+", " ", cleaned).strip().lower()
+    cleaned = re.sub(vp.get("strip_non_alnum_re"), "", cleaned)
+    canon = cleaned[:vp.get("match_key_len")]
+    if not canon:
+        return ""
+    h = fnv.get("offset_basis")
+    for ch in canon:
+        h ^= ord(ch)
+        h = (h * fnv.get("prime")) & fnv.get("mask32")
+    return f"{h:08x}"
+
 def main():
     cfg = load_cfg()
     paths = cfg.get("paths")
