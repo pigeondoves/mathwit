@@ -1,0 +1,77 @@
+{
+  "server": {
+    "proto": "https",
+    "host": "adam.math.hhu.de",
+    "timeout_sec": 15,
+    "delay_sec": 0.05,
+    "user_agent": "Mozilla/5.0"
+  },
+  "paths": {
+    "games_db": "data/processed/games_db.json",
+    "posts": "data/processed/posts.json",
+    "out_md": "data/processed/INVENTORY_FIT.md",
+    "out_json": "data/processed/inventory_fit.json",
+    "media_dir": "data/media",
+    "media_manifest": "data/processed/media_manifest.json"
+  },
+  "model": {
+    "repo_id": "Xenova/paraphrase-multilingual-MiniLM-L12-v2",
+    "onnx_file": "onnx/model_quantized.onnx",
+    "max_length": 192,
+    "batch_size": 32,
+    "epsilon": 1e-09,
+    "min_clause_len": 15,
+    "ood_threshold": 0.32,
+    "unlocked_threshold": 0.36
+  },
+  "profile": {
+    "completed_games": [
+      "trequetrum/lean4game-logic",
+      "djvelleman/stg4"
+    ],
+    "target": [
+      "leanprover-community/nng4",
+      "Addition",
+      3
+    ]
+  },
+  "nlp": {
+    "clean_signature_re": "\\n+От\\s+[^\\n]+$",
+    "hashtag_re": "#[А-Яа-яA-Za-z0-9_]+",
+    "sentence_split_re": "(?<=[.!?])\\s+|\\n+",
+    "camel_split_re": "(?<=[a-z])(?=[A-Z])|[_.]+"
+  },
+  "report": {
+    "top_n": 15,
+    "bottom_n": 10,
+    "preview_len": 120,
+    "title": "# Научная верификация покрытия постов инвентарем Lean 4 (Domain-Centered)",
+    "lbl_completed": "**Пройденные игры:**",
+    "lbl_target": "**Текущая планка:**",
+    "sec_top": "## Топ-15: наиболее близкие к инвентарю",
+    "sec_bottom": "## Низ списка: жесткие OOD-блокеры (вне пространства типов игр)",
+    "fmt_post": "- {status} **Пост #{index}** (min-fit: {score} | global-max: {gscore}): {preview}",
+    "fmt_weakest": "  - Узкое звено: `{term}` → в инвентаре: `{tool}` ({score}) | в играх: `{gtool}` ({gscore})",
+    "badge_ok": "🟢",
+    "badge_lock": "🔒",
+    "badge_ood": "⛔",
+    "msg_stats": "Valid tools total: {total} | Unlocked: {unlocked}",
+    "msg_done": "Done! Report saved to {path}"
+  },
+  "media": {
+    "timeout_sec": 20,
+    "delay_sec": 0.15,
+    "user_agent": "Mozilla/5.0",
+    "default_ext": ".jpg",
+    "mime_map": {
+      "image/jpeg": ".jpg",
+      "image/png": ".png",
+      "image/webp": ".webp",
+      "image/gif": ".gif"
+    },
+    "msg_start": "Fetching media for {posts} posts ({urls} URLs)...",
+    "msg_item": "  [OK] Post #{idx} -> {file} ({bytes} B, {mime})",
+    "msg_err": "  [ERR] Post #{idx} ({url}): {err}",
+    "msg_done": "Done! Saved {ok}/{total} media files to {dir}"
+  }
+}
