@@ -4,22 +4,54 @@
     "worlds": {
       "PatrickMassot/GlimpseOfLean": [
         {
-          "file": "01Rewriting.lean",
+          "file": "GlimpseOfLean.lean",
+          "level": 0,
+          "imports": [
+            "GlimpseOfLean.Introduction",
+            "GlimpseOfLean.Solutions.Shorter",
+            "GlimpseOfLean.Solutions.",
+            "GlimpseOfLean.Solutions.",
+            "GlimpseOfLean.Solutions.",
+            "GlimpseOfLean.Solutions.",
+            "GlimpseOfLean.Solutions.Topics.SequenceLimits",
+            "GlimpseOfLean.Solutions.Topics.RingTheory",
+            "GlimpseOfLean.Solutions.Topics.GaloisAdjunctions",
+            "GlimpseOfLean.Solutions.Topics.ClassicalPropositionalLogic",
+            "GlimpseOfLean.Solutions.Topics.IntuitionisticPropositionalLogic",
+            "GlimpseOfLean.Solutions.Topics.Probability"
+          ],
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
+        }
+      ],
+      "Exercises": [
+        {
+          "file": "GlimpseOfLean/Exercises/01Rewriting.lean",
+          "level": 0,
           "imports": [
             "GlimpseOfLean.Library.Basic",
             "Mathlib.Analysis.Complex.Exponential"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "that"
+          ]
         },
         {
-          "file": "02Iff.lean",
+          "file": "GlimpseOfLean/Exercises/02Iff.lean",
+          "level": 0,
           "imports": [
             "GlimpseOfLean.Library.Basic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "03Forall.lean",
+          "file": "GlimpseOfLean/Exercises/03Forall.lean",
+          "level": 0,
           "imports": [
             "GlimpseOfLean.Library.Basic",
             "Mathlib.Topology.Order.IntermediateValue",
@@ -29,103 +61,174 @@
             "even_fun",
             "non_decreasing",
             "non_increasing"
-          ]
+          ],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "04Exists.lean",
+          "file": "GlimpseOfLean/Exercises/04Exists.lean",
+          "level": 0,
           "imports": [
             "GlimpseOfLean.Library.Basic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Shorter.lean",
+          "file": "GlimpseOfLean/Exercises/Shorter.lean",
+          "level": 0,
           "imports": [
             "GlimpseOfLean.Library.Short"
           ],
           "definitions": [
+            "CauchySequence",
+            "cluster_point",
             "even_fun",
+            "extraction",
             "non_decreasing",
             "non_increasing",
-            "seq_limit",
-            "extraction",
-            "cluster_point",
-            "CauchySequence"
+            "seq_limit"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "cluster_limit",
+            "extraction_ge",
+            "id_le_extraction'",
+            "near_cluster",
+            "subseq_tendsto_of_tendsto'",
+            "uniq_limit"
           ]
         }
       ],
       "Topics": [
         {
-          "file": "Topics/ClassicalPropositionalLogic.lean",
+          "file": "GlimpseOfLean/Exercises/Topics/ClassicalPropositionalLogic.lean",
+          "level": 0,
           "imports": [
             "GlimpseOfLean.Library.Basic"
           ],
           "definitions": [
-            "Variable",
             "Formula",
-            "neg",
-            "top",
-            "equiv",
             "IsTrue",
-            "Satisfies",
             "Models",
-            "Valid",
+            "Provable",
             "ProvableFrom",
-            "Provable"
+            "Satisfies",
+            "Valid",
+            "Variable",
+            "equiv",
+            "neg",
+            "top"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "Provable.mp",
+            "ProvableFrom.insert",
+            "deduction_theorem",
+            "soundness_theorem",
+            "valid_of_provable",
+            "weakening"
           ]
         },
         {
-          "file": "Topics/GaloisAdjunctions.lean",
+          "file": "GlimpseOfLean/Exercises/Topics/GaloisAdjunctions.lean",
+          "level": 0,
           "imports": [
             "GlimpseOfLean.Library.Basic"
           ],
           "definitions": [
-            "isInf",
-            "isInf.eq",
-            "isSup",
-            "isInfFun",
-            "isSupFun",
             "CompleteLattice",
             "CompleteLattice.mk_of_Inf",
             "CompleteLattice.mk_of_Sup",
-            "adjunction",
-            "mk_right",
-            "mk_left",
-            "Topology",
-            "SupTop",
-            "on",
-            "push",
             "Continuous",
-            "pull",
             "ProductTopology",
             "Subgroup",
             "SubgroupInf",
+            "SupTop",
+            "Topology",
+            "adjunction",
             "forget",
             "generate",
+            "isInf",
+            "isInf.eq",
+            "isInfFun",
+            "isSup",
+            "isSupFun",
+            "mk_left",
+            "mk_right",
+            "on",
             "pull",
             "push"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "ContinuousProductTopIff",
+            "Inf_carrier",
+            "Inf_pair",
+            "SubgroupInf_carrier",
+            "SubgroupInf_is_Inf",
+            "Sup_pair",
+            "adjunction.compose",
+            "adjunction.dual",
+            "adjunction_of_Inf",
+            "adjunction_of_Sup",
+            "generate_forget_adjunction",
+            "image_preimage_adjunction",
+            "isInf.lowerBound",
+            "isInfInter",
+            "isInf_of_isSup",
+            "isOpen_Sup",
+            "isOpen_empty",
+            "isOpen_univ",
+            "isSup.eq",
+            "isSup.upperBound",
+            "isSupUnion",
+            "isSup_SupTop",
+            "isSup_of_isInf",
+            "lowerBound_Inf",
+            "pull_carrier",
+            "push_Sup",
+            "push_generate",
+            "push_pull_adjunction",
+            "push_push",
+            "unique_left",
+            "unique_right",
+            "upperBound_Sup"
           ]
         },
         {
-          "file": "Topics/IntuitionisticPropositionalLogic.lean",
+          "file": "GlimpseOfLean/Exercises/Topics/IntuitionisticPropositionalLogic.lean",
+          "level": 0,
           "imports": [
             "GlimpseOfLean.Library.Basic"
           ],
           "definitions": [
-            "Variable",
             "Formula",
-            "neg",
-            "top",
+            "Models",
+            "Provable",
+            "ProvableFrom",
+            "Valid",
+            "Variable",
             "equiv",
             "eval",
-            "Models",
-            "Valid",
-            "ProvableFrom",
-            "Provable"
+            "neg",
+            "top"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "Provable.mp",
+            "ProvableFrom.insert",
+            "deduction_theorem",
+            "isTrue_equiv",
+            "soundness_theorem",
+            "valid_of_provable",
+            "weakening"
           ]
         },
         {
-          "file": "Topics/Probability.lean",
+          "file": "GlimpseOfLean/Exercises/Topics/Probability.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Probability.Notation",
             "GlimpseOfLean.Library.Probability"
@@ -133,41 +236,435 @@
           "definitions": [
             "IndepSet",
             "condProb"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "IndepSet.compl_left",
+            "IndepSet.compl_right",
+            "IndepSet.compl_right_iff",
+            "IndepSet.symm",
+            "bayesTheorem",
+            "bayesTheorem'",
+            "condProb_of_indepSet",
+            "condProb_zero_left",
+            "condProb_zero_right",
+            "indep_self"
           ]
         },
         {
-          "file": "Topics/RingTheory.lean",
+          "file": "GlimpseOfLean/Exercises/Topics/RingTheory.lean",
+          "level": 0,
           "imports": [
             "GlimpseOfLean.Library.Ring"
           ],
           "definitions": [
-            "RingHom.comp",
-            "RingEquiv.comp",
             "Ideal.inter",
-            "kerLift",
-            "firstIsomorphismTheorem",
-            "chineseMap",
+            "RingEquiv.comp",
+            "RingHom.comp",
             "but",
-            "chineseIso"
+            "chineseIso",
+            "chineseMap",
+            "firstIsomorphismTheorem",
+            "kerLift"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "chineseMap_injective",
+            "chineseMap_mk",
+            "chineseMap_mk'",
+            "chineseMap_surjective",
+            "coprime_iInf_of_coprime",
+            "kerLift_injective",
+            "kerLift_injective'",
+            "kerLift_mk"
           ]
         },
         {
-          "file": "Topics/SequenceLimits.lean",
+          "file": "GlimpseOfLean/Exercises/Topics/SequenceLimits.lean",
+          "level": 0,
           "imports": [
             "GlimpseOfLean.Library.Basic"
           ],
           "definitions": [
-            "seq_limit",
-            "non_decreasing",
-            "is_seq_sup",
-            "extraction",
+            "CauchySequence",
             "cluster_point",
-            "CauchySequence"
+            "extraction",
+            "is_seq_sup",
+            "non_decreasing",
+            "seq_limit"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "cluster_limit",
+            "extraction_ge",
+            "id_le_extraction'",
+            "near_cluster",
+            "subseq_tendsto_of_tendsto'",
+            "unique_limit"
+          ]
+        },
+        {
+          "file": "GlimpseOfLean/Solutions/Topics/ClassicalPropositionalLogic.lean",
+          "level": 0,
+          "imports": [
+            "GlimpseOfLean.Library.Basic"
+          ],
+          "definitions": [
+            "Formula",
+            "IsTrue",
+            "Models",
+            "Provable",
+            "ProvableFrom",
+            "Satisfies",
+            "Valid",
+            "Variable",
+            "equiv",
+            "neg",
+            "top"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "Provable.mp",
+            "ProvableFrom.insert",
+            "deduction_theorem",
+            "soundness_theorem",
+            "valid_of_provable",
+            "weakening"
+          ]
+        },
+        {
+          "file": "GlimpseOfLean/Solutions/Topics/GaloisAdjunctions.lean",
+          "level": 0,
+          "imports": [
+            "GlimpseOfLean.Library.Basic"
+          ],
+          "definitions": [
+            "CompleteLattice",
+            "CompleteLattice.mk_of_Inf",
+            "CompleteLattice.mk_of_Sup",
+            "Continuous",
+            "ProductTopology",
+            "Subgroup",
+            "SubgroupInf",
+            "SupTop",
+            "Topology",
+            "adjunction",
+            "forget",
+            "generate",
+            "isInf",
+            "isInf.eq",
+            "isInfFun",
+            "isSup",
+            "isSupFun",
+            "mk_left",
+            "mk_right",
+            "on",
+            "pull",
+            "push"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "ContinuousProductTopIff",
+            "Inf_carrier",
+            "Inf_pair",
+            "SubgroupInf_carrier",
+            "SubgroupInf_is_Inf",
+            "Sup_pair",
+            "adjunction.compose",
+            "adjunction.dual",
+            "adjunction_of_Inf",
+            "adjunction_of_Sup",
+            "generate_forget_adjunction",
+            "image_preimage_adjunction",
+            "isInf.lift",
+            "isInf.lowerBound",
+            "isInfInter",
+            "isInf_of_isSup",
+            "isOpen_Sup",
+            "isOpen_empty",
+            "isOpen_univ",
+            "isSup.eq",
+            "isSup.upperBound",
+            "isSupUnion",
+            "isSup_SupTop",
+            "isSup_of_isInf",
+            "left_comm_of_right_comm",
+            "lowerBound_Inf",
+            "pull_carrier",
+            "push_Sup",
+            "push_generate",
+            "push_pull_adjunction",
+            "push_push",
+            "unique_left",
+            "unique_right",
+            "upperBound_Sup"
+          ]
+        },
+        {
+          "file": "GlimpseOfLean/Solutions/Topics/IntuitionisticPropositionalLogic.lean",
+          "level": 0,
+          "imports": [
+            "GlimpseOfLean.Library.Basic"
+          ],
+          "definitions": [
+            "Formula",
+            "Models",
+            "Provable",
+            "ProvableFrom",
+            "Valid",
+            "Variable",
+            "equiv",
+            "eval",
+            "neg",
+            "top"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "Provable.mp",
+            "ProvableFrom.insert",
+            "deduction_theorem",
+            "isTrue_equiv",
+            "soundness_theorem",
+            "valid_of_provable",
+            "weakening"
+          ]
+        },
+        {
+          "file": "GlimpseOfLean/Solutions/Topics/Probability.lean",
+          "level": 0,
+          "imports": [
+            "Mathlib.Probability.Notation",
+            "GlimpseOfLean.Library.Probability"
+          ],
+          "definitions": [
+            "IndepSet",
+            "condProb"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "IndepSet.compl_left",
+            "IndepSet.compl_right",
+            "IndepSet.compl_right_iff",
+            "IndepSet.symm",
+            "bayesTheorem",
+            "bayesTheorem'",
+            "condProb_of_indepSet",
+            "condProb_zero_left",
+            "condProb_zero_right",
+            "indep_self"
+          ]
+        },
+        {
+          "file": "GlimpseOfLean/Solutions/Topics/RingTheory.lean",
+          "level": 0,
+          "imports": [
+            "GlimpseOfLean.Library.Ring"
+          ],
+          "definitions": [
+            "Ideal.inter",
+            "RingEquiv.comp",
+            "RingHom.comp",
+            "but",
+            "chineseIso",
+            "chineseMap",
+            "firstIsomorphismTheorem",
+            "kerLift"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "chineseMap_injective",
+            "chineseMap_mk",
+            "chineseMap_mk'",
+            "chineseMap_surjective",
+            "coprime_iInf_of_coprime",
+            "kerLift_injective",
+            "kerLift_injective'",
+            "kerLift_mk"
+          ]
+        },
+        {
+          "file": "GlimpseOfLean/Solutions/Topics/SequenceLimits.lean",
+          "level": 0,
+          "imports": [
+            "GlimpseOfLean.Library.Basic"
+          ],
+          "definitions": [
+            "CauchySequence",
+            "cluster_point",
+            "extraction",
+            "is_seq_sup",
+            "non_decreasing",
+            "seq_limit"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "cluster_limit",
+            "extraction_ge",
+            "id_le_extraction'",
+            "near_cluster",
+            "subseq_tendsto_of_tendsto'",
+            "unique_limit"
+          ]
+        }
+      ],
+      "GlimpseOfLean": [
+        {
+          "file": "GlimpseOfLean/Introduction.lean",
+          "level": 0,
+          "imports": [
+            "GlimpseOfLean.Library.Basic"
+          ],
+          "definitions": [
+            "continuous_at",
+            "seq_limit"
+          ],
+          "new_theorems": [],
+          "statements": []
+        }
+      ],
+      "Library": [
+        {
+          "file": "GlimpseOfLean/Library/Basic.lean",
+          "level": 0,
+          "imports": [
+            "Mathlib.Data.Real.Basic",
+            "Mathlib.RingTheory.Ideal.Maps",
+            "Mathlib.RingTheory.Ideal.Quotient.Defs"
+          ],
+          "definitions": [
+            "delabMax",
+            "delabMin",
+            "my"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "Finset.sum_univ_eq_single",
+            "abs_sub_le'",
+            "ge_max_iff",
+            "lowerBounds_range",
+            "upperBounds_range"
+          ]
+        },
+        {
+          "file": "GlimpseOfLean/Library/Probability.lean",
+          "level": 0,
+          "imports": [
+            "Mathlib.Data.ENNReal.Operations"
+          ],
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "ENNReal.mul_self_eq_self_iff"
+          ]
+        },
+        {
+          "file": "GlimpseOfLean/Library/Ring.lean",
+          "level": 0,
+          "imports": [
+            "GlimpseOfLean.Library.Basic",
+            "Mathlib.RingTheory.Ideal.Quotient.Defs",
+            "Mathlib.RingTheory.Ideal.Quotient.Operations"
+          ],
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
+        },
+        {
+          "file": "GlimpseOfLean/Library/Short.lean",
+          "level": 0,
+          "imports": [
+            "Mathlib.Tactic",
+            "Mathlib.Data.Real.Basic",
+            "Mathlib.Analysis.Complex.Trigonometric"
+          ],
+          "definitions": [
+            "delabMax",
+            "delabMin"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "ge_max_iff"
+          ]
+        }
+      ],
+      "Solutions": [
+        {
+          "file": "GlimpseOfLean/Solutions/01Rewriting.lean",
+          "level": 0,
+          "imports": [
+            "GlimpseOfLean.Library.Basic",
+            "Mathlib.Analysis.Complex.Exponential"
+          ],
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "that"
+          ]
+        },
+        {
+          "file": "GlimpseOfLean/Solutions/02Iff.lean",
+          "level": 0,
+          "imports": [
+            "GlimpseOfLean.Library.Basic"
+          ],
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
+        },
+        {
+          "file": "GlimpseOfLean/Solutions/03Forall.lean",
+          "level": 0,
+          "imports": [
+            "GlimpseOfLean.Library.Basic",
+            "Mathlib.Topology.Order.IntermediateValue",
+            "Mathlib.Topology.Instances.Real.Lemmas"
+          ],
+          "definitions": [
+            "even_fun",
+            "non_decreasing",
+            "non_increasing"
+          ],
+          "new_theorems": [],
+          "statements": []
+        },
+        {
+          "file": "GlimpseOfLean/Solutions/04Exists.lean",
+          "level": 0,
+          "imports": [
+            "GlimpseOfLean.Library.Basic"
+          ],
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
+        },
+        {
+          "file": "GlimpseOfLean/Solutions/Shorter.lean",
+          "level": 0,
+          "imports": [
+            "GlimpseOfLean.Library.Short"
+          ],
+          "definitions": [
+            "CauchySequence",
+            "cluster_point",
+            "even_fun",
+            "extraction",
+            "non_decreasing",
+            "non_increasing",
+            "seq_limit"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "cluster_limit",
+            "extraction_ge",
+            "id_le_extraction'",
+            "near_cluster",
+            "subseq_tendsto_of_tendsto'",
+            "uniq_limit"
           ]
         }
       ]
     },
-    "total_levels": 11,
+    "total_levels": 28,
     "unique_definitions": [
       "CauchySequence",
       "CompleteLattice",
@@ -197,6 +694,9 @@
       "chineseMap",
       "cluster_point",
       "condProb",
+      "continuous_at",
+      "delabMax",
+      "delabMin",
       "equiv",
       "eval",
       "even_fun",
@@ -213,6 +713,7 @@
       "kerLift",
       "mk_left",
       "mk_right",
+      "my",
       "neg",
       "non_decreasing",
       "non_increasing",
@@ -221,124 +722,455 @@
       "push",
       "seq_limit",
       "top"
+    ],
+    "unique_new_theorems": [],
+    "unique_statements": [
+      "ContinuousProductTopIff",
+      "ENNReal.mul_self_eq_self_iff",
+      "Finset.sum_univ_eq_single",
+      "IndepSet.compl_left",
+      "IndepSet.compl_right",
+      "IndepSet.compl_right_iff",
+      "IndepSet.symm",
+      "Inf_carrier",
+      "Inf_pair",
+      "Provable.mp",
+      "ProvableFrom.insert",
+      "SubgroupInf_carrier",
+      "SubgroupInf_is_Inf",
+      "Sup_pair",
+      "abs_sub_le'",
+      "adjunction.compose",
+      "adjunction.dual",
+      "adjunction_of_Inf",
+      "adjunction_of_Sup",
+      "bayesTheorem",
+      "bayesTheorem'",
+      "chineseMap_injective",
+      "chineseMap_mk",
+      "chineseMap_mk'",
+      "chineseMap_surjective",
+      "cluster_limit",
+      "condProb_of_indepSet",
+      "condProb_zero_left",
+      "condProb_zero_right",
+      "coprime_iInf_of_coprime",
+      "deduction_theorem",
+      "extraction_ge",
+      "ge_max_iff",
+      "generate_forget_adjunction",
+      "id_le_extraction'",
+      "image_preimage_adjunction",
+      "indep_self",
+      "isInf.lift",
+      "isInf.lowerBound",
+      "isInfInter",
+      "isInf_of_isSup",
+      "isOpen_Sup",
+      "isOpen_empty",
+      "isOpen_univ",
+      "isSup.eq",
+      "isSup.upperBound",
+      "isSupUnion",
+      "isSup_SupTop",
+      "isSup_of_isInf",
+      "isTrue_equiv",
+      "kerLift_injective",
+      "kerLift_injective'",
+      "kerLift_mk",
+      "left_comm_of_right_comm",
+      "lowerBound_Inf",
+      "lowerBounds_range",
+      "near_cluster",
+      "pull_carrier",
+      "push_Sup",
+      "push_generate",
+      "push_pull_adjunction",
+      "push_push",
+      "soundness_theorem",
+      "subseq_tendsto_of_tendsto'",
+      "that",
+      "uniq_limit",
+      "unique_left",
+      "unique_limit",
+      "unique_right",
+      "upperBound_Sup",
+      "upperBounds_range",
+      "valid_of_provable",
+      "weakening"
     ]
   },
   "ImperialCollegeLondon/formalising-mathematics-2024": {
     "branch": "main",
     "worlds": {
+      "ImperialCollegeLondon/formalising-mathematics-2024": [
+        {
+          "file": "FormalisingMathematics2024.lean",
+          "level": 0,
+          "imports": [
+            "Mathlib",
+            "FormalisingMathematics2024.Section01logic.Sheet1",
+            "FormalisingMathematics2024.Section01logic.Sheet2",
+            "FormalisingMathematics2024.Section01logic.Sheet3",
+            "FormalisingMathematics2024.Section01logic.Sheet4",
+            "FormalisingMathematics2024.Section01logic.Sheet5",
+            "FormalisingMathematics2024.Section01logic.Sheet6",
+            "FormalisingMathematics2024.Section02reals.Sheet1",
+            "FormalisingMathematics2024.Section02reals.Sheet2",
+            "FormalisingMathematics2024.Section02reals.Sheet3",
+            "FormalisingMathematics2024.Section02reals.Sheet4",
+            "FormalisingMathematics2024.Section02reals.Sheet5",
+            "FormalisingMathematics2024.Section02reals.Sheet6",
+            "FormalisingMathematics2024.Section03functions.Sheet1",
+            "FormalisingMathematics2024.Section03functions.Sheet2",
+            "FormalisingMathematics2024.Section03functions.Sheet3",
+            "FormalisingMathematics2024.Section04sets.Sheet1",
+            "FormalisingMathematics2024.Section04sets.Sheet2",
+            "FormalisingMathematics2024.Section04sets.Sheet3",
+            "FormalisingMathematics2024.Section04sets.Sheet4",
+            "FormalisingMathematics2024.Section04sets.Sheet5",
+            "FormalisingMathematics2024.Section04sets.Sheet6",
+            "FormalisingMathematics2024.Section05groups.Sheet1",
+            "FormalisingMathematics2024.Section05groups.Sheet2",
+            "FormalisingMathematics2024.Section05groups.Sheet3",
+            "FormalisingMathematics2024.Section06orderingsAndLattices.Sheet1",
+            "FormalisingMathematics2024.Section06orderingsAndLattices.Sheet2",
+            "FormalisingMathematics2024.Section06orderingsAndLattices.Sheet3",
+            "FormalisingMathematics2024.Section06orderingsAndLattices.Sheet4",
+            "FormalisingMathematics2024.Section07subgroupsAndHomomorphisms.Sheet1",
+            "FormalisingMathematics2024.Section07subgroupsAndHomomorphisms.Sheet2",
+            "FormalisingMathematics2024.Section07subgroupsAndHomomorphisms.Sheet3",
+            "FormalisingMathematics2024.Section08finiteness.Sheet1",
+            "FormalisingMathematics2024.Section08finiteness.Sheet2",
+            "FormalisingMathematics2024.Section08finiteness.Sheet3",
+            "FormalisingMathematics2024.Section09bijectionsAndIsomorphisms.Sheet1",
+            "FormalisingMathematics2024.Section09bijectionsAndIsomorphisms.Sheet2",
+            "FormalisingMathematics2024.Section09bijectionsAndIsomorphisms.Sheet3",
+            "FormalisingMathematics2024.Section09bijectionsAndIsomorphisms.Sheet4",
+            "FormalisingMathematics2024.Section10TopologicalSpaces.Sheet1",
+            "FormalisingMathematics2024.Section10TopologicalSpaces.Sheet2",
+            "FormalisingMathematics2024.Section11vectorSpaces.Sheet1",
+            "FormalisingMathematics2024.Section11vectorSpaces.Sheet2",
+            "FormalisingMathematics2024.Section11vectorSpaces.Sheet3",
+            "FormalisingMathematics2024.Section11vectorSpaces.Sheet4",
+            "FormalisingMathematics2024.Section12Filters.Sheet1",
+            "FormalisingMathematics2024.Section12Filters.Sheet2",
+            "FormalisingMathematics2024.Section12Filters.Sheet3",
+            "FormalisingMathematics2024.Section13measureTheory.Sheet1",
+            "FormalisingMathematics2024.Section13measureTheory.Sheet2",
+            "FormalisingMathematics2024.Section13measureTheory.Sheet3",
+            "FormalisingMathematics2024.Section13measureTheory.Sheet4",
+            "FormalisingMathematics2024.Section14UFDsAndPIDsEtc.Sheet1",
+            "FormalisingMathematics2024.Section14UFDsAndPIDsEtc.Sheet2",
+            "FormalisingMathematics2024.Section14UFDsAndPIDsEtc.Sheet3",
+            "FormalisingMathematics2024.Section15numberTheory.Sheet1",
+            "FormalisingMathematics2024.Section15numberTheory.Sheet2",
+            "FormalisingMathematics2024.Section15numberTheory.Sheet3",
+            "FormalisingMathematics2024.Section15numberTheory.Sheet4",
+            "FormalisingMathematics2024.Section15numberTheory.Sheet5",
+            "FormalisingMathematics2024.Section15numberTheory.Sheet6",
+            "FormalisingMathematics2024.Section15numberTheory.Sheet7",
+            "FormalisingMathematics2024.Section15numberTheory.Sheet8",
+            "FormalisingMathematics2024.Section16commutativeAlgebra.Sheet1",
+            "FormalisingMathematics2024.Section16commutativeAlgebra.Sheet2",
+            "FormalisingMathematics2024.Section17curvesAndSurfaces.Sheet1",
+            "FormalisingMathematics2024.Section17curvesAndSurfaces.Sheet2",
+            "FormalisingMathematics2024.Section17curvesAndSurfaces.Sheet3",
+            "FormalisingMathematics2024.Section17curvesAndSurfaces.Sheet4",
+            "FormalisingMathematics2024.Section17curvesAndSurfaces.Sheet5",
+            "FormalisingMathematics2024.Section18graphTheory.Sheet1",
+            "FormalisingMathematics2024.Section18graphTheory.Sheet2",
+            "FormalisingMathematics2024.Section18graphTheory.Sheet3",
+            "FormalisingMathematics2024.Section19algebraicNumberTheory.Sheet1",
+            "FormalisingMathematics2024.Section19algebraicNumberTheory.Sheet2",
+            "FormalisingMathematics2024.Section19algebraicNumberTheory.Sheet3",
+            "FormalisingMathematics2024.Section19algebraicNumberTheory.Sheet4",
+            "FormalisingMathematics2024.Section20representationTheory.Sheet1",
+            "FormalisingMathematics2024.Section20representationTheory.Sheet2",
+            "FormalisingMathematics2024.Section20representationTheory.Sheet3",
+            "FormalisingMathematics2024.Section20representationTheory.Sheet4",
+            "FormalisingMathematics2024.Section20representationTheory.Sheet5",
+            "FormalisingMathematics2024.Section21galoisTheory.Sheet1",
+            "FormalisingMathematics2024.Section21galoisTheory.Sheet2",
+            "FormalisingMathematics2024.Section21galoisTheory.Sheet3",
+            "FormalisingMathematics2024.Section21galoisTheory.Sheet4",
+            "FormalisingMathematics2024.Section21galoisTheory.Sheet5",
+            "FormalisingMathematics2024.Section21galoisTheory.Sheet6",
+            "FormalisingMathematics2024.Solutions.Section01logic.Sheet1",
+            "FormalisingMathematics2024.Solutions.Section01logic.Sheet2",
+            "FormalisingMathematics2024.Solutions.Section01logic.Sheet3",
+            "FormalisingMathematics2024.Solutions.Section01logic.Sheet4",
+            "FormalisingMathematics2024.Solutions.Section01logic.Sheet5",
+            "FormalisingMathematics2024.Solutions.Section01logic.Sheet6",
+            "FormalisingMathematics2024.Solutions.Section02reals.Sheet1",
+            "FormalisingMathematics2024.Solutions.Section02reals.Sheet2",
+            "FormalisingMathematics2024.Solutions.Section02reals.Sheet3",
+            "FormalisingMathematics2024.Solutions.Section02reals.Sheet4",
+            "FormalisingMathematics2024.Solutions.Section02reals.Sheet5",
+            "FormalisingMathematics2024.Solutions.Section02reals.Sheet6",
+            "FormalisingMathematics2024.Solutions.Section03functions.Sheet1",
+            "FormalisingMathematics2024.Solutions.Section03functions.Sheet2",
+            "FormalisingMathematics2024.Solutions.Section03functions.Sheet3",
+            "FormalisingMathematics2024.Solutions.Section04sets.Sheet1",
+            "FormalisingMathematics2024.Solutions.Section04sets.Sheet2",
+            "FormalisingMathematics2024.Solutions.Section04sets.Sheet3",
+            "FormalisingMathematics2024.Solutions.Section04sets.Sheet4",
+            "FormalisingMathematics2024.Solutions.Section04sets.Sheet5",
+            "FormalisingMathematics2024.Solutions.Section04sets.Sheet6",
+            "FormalisingMathematics2024.Solutions.Section05groups.Sheet1",
+            "FormalisingMathematics2024.Solutions.Section05groups.Sheet2",
+            "FormalisingMathematics2024.Solutions.Section05groups.Sheet3",
+            "FormalisingMathematics2024.Solutions.Section06orderingsAndLattices.Sheet1",
+            "FormalisingMathematics2024.Solutions.Section06orderingsAndLattices.Sheet2",
+            "FormalisingMathematics2024.Solutions.Section06orderingsAndLattices.Sheet3",
+            "FormalisingMathematics2024.Solutions.Section06orderingsAndLattices.Sheet4",
+            "FormalisingMathematics2024.Solutions.Section07subgroupsAndHomomorphisms.Sheet1",
+            "FormalisingMathematics2024.Solutions.Section07subgroupsAndHomomorphisms.Sheet2",
+            "FormalisingMathematics2024.Solutions.Section07subgroupsAndHomomorphisms.Sheet3",
+            "FormalisingMathematics2024.Solutions.Section08finiteness.Sheet1",
+            "FormalisingMathematics2024.Solutions.Section08finiteness.Sheet2",
+            "FormalisingMathematics2024.Solutions.Section08finiteness.Sheet3",
+            "FormalisingMathematics2024.Solutions.Section09bijectionsAndIsomorphisms.Sheet1",
+            "FormalisingMathematics2024.Solutions.Section09bijectionsAndIsomorphisms.Sheet2",
+            "FormalisingMathematics2024.Solutions.Section09bijectionsAndIsomorphisms.Sheet3",
+            "FormalisingMathematics2024.Solutions.Section09bijectionsAndIsomorphisms.Sheet4",
+            "FormalisingMathematics2024.Solutions.Section10TopologicalSpaces.Sheet1",
+            "FormalisingMathematics2024.Solutions.Section10TopologicalSpaces.Sheet2",
+            "FormalisingMathematics2024.Solutions.Section11vectorSpaces.Sheet1",
+            "FormalisingMathematics2024.Solutions.Section11vectorSpaces.Sheet2",
+            "FormalisingMathematics2024.Solutions.Section11vectorSpaces.Sheet3",
+            "FormalisingMathematics2024.Solutions.Section11vectorSpaces.Sheet4",
+            "FormalisingMathematics2024.Solutions.Section12Filters.Sheet1",
+            "FormalisingMathematics2024.Solutions.Section12Filters.Sheet2",
+            "FormalisingMathematics2024.Solutions.Section12Filters.Sheet3",
+            "FormalisingMathematics2024.Solutions.Section13measureTheory.Sheet1",
+            "FormalisingMathematics2024.Solutions.Section13measureTheory.Sheet2",
+            "FormalisingMathematics2024.Solutions.Section13measureTheory.Sheet3",
+            "FormalisingMathematics2024.Solutions.Section13measureTheory.Sheet4",
+            "FormalisingMathematics2024.Solutions.Section14UFDsAndPIDsEtc.Sheet1",
+            "FormalisingMathematics2024.Solutions.Section14UFDsAndPIDsEtc.Sheet2",
+            "FormalisingMathematics2024.Solutions.Section14UFDsAndPIDsEtc.Sheet3",
+            "FormalisingMathematics2024.Solutions.Section15numberTheory.Sheet1",
+            "FormalisingMathematics2024.Solutions.Section15numberTheory.Sheet2",
+            "FormalisingMathematics2024.Solutions.Section15numberTheory.Sheet3",
+            "FormalisingMathematics2024.Solutions.Section15numberTheory.Sheet4",
+            "FormalisingMathematics2024.Solutions.Section15numberTheory.Sheet5",
+            "FormalisingMathematics2024.Solutions.Section15numberTheory.Sheet6",
+            "FormalisingMathematics2024.Solutions.Section15numberTheory.Sheet7",
+            "FormalisingMathematics2024.Solutions.Section15numberTheory.Sheet8",
+            "FormalisingMathematics2024.Solutions.Section16commutativeAlgebra.Sheet1",
+            "FormalisingMathematics2024.Solutions.Section16commutativeAlgebra.Sheet2",
+            "FormalisingMathematics2024.Solutions.Section17curvesAndSurfaces.Sheet1",
+            "FormalisingMathematics2024.Solutions.Section17curvesAndSurfaces.Sheet2",
+            "FormalisingMathematics2024.Solutions.Section17curvesAndSurfaces.Sheet3",
+            "FormalisingMathematics2024.Solutions.Section17curvesAndSurfaces.Sheet4",
+            "FormalisingMathematics2024.Solutions.Section17curvesAndSurfaces.Sheet5",
+            "FormalisingMathematics2024.Solutions.Section18graphTheory.Sheet1",
+            "FormalisingMathematics2024.Solutions.Section18graphTheory.Sheet2",
+            "FormalisingMathematics2024.Solutions.Section18graphTheory.Sheet3",
+            "FormalisingMathematics2024.Solutions.Section19algebraicNumberTheory.Sheet1",
+            "FormalisingMathematics2024.Solutions.Section19algebraicNumberTheory.Sheet2",
+            "FormalisingMathematics2024.Solutions.Section19algebraicNumberTheory.Sheet3",
+            "FormalisingMathematics2024.Solutions.Section19algebraicNumberTheory.Sheet4",
+            "FormalisingMathematics2024.Solutions.Section20representationTheory.Sheet1",
+            "FormalisingMathematics2024.Solutions.Section20representationTheory.Sheet2",
+            "FormalisingMathematics2024.Solutions.Section20representationTheory.Sheet3",
+            "FormalisingMathematics2024.Solutions.Section20representationTheory.Sheet4",
+            "FormalisingMathematics2024.Solutions.Section20representationTheory.Sheet5",
+            "FormalisingMathematics2024.Solutions.Section21galoisTheory.Sheet1",
+            "FormalisingMathematics2024.Solutions.Section21galoisTheory.Sheet2",
+            "FormalisingMathematics2024.Solutions.Section21galoisTheory.Sheet3",
+            "FormalisingMathematics2024.Solutions.Section21galoisTheory.Sheet4",
+            "FormalisingMathematics2024.Solutions.Section21galoisTheory.Sheet5",
+            "FormalisingMathematics2024.Solutions.Section21galoisTheory.Sheet6"
+          ],
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
+        }
+      ],
       "Section01logic": [
         {
-          "file": "Section01logic/Sheet1.lean",
+          "file": "FormalisingMathematics2024/Section01logic/Sheet1.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section01logic/Sheet2.lean",
+          "file": "FormalisingMathematics2024/Section01logic/Sheet2.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section01logic/Sheet3.lean",
+          "file": "FormalisingMathematics2024/Section01logic/Sheet3.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section01logic/Sheet4.lean",
+          "file": "FormalisingMathematics2024/Section01logic/Sheet4.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section01logic/Sheet5.lean",
+          "file": "FormalisingMathematics2024/Section01logic/Sheet5.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section01logic/Sheet6.lean",
+          "file": "FormalisingMathematics2024/Section01logic/Sheet6.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         }
       ],
       "Section02reals": [
         {
-          "file": "Section02reals/Sheet1.lean",
+          "file": "FormalisingMathematics2024/Section02reals/Sheet1.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section02reals/Sheet2.lean",
+          "file": "FormalisingMathematics2024/Section02reals/Sheet2.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section02reals/Sheet3.lean",
+          "file": "FormalisingMathematics2024/Section02reals/Sheet3.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
           "definitions": [
-            "f",
-            "TendsTo"
+            "TendsTo",
+            "f"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "tendsTo_add_const",
+            "tendsTo_const",
+            "tendsTo_def",
+            "tendsTo_thirtyseven"
           ]
         },
         {
-          "file": "Section02reals/Sheet4.lean",
+          "file": "FormalisingMathematics2024/Section02reals/Sheet4.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section02reals/Sheet5.lean",
+          "file": "FormalisingMathematics2024/Section02reals/Sheet5.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic",
             "FormalisingMathematics2024.Solutions.Section02reals.Sheet3"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "tendsTo_add",
+            "tendsTo_neg",
+            "tendsTo_sub"
+          ]
         },
         {
-          "file": "Section02reals/Sheet6.lean",
+          "file": "FormalisingMathematics2024/Section02reals/Sheet6.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic",
             "FormalisingMathematics2024.Solutions.Section02reals.Sheet5"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "tendsTo_const_mul",
+            "tendsTo_mul",
+            "tendsTo_mul_const",
+            "tendsTo_neg'",
+            "tendsTo_neg_const_mul",
+            "tendsTo_of_tendsTo_sub",
+            "tendsTo_pos_const_mul",
+            "tendsTo_sub_lim_iff",
+            "tendsTo_thirtyseven_mul",
+            "tendsTo_unique",
+            "tendsTo_zero_mul_tendsTo_zero"
+          ]
         }
       ],
       "Section03functions": [
         {
-          "file": "Section03functions/Sheet1.lean",
+          "file": "FormalisingMathematics2024/Section03functions/Sheet1.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "comp_eval",
+            "id_eval",
+            "injective_def",
+            "surjective_def"
+          ]
         },
         {
-          "file": "Section03functions/Sheet2.lean",
+          "file": "FormalisingMathematics2024/Section03functions/Sheet2.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
           "definitions": [
             "X",
             "f"
-          ]
+          ],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section03functions/Sheet3.lean",
+          "file": "FormalisingMathematics2024/Section03functions/Sheet3.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
@@ -348,267 +1180,398 @@
             "Z",
             "f",
             "g"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "Yb_ne_Yc",
+            "gYb_eq_gYc",
+            "gf_injective",
+            "gf_surjective"
           ]
         }
       ],
       "Section04sets": [
         {
-          "file": "Section04sets/Sheet1.lean",
+          "file": "FormalisingMathematics2024/Section04sets/Sheet1.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "mem_inter_iff",
+            "mem_union_iff",
+            "subset_def"
+          ]
         },
         {
-          "file": "Section04sets/Sheet2.lean",
+          "file": "FormalisingMathematics2024/Section04sets/Sheet2.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section04sets/Sheet3.lean",
+          "file": "FormalisingMathematics2024/Section04sets/Sheet3.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section04sets/Sheet4.lean",
+          "file": "FormalisingMathematics2024/Section04sets/Sheet4.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
           "definitions": [
             "IsEven",
             "Real.IsEven"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "mem_def"
           ]
         },
         {
-          "file": "Section04sets/Sheet5.lean",
+          "file": "FormalisingMathematics2024/Section04sets/Sheet5.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section04sets/Sheet6.lean",
+          "file": "FormalisingMathematics2024/Section04sets/Sheet6.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         }
       ],
       "Section05groups": [
         {
-          "file": "Section05groups/Sheet1.lean",
+          "file": "FormalisingMathematics2024/Section05groups/Sheet1.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section05groups/Sheet2.lean",
+          "file": "FormalisingMathematics2024/Section05groups/Sheet2.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
           "definitions": [
-            "WeakGroup",
-            "BadGroup"
+            "BadGroup",
+            "WeakGroup"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "mul_eq_of_eq_inv_mul",
+            "mul_inv_self",
+            "mul_left_cancel",
+            "mul_one"
           ]
         },
         {
-          "file": "Section05groups/Sheet3.lean",
+          "file": "FormalisingMathematics2024/Section05groups/Sheet3.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         }
       ],
       "Section06orderingsAndLattices": [
         {
-          "file": "Section06orderingsAndLattices/Sheet1.lean",
+          "file": "FormalisingMathematics2024/Section06orderingsAndLattices/Sheet1.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section06orderingsAndLattices/Sheet2.lean",
+          "file": "FormalisingMathematics2024/Section06orderingsAndLattices/Sheet2.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section06orderingsAndLattices/Sheet3.lean",
+          "file": "FormalisingMathematics2024/Section06orderingsAndLattices/Sheet3.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section06orderingsAndLattices/Sheet4.lean",
+          "file": "FormalisingMathematics2024/Section06orderingsAndLattices/Sheet4.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         }
       ],
       "Section07subgroupsAndHomomorphisms": [
         {
-          "file": "Section07subgroupsAndHomomorphisms/Sheet1.lean",
+          "file": "FormalisingMathematics2024/Section07subgroupsAndHomomorphisms/Sheet1.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
           "definitions": [
             "conjugate"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "conjugate.inv_mem",
+            "conjugate.mul_mem",
+            "conjugate.one_mem",
+            "conjugate_bot",
+            "conjugate_eq_of_abelian",
+            "conjugate_mono",
+            "conjugate_top",
+            "mem_conjugate_iff"
           ]
         },
         {
-          "file": "Section07subgroupsAndHomomorphisms/Sheet2.lean",
+          "file": "FormalisingMathematics2024/Section07subgroupsAndHomomorphisms/Sheet2.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "comp_assoc",
+            "comp_id",
+            "id_comp"
+          ]
         },
         {
-          "file": "Section07subgroupsAndHomomorphisms/Sheet3.lean",
+          "file": "FormalisingMathematics2024/Section07subgroupsAndHomomorphisms/Sheet3.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         }
       ],
       "Section08finiteness": [
         {
-          "file": "Section08finiteness/Sheet1.lean",
+          "file": "FormalisingMathematics2024/Section08finiteness/Sheet1.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section08finiteness/Sheet2.lean",
+          "file": "FormalisingMathematics2024/Section08finiteness/Sheet2.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section08finiteness/Sheet3.lean",
+          "file": "FormalisingMathematics2024/Section08finiteness/Sheet3.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         }
       ],
       "Section09bijectionsAndIsomorphisms": [
         {
-          "file": "Section09bijectionsAndIsomorphisms/Sheet1.lean",
+          "file": "FormalisingMathematics2024/Section09bijectionsAndIsomorphisms/Sheet1.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section09bijectionsAndIsomorphisms/Sheet2.lean",
+          "file": "FormalisingMathematics2024/Section09bijectionsAndIsomorphisms/Sheet2.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
           "definitions": [
             "bijection1",
             "bijection2"
-          ]
+          ],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section09bijectionsAndIsomorphisms/Sheet3.lean",
+          "file": "FormalisingMathematics2024/Section09bijectionsAndIsomorphisms/Sheet3.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
           "definitions": [
             "R"
-          ]
+          ],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section09bijectionsAndIsomorphisms/Sheet4.lean",
+          "file": "FormalisingMathematics2024/Section09bijectionsAndIsomorphisms/Sheet4.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         }
       ],
       "Section10TopologicalSpaces": [
         {
-          "file": "Section10TopologicalSpaces/Sheet1.lean",
+          "file": "FormalisingMathematics2024/Section10TopologicalSpaces/Sheet1.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
           "definitions": [
             "Real.IsOpen"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "Real.isOpen_inter",
+            "Real.isOpen_sUnion",
+            "Real.isOpen_univ"
           ]
         },
         {
-          "file": "Section10TopologicalSpaces/Sheet2.lean",
+          "file": "FormalisingMathematics2024/Section10TopologicalSpaces/Sheet2.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         }
       ],
       "Section11vectorSpaces": [
         {
-          "file": "Section11vectorSpaces/Sheet1.lean",
+          "file": "FormalisingMathematics2024/Section11vectorSpaces/Sheet1.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section11vectorSpaces/Sheet2.lean",
+          "file": "FormalisingMathematics2024/Section11vectorSpaces/Sheet2.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section11vectorSpaces/Sheet3.lean",
+          "file": "FormalisingMathematics2024/Section11vectorSpaces/Sheet3.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section11vectorSpaces/Sheet4.lean",
+          "file": "FormalisingMathematics2024/Section11vectorSpaces/Sheet4.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         }
       ],
       "Section12Filters": [
         {
-          "file": "Section12Filters/Sheet1.lean",
+          "file": "FormalisingMathematics2024/Section12Filters/Sheet1.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic",
             "Mathlib.Order.Filter.Basic"
           ],
           "definitions": [
             "Filter"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "you"
           ]
         },
         {
-          "file": "Section12Filters/Sheet2.lean",
+          "file": "FormalisingMathematics2024/Section12Filters/Sheet2.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic",
             "Mathlib.Order.Filter.Basic"
           ],
           "definitions": [
-            "lub",
-            "glb"
-          ]
+            "glb",
+            "lub"
+          ],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section12Filters/Sheet3.lean",
+          "file": "FormalisingMathematics2024/Section12Filters/Sheet3.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic",
             "Mathlib.Order.Filter.Basic"
@@ -616,67 +1579,88 @@
           "definitions": [
             "atTop",
             "cofinite"
-          ]
+          ],
+          "new_theorems": [],
+          "statements": []
         }
       ],
       "Section13measureTheory": [
         {
-          "file": "Section13measureTheory/Sheet1.lean",
+          "file": "FormalisingMathematics2024/Section13measureTheory/Sheet1.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic",
             "Mathlib.MeasureTheory.MeasurableSpace.Defs"
           ],
           "definitions": [
             "genBy"
-          ]
+          ],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section13measureTheory/Sheet2.lean",
+          "file": "FormalisingMathematics2024/Section13measureTheory/Sheet2.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic",
             "Mathlib.MeasureTheory.MeasurableSpace.Defs"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section13measureTheory/Sheet3.lean",
+          "file": "FormalisingMathematics2024/Section13measureTheory/Sheet3.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic",
             "Mathlib.MeasureTheory.MeasurableSpace.Defs"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section13measureTheory/Sheet4.lean",
+          "file": "FormalisingMathematics2024/Section13measureTheory/Sheet4.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic",
             "Mathlib.MeasureTheory.Integral.Bochner"
           ],
           "definitions": [
             "OuterMeasure"
-          ]
+          ],
+          "new_theorems": [],
+          "statements": []
         }
       ],
       "Section14UFDsAndPIDsEtc": [
         {
-          "file": "Section14UFDsAndPIDsEtc/Sheet1.lean",
+          "file": "FormalisingMathematics2024/Section14UFDsAndPIDsEtc/Sheet1.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic",
             "Mathlib.RingTheory.PrincipalIdealDomain"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section14UFDsAndPIDsEtc/Sheet2.lean",
+          "file": "FormalisingMathematics2024/Section14UFDsAndPIDsEtc/Sheet2.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic",
             "Mathlib.Algebra.EuclideanDomain.Instances",
             "Mathlib.Data.Polynomial.FieldDivision"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section14UFDsAndPIDsEtc/Sheet3.lean",
+          "file": "FormalisingMathematics2024/Section14UFDsAndPIDsEtc/Sheet3.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic",
             "Mathlib.RingTheory.UniqueFactorizationDomain",
@@ -686,200 +1670,280 @@
           ],
           "definitions": [
             "IsHeightOnePrime"
-          ]
+          ],
+          "new_theorems": [],
+          "statements": []
         }
       ],
       "Section15numberTheory": [
         {
-          "file": "Section15numberTheory/Sheet1.lean",
+          "file": "FormalisingMathematics2024/Section15numberTheory/Sheet1.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section15numberTheory/Sheet2.lean",
+          "file": "FormalisingMathematics2024/Section15numberTheory/Sheet2.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic",
             "Mathlib.NumberTheory.Divisors"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "int_dvd_iff",
+            "lemma1"
+          ]
         },
         {
-          "file": "Section15numberTheory/Sheet3.lean",
+          "file": "FormalisingMathematics2024/Section15numberTheory/Sheet3.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "arb_large_soln",
+            "divides_of_cong_four",
+            "infinite_iff_arb_large",
+            "infinite_setOf_solutions"
+          ]
         },
         {
-          "file": "Section15numberTheory/Sheet4.lean",
+          "file": "FormalisingMathematics2024/Section15numberTheory/Sheet4.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section15numberTheory/Sheet5.lean",
+          "file": "FormalisingMathematics2024/Section15numberTheory/Sheet5.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic",
             "Mathlib.Data.ZMod.Basic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "sixteen_pow_sixtyfour_mod_nineteen"
+          ]
         },
         {
-          "file": "Section15numberTheory/Sheet6.lean",
+          "file": "FormalisingMathematics2024/Section15numberTheory/Sheet6.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic",
             "Mathlib.Data.ZMod.Basic",
             "Mathlib.FieldTheory.Finite.Basic",
             "Mathlib.Data.Nat.PrimeNormNum"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section15numberTheory/Sheet7.lean",
+          "file": "FormalisingMathematics2024/Section15numberTheory/Sheet7.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section15numberTheory/Sheet8.lean",
+          "file": "FormalisingMathematics2024/Section15numberTheory/Sheet8.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic",
             "Mathlib.Data.ZMod.Algebra",
             "Mathlib.NumberTheory.Wilson"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "exists_sqrt_neg_one_of_one_mod_four"
+          ]
         }
       ],
       "Section16commutativeAlgebra": [
         {
-          "file": "Section16commutativeAlgebra/Sheet1.lean",
+          "file": "FormalisingMathematics2024/Section16commutativeAlgebra/Sheet1.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic",
             "Mathlib.RingTheory.Noetherian"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section16commutativeAlgebra/Sheet2.lean",
+          "file": "FormalisingMathematics2024/Section16commutativeAlgebra/Sheet2.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic",
             "Mathlib.RingTheory.Noetherian",
             "Mathlib.RingTheory.Polynomial.Basic"
           ],
           "definitions": [
-            "smallestHeight",
-            "f"
+            "f",
+            "smallestHeight"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "lemma1"
           ]
         }
       ],
       "Section17curvesAndSurfaces": [
         {
-          "file": "Section17curvesAndSurfaces/Sheet1.lean",
+          "file": "FormalisingMathematics2024/Section17curvesAndSurfaces/Sheet1.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic",
             "Mathlib.Analysis.Calculus.ParametricIntegral",
             "Mathlib.Analysis.Calculus.ContDiff.Defs"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section17curvesAndSurfaces/Sheet2.lean",
+          "file": "FormalisingMathematics2024/Section17curvesAndSurfaces/Sheet2.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic",
             "Mathlib.Analysis.Calculus.ParametricIntegral",
             "Mathlib.Analysis.SpecialFunctions.ExpDeriv",
             "Mathlib.Analysis.Complex.Basic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "Complex.differentiableAt_coe"
+          ]
         },
         {
-          "file": "Section17curvesAndSurfaces/Sheet3.lean",
+          "file": "FormalisingMathematics2024/Section17curvesAndSurfaces/Sheet3.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic",
             "Mathlib.Analysis.Calculus.ParametricIntegral",
             "Mathlib.Analysis.Calculus.ContDiff.Defs"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section17curvesAndSurfaces/Sheet4.lean",
+          "file": "FormalisingMathematics2024/Section17curvesAndSurfaces/Sheet4.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic",
             "Mathlib.Analysis.NormedSpace.lpSpace"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section17curvesAndSurfaces/Sheet5.lean",
+          "file": "FormalisingMathematics2024/Section17curvesAndSurfaces/Sheet5.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic",
             "Mathlib.MeasureTheory.Function.LpSpace"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         }
       ],
       "Section18graphTheory": [
         {
-          "file": "Section18graphTheory/Sheet1.lean",
+          "file": "FormalisingMathematics2024/Section18graphTheory/Sheet1.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic",
             "Mathlib.Combinatorics.SimpleGraph.Basic"
           ],
           "definitions": [
-            "SQV",
             "SQE",
-            "SQG"
-          ]
+            "SQG",
+            "SQV"
+          ],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section18graphTheory/Sheet2.lean",
+          "file": "FormalisingMathematics2024/Section18graphTheory/Sheet2.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic",
             "Mathlib.Combinatorics.SimpleGraph.Connectivity"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section18graphTheory/Sheet3.lean",
+          "file": "FormalisingMathematics2024/Section18graphTheory/Sheet3.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic",
             "Mathlib.Combinatorics.SimpleGraph.Acyclic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         }
       ],
       "Section19algebraicNumberTheory": [
         {
-          "file": "Section19algebraicNumberTheory/Sheet1.lean",
+          "file": "FormalisingMathematics2024/Section19algebraicNumberTheory/Sheet1.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Data.Real.Basic",
             "Mathlib.NumberTheory.NumberField.ClassNumber",
             "Mathlib.Tactic"
           ],
           "definitions": [
-            "R",
-            "K",
             "K",
             "QSqrt2",
+            "R",
             "add",
             "mul"
-          ]
+          ],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section19algebraicNumberTheory/Sheet2.lean",
+          "file": "FormalisingMathematics2024/Section19algebraicNumberTheory/Sheet2.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Data.Real.Basic",
             "Mathlib.NumberTheory.NumberField.ClassNumber",
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "lemma1"
+          ]
         },
         {
-          "file": "Section19algebraicNumberTheory/Sheet3.lean",
+          "file": "FormalisingMathematics2024/Section19algebraicNumberTheory/Sheet3.lean",
+          "level": 0,
           "imports": [
             "Mathlib.NumberTheory.NumberField.ClassNumber",
             "Mathlib.RingTheory.DedekindDomain.Factorization",
@@ -887,63 +1951,88 @@
           ],
           "definitions": [
             "height_one_spectrum"
-          ]
+          ],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section19algebraicNumberTheory/Sheet4.lean",
+          "file": "FormalisingMathematics2024/Section19algebraicNumberTheory/Sheet4.lean",
+          "level": 0,
           "imports": [
             "Mathlib.NumberTheory.NumberField.ClassNumber",
             "Mathlib.Tactic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         }
       ],
       "Section20representationTheory": [
         {
-          "file": "Section20representationTheory/Sheet1.lean",
+          "file": "FormalisingMathematics2024/Section20representationTheory/Sheet1.lean",
+          "level": 0,
           "imports": [
             "Mathlib.RepresentationTheory.Basic"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section20representationTheory/Sheet2.lean",
+          "file": "FormalisingMathematics2024/Section20representationTheory/Sheet2.lean",
+          "level": 0,
           "imports": [
             "Mathlib.RepresentationTheory.Basic"
           ],
           "definitions": [
             "RepMap",
             "and",
-            "id",
-            "comp"
+            "comp",
+            "id"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "comp_assoc",
+            "comp_id",
+            "id_comp"
           ]
         },
         {
-          "file": "Section20representationTheory/Sheet3.lean",
+          "file": "FormalisingMathematics2024/Section20representationTheory/Sheet3.lean",
+          "level": 0,
           "imports": [
             "Mathlib.RepresentationTheory.Basic",
             "Mathlib.RepresentationTheory.Maschke"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section20representationTheory/Sheet4.lean",
+          "file": "FormalisingMathematics2024/Section20representationTheory/Sheet4.lean",
+          "level": 0,
           "imports": [
             "Mathlib.RepresentationTheory.Rep"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section20representationTheory/Sheet5.lean",
+          "file": "FormalisingMathematics2024/Section20representationTheory/Sheet5.lean",
+          "level": 0,
           "imports": [
             "Mathlib.RepresentationTheory.FdRep"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         }
       ],
       "Section21galoisTheory": [
         {
-          "file": "Section21galoisTheory/Sheet1.lean",
+          "file": "FormalisingMathematics2024/Section21galoisTheory/Sheet1.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic",
             "Mathlib.FieldTheory.Subfield",
@@ -951,53 +2040,70 @@
             "Mathlib.RingTheory.Norm",
             "Mathlib.RingTheory.Trace"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section21galoisTheory/Sheet2.lean",
+          "file": "FormalisingMathematics2024/Section21galoisTheory/Sheet2.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Algebra.Algebra.Tower",
             "Mathlib.RingTheory.Norm",
             "Mathlib.RingTheory.Trace"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section21galoisTheory/Sheet3.lean",
+          "file": "FormalisingMathematics2024/Section21galoisTheory/Sheet3.lean",
+          "level": 0,
           "imports": [
             "Mathlib.FieldTheory.Separable",
             "Mathlib.RingTheory.Trace",
             "Mathlib.RingTheory.Norm"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section21galoisTheory/Sheet4.lean",
+          "file": "FormalisingMathematics2024/Section21galoisTheory/Sheet4.lean",
+          "level": 0,
           "imports": [
             "Mathlib.FieldTheory.Normal",
             "Mathlib.FieldTheory.NormalClosure"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section21galoisTheory/Sheet5.lean",
+          "file": "FormalisingMathematics2024/Section21galoisTheory/Sheet5.lean",
+          "level": 0,
           "imports": [
             "Mathlib.FieldTheory.Galois"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "Section21galoisTheory/Sheet6.lean",
+          "file": "FormalisingMathematics2024/Section21galoisTheory/Sheet6.lean",
+          "level": 0,
           "imports": [
             "Mathlib.FieldTheory.AbelRuffini"
           ],
           "definitions": [
             "IsSolvableByRad"
-          ]
+          ],
+          "new_theorems": [],
+          "statements": []
         }
       ]
     },
-    "total_levels": 87,
+    "total_levels": 88,
     "unique_definitions": [
       "BadGroup",
       "Filter",
@@ -1036,174 +2142,299 @@
       "lub",
       "mul",
       "smallestHeight"
+    ],
+    "unique_new_theorems": [],
+    "unique_statements": [
+      "Complex.differentiableAt_coe",
+      "Real.isOpen_inter",
+      "Real.isOpen_sUnion",
+      "Real.isOpen_univ",
+      "Yb_ne_Yc",
+      "arb_large_soln",
+      "comp_assoc",
+      "comp_eval",
+      "comp_id",
+      "conjugate.inv_mem",
+      "conjugate.mul_mem",
+      "conjugate.one_mem",
+      "conjugate_bot",
+      "conjugate_eq_of_abelian",
+      "conjugate_mono",
+      "conjugate_top",
+      "divides_of_cong_four",
+      "exists_sqrt_neg_one_of_one_mod_four",
+      "gYb_eq_gYc",
+      "gf_injective",
+      "gf_surjective",
+      "id_comp",
+      "id_eval",
+      "infinite_iff_arb_large",
+      "infinite_setOf_solutions",
+      "injective_def",
+      "int_dvd_iff",
+      "lemma1",
+      "mem_conjugate_iff",
+      "mem_def",
+      "mem_inter_iff",
+      "mem_union_iff",
+      "mul_eq_of_eq_inv_mul",
+      "mul_inv_self",
+      "mul_left_cancel",
+      "mul_one",
+      "sixteen_pow_sixtyfour_mod_nineteen",
+      "subset_def",
+      "surjective_def",
+      "tendsTo_add",
+      "tendsTo_add_const",
+      "tendsTo_const",
+      "tendsTo_const_mul",
+      "tendsTo_def",
+      "tendsTo_mul",
+      "tendsTo_mul_const",
+      "tendsTo_neg",
+      "tendsTo_neg'",
+      "tendsTo_neg_const_mul",
+      "tendsTo_of_tendsTo_sub",
+      "tendsTo_pos_const_mul",
+      "tendsTo_sub",
+      "tendsTo_sub_lim_iff",
+      "tendsTo_thirtyseven",
+      "tendsTo_thirtyseven_mul",
+      "tendsTo_unique",
+      "tendsTo_zero_mul_tendsTo_zero",
+      "you"
     ]
   },
   "kvanvels/TG4": {
     "branch": "main",
     "worlds": {
-      "kvanvels/TG4": [
+      "DemoWorld": [
         {
-          "file": "DemoWorld.lean",
+          "file": "Game/Levels/DemoWorld.lean",
+          "level": 0,
           "imports": [
             "Game.Levels.DemoWorld.L01_HelloWorld"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "ImageWorld.lean",
-          "imports": [
-            "Game.Levels.ImageWorld.L01_ImageDef",
-            "Game.Levels.ImageWorld.L02_ImageMonotone"
-          ],
-          "definitions": []
-        }
-      ],
-      "DemoWorld": [
-        {
-          "file": "DemoWorld/L01_HelloWorld.lean",
+          "file": "Game/Levels/DemoWorld/L01_HelloWorld.lean",
+          "level": 1,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         }
       ],
       "ImageWorld": [
         {
-          "file": "ImageWorld/L01_ImageDef.lean",
+          "file": "Game/Levels/ImageWorld.lean",
+          "level": 0,
           "imports": [
-            "Game.Metadata"
+            "Game.Levels.ImageWorld.L01_ImageDef",
+            "Game.Levels.ImageWorld.L02_ImageMonotone"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "ImageWorld/L02_ImageMonotone.lean",
+          "file": "Game/Levels/ImageWorld/L01_ImageDef.lean",
+          "level": 1,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "ImageWorld/L02_image_union.lean",
+          "file": "Game/Levels/ImageWorld/L02_ImageMonotone.lean",
+          "level": 2,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "ImageWorld/L03_image_inter_subset.lean",
+          "file": "Game/Levels/ImageWorld/L02_image_union.lean",
+          "level": 3,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "ImageWorld/L04_image_inter.lean",
+          "file": "Game/Levels/ImageWorld/L03_image_inter_subset.lean",
+          "level": 2,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "ImageWorld/L05_image_empty.lean",
+          "file": "Game/Levels/ImageWorld/L04_image_inter.lean",
+          "level": 2,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "ImageWorld/L05_image_inter_on.lean",
+          "file": "Game/Levels/ImageWorld/L05_image_empty.lean",
+          "level": 2,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "ImageWorld/L06_image_empty.lean",
+          "file": "Game/Levels/ImageWorld/L05_image_inter_on.lean",
+          "level": 2,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
-          "file": "ImageWorld/level_template.lean",
+          "file": "Game/Levels/ImageWorld/L06_image_empty.lean",
+          "level": 2,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
+        },
+        {
+          "file": "Game/Levels/ImageWorld/level_template.lean",
+          "level": 2,
+          "imports": [
+            "Game.Metadata"
+          ],
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         }
       ]
     },
     "total_levels": 12,
-    "unique_definitions": []
+    "unique_definitions": [],
+    "unique_new_theorems": [],
+    "unique_statements": []
   },
   "AamindMandragora/lean4game": {
     "branch": "main",
     "worlds": {
-      "Game": [
+      "Group": [
         {
           "file": "Game/Documentation/Group/AbelianGroup.lean",
+          "level": 0,
           "imports": [
             "Game.Documentation.Group.Group",
             "Game.Documentation.Group.MyAbelianGroup"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "op_comm"
+          ]
         },
         {
           "file": "Game/Documentation/Group/Group.lean",
+          "level": 0,
           "imports": [
             "Game.Documentation.Group.MyGroup"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "id_op",
+            "inv_op",
+            "op_assoc"
+          ]
         },
         {
           "file": "Game/Documentation/Group/Klein4.lean",
+          "level": 0,
           "imports": [
             "Game.Documentation.Group.MyAbelianGroup"
           ],
           "definitions": [
             "Klein4",
-            "mul",
-            "inv"
-          ]
+            "inv",
+            "mul"
+          ],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Documentation/Group/MyAbelianGroup.lean",
+          "level": 0,
           "imports": [
             "Game.Documentation.Group.MyGroup"
           ],
           "definitions": [
             "MyAbelianGroup"
-          ]
+          ],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Documentation/Group/MyGroup.lean",
+          "level": 0,
           "imports": [
             "GameServer.Commands"
           ],
           "definitions": [
             "MyGroup"
-          ]
+          ],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Documentation/Group/NormalSubgroup.lean",
+          "level": 0,
           "imports": [
             "Game.Documentation.Group.Subgroup"
           ],
           "definitions": [
             "IsNormalSubgroup"
-          ]
+          ],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Documentation/Group/Subgroup.lean",
+          "level": 0,
           "imports": [
             "Game.Documentation.Group.MyGroup"
           ],
           "definitions": [
             "IsSubgroup"
-          ]
+          ],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Documentation/Group/Z4.lean",
+          "level": 0,
           "imports": [
             "Game.Documentation.Group.MyAbelianGroup"
           ],
@@ -1211,80 +2442,117 @@
             "Z4",
             "add",
             "neg"
-          ]
-        },
+          ],
+          "new_theorems": [],
+          "statements": []
+        }
+      ],
+      "Tactic": [
         {
           "file": "Game/Documentation/Tactic/apply.lean",
+          "level": 0,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Documentation/Tactic/constructor.lean",
+          "level": 0,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Documentation/Tactic/exact.lean",
+          "level": 0,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Documentation/Tactic/have.lean",
+          "level": 0,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Documentation/Tactic/intro.lean",
+          "level": 0,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Documentation/Tactic/obtain.lean",
+          "level": 0,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Documentation/Tactic/rfl.lean",
+          "level": 0,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Documentation/Tactic/rw.lean",
+          "level": 0,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Documentation/Tactic/show.lean",
+          "level": 0,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Documentation/Tactic/trivial.lean",
+          "level": 0,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
-        },
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
+        }
+      ],
+      "GroupWorld": [
         {
           "file": "Game/Levels/GroupWorld.lean",
+          "level": 0,
           "imports": [
             "Game.Levels.GroupWorld.L01_OneEqualsOne",
             "Game.Levels.GroupWorld.L02_SimplificationPractice",
@@ -1299,10 +2567,13 @@
             "Game.Levels.GroupWorld.L11_DoubleInverse",
             "Game.Levels.GroupWorld.L12_ShoesAndSocks"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/GroupWorld/L01_OneEqualsOne.lean",
+          "level": 1,
           "imports": [
             "Game.Metadata",
             "Game.Documentation.Tactic.rfl",
@@ -1310,27 +2581,43 @@
           ],
           "definitions": [
             "MyGroup"
-          ]
+          ],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/GroupWorld/L02_SimplificationPractice.lean",
+          "level": 2,
           "imports": [
             "Game.Metadata",
             "Game.Documentation.Tactic.rw",
             "Game.Documentation.Group.Group"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [
+            "id_op",
+            "inv_op"
+          ],
+          "statements": []
         },
         {
           "file": "Game/Levels/GroupWorld/L03_LeftInverseCancellation.lean",
+          "level": 3,
           "imports": [
             "Game.Metadata",
             "Game.Documentation.Group.Group"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [
+            "op_assoc"
+          ],
+          "statements": [
+            "inv_op_cancel"
+          ]
         },
         {
           "file": "Game/Levels/GroupWorld/L04_LeftCancellation.lean",
+          "level": 4,
           "imports": [
             "Game.Metadata",
             "Game.Documentation.Tactic.intro",
@@ -1339,83 +2626,148 @@
             "Game.Documentation.Group.Group",
             "Game.Levels.GroupWorld.L03_LeftInverseCancellation"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [
+            "inv_op_cancel"
+          ],
+          "statements": [
+            "op_left_cancel"
+          ]
         },
         {
           "file": "Game/Levels/GroupWorld/L05_RightInverse.lean",
+          "level": 5,
           "imports": [
             "Game.Metadata",
             "Game.Documentation.Group.Group",
             "Game.Levels.GroupWorld.L04_LeftCancellation"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [
+            "op_left_cancel"
+          ],
+          "statements": [
+            "op_inv"
+          ]
         },
         {
           "file": "Game/Levels/GroupWorld/L06_RightIdentity.lean",
+          "level": 6,
           "imports": [
             "Game.Metadata",
             "Game.Documentation.Tactic.apply",
             "Game.Documentation.Group.Group",
             "Game.Levels.GroupWorld.L05_RightInverse"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [
+            "op_inv"
+          ],
+          "statements": [
+            "op_id"
+          ]
         },
         {
           "file": "Game/Levels/GroupWorld/L07_UniqueIdentity.lean",
+          "level": 7,
           "imports": [
             "Game.Metadata",
             "Game.Documentation.Group.Group",
             "Game.Levels.GroupWorld.L06_RightIdentity"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [
+            "op_id"
+          ],
+          "statements": [
+            "is_id"
+          ]
         },
         {
           "file": "Game/Levels/GroupWorld/L08_UniqueInverse.lean",
+          "level": 8,
           "imports": [
             "Game.Metadata",
             "Game.Documentation.Group.Group",
             "Game.Levels.GroupWorld.L07_UniqueIdentity"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [
+            "is_id"
+          ],
+          "statements": [
+            "is_inverse"
+          ]
         },
         {
           "file": "Game/Levels/GroupWorld/L09_InverseOfIdentity.lean",
+          "level": 9,
           "imports": [
             "Game.Metadata",
             "Game.Documentation.Group.Group",
             "Game.Levels.GroupWorld.L08_UniqueInverse"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [
+            "is_inverse"
+          ],
+          "statements": [
+            "id_is_inv_id"
+          ]
         },
         {
           "file": "Game/Levels/GroupWorld/L10_RightCancellation.lean",
+          "level": 10,
           "imports": [
             "Game.Metadata",
             "Game.Documentation.Group.Group",
             "Game.Levels.GroupWorld.L09_InverseOfIdentity"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [
+            "id_is_inv_id"
+          ],
+          "statements": [
+            "op_cancel"
+          ]
         },
         {
           "file": "Game/Levels/GroupWorld/L11_DoubleInverse.lean",
+          "level": 11,
           "imports": [
             "Game.Metadata",
             "Game.Documentation.Group.Group",
             "Game.Levels.GroupWorld.L10_RightCancellation"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [
+            "op_cancel"
+          ],
+          "statements": [
+            "inv_of_inv_is_g"
+          ]
         },
         {
           "file": "Game/Levels/GroupWorld/L12_ShoesAndSocks.lean",
+          "level": 12,
           "imports": [
             "Game.Metadata",
             "Game.Documentation.Group.Group",
             "Game.Levels.GroupWorld.L11_DoubleInverse"
           ],
-          "definitions": []
-        },
+          "definitions": [],
+          "new_theorems": [
+            "inv_of_inv_is_g"
+          ],
+          "statements": [
+            "shoes_and_socks"
+          ]
+        }
+      ],
+      "ReflectionWorld": [
         {
           "file": "Game/Levels/ReflectionWorld.lean",
+          "level": 0,
           "imports": [
             "Game.Levels.ReflectionWorld.L01_Commutator",
             "Game.Levels.ReflectionWorld.L02_Conjugation",
@@ -1430,37 +2782,59 @@
             "Game.Levels.ReflectionWorld.L11_NormalSubgroup",
             "Game.Levels.ReflectionWorld.L12_AbelianSubgroupsAreNormal"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/ReflectionWorld/L01_Commutator.lean",
+          "level": 1,
           "imports": [
             "Game.Metadata",
             "Game.Documentation.Group.Group",
             "Game.Levels.GroupWorld.L12_ShoesAndSocks"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [
+            "inv_of_inv_is_g"
+          ],
+          "statements": []
         },
         {
           "file": "Game/Levels/ReflectionWorld/L02_Conjugation.lean",
+          "level": 2,
           "imports": [
             "Game.Metadata",
             "Game.Documentation.Group.AbelianGroup",
             "Game.Levels.ReflectionWorld.L01_Commutator"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [
+            "op_comm"
+          ],
+          "statements": [
+            "op_conj"
+          ]
         },
         {
           "file": "Game/Levels/ReflectionWorld/L03_InverseDistribution.lean",
+          "level": 3,
           "imports": [
             "Game.Metadata",
             "Game.Documentation.Group.AbelianGroup",
             "Game.Levels.ReflectionWorld.L02_Conjugation"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [
+            "op_conj"
+          ],
+          "statements": [
+            "inv_dist"
+          ]
         },
         {
           "file": "Game/Levels/ReflectionWorld/L04_Subgroup.lean",
+          "level": 4,
           "imports": [
             "Game.Metadata",
             "Game.Documentation.Tactic.constructor",
@@ -1469,12 +2843,17 @@
             "Game.Levels.ReflectionWorld.L03_InverseDistribution"
           ],
           "definitions": [
-            "Univ",
-            "IsSubgroup"
-          ]
+            "IsSubgroup",
+            "Univ"
+          ],
+          "new_theorems": [
+            "inv_dist"
+          ],
+          "statements": []
         },
         {
           "file": "Game/Levels/ReflectionWorld/L05_TrivialSubgroup.lean",
+          "level": 5,
           "imports": [
             "Game.Metadata",
             "Game.Documentation.Tactic.show",
@@ -1483,56 +2862,92 @@
           ],
           "definitions": [
             "Trivial"
-          ]
+          ],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/ReflectionWorld/L06_SubgroupIntersection.lean",
+          "level": 6,
           "imports": [
             "Game.Metadata",
             "Game.Documentation.Group.Subgroup",
             "Game.Levels.ReflectionWorld.L05_TrivialSubgroup"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "subgroup_intersection"
+          ]
         },
         {
           "file": "Game/Levels/ReflectionWorld/L07_OneStepIdentity.lean",
+          "level": 7,
           "imports": [
             "Game.Metadata",
             "Game.Documentation.Tactic.obtain",
             "Game.Documentation.Group.Subgroup",
             "Game.Levels.ReflectionWorld.L06_SubgroupIntersection"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [
+            "subgroup_intersection"
+          ],
+          "statements": [
+            "one_step_id"
+          ]
         },
         {
           "file": "Game/Levels/ReflectionWorld/L08_OneStepInverse.lean",
+          "level": 8,
           "imports": [
             "Game.Metadata",
             "Game.Documentation.Group.Subgroup",
             "Game.Levels.ReflectionWorld.L07_OneStepIdentity"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [
+            "one_step_id"
+          ],
+          "statements": [
+            "one_step_inv"
+          ]
         },
         {
           "file": "Game/Levels/ReflectionWorld/L09_OneStepClosure.lean",
+          "level": 9,
           "imports": [
             "Game.Metadata",
             "Game.Documentation.Group.Subgroup",
             "Game.Levels.ReflectionWorld.L08_OneStepInverse"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [
+            "one_step_inv"
+          ],
+          "statements": [
+            "one_step_op"
+          ]
         },
         {
           "file": "Game/Levels/ReflectionWorld/L10_OneStepTest.lean",
+          "level": 10,
           "imports": [
             "Game.Metadata",
             "Game.Documentation.Group.Subgroup",
             "Game.Levels.ReflectionWorld.L09_OneStepClosure"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [
+            "one_step_op"
+          ],
+          "statements": [
+            "one_step_test"
+          ]
         },
         {
           "file": "Game/Levels/ReflectionWorld/L11_NormalSubgroup.lean",
+          "level": 11,
           "imports": [
             "Game.Metadata",
             "Game.Documentation.Group.NormalSubgroup",
@@ -1540,28 +2955,27 @@
           ],
           "definitions": [
             "IsNormalSubgroup"
-          ]
+          ],
+          "new_theorems": [
+            "one_step_test"
+          ],
+          "statements": []
         },
         {
           "file": "Game/Levels/ReflectionWorld/L12_AbelianSubgroupsAreNormal.lean",
+          "level": 12,
           "imports": [
             "Game.Metadata",
             "Game.Documentation.Group.NormalSubgroup",
             "Game.Levels.ReflectionWorld.L11_NormalSubgroup"
           ],
-          "definitions": []
-        },
-        {
-          "file": "Game/Metadata.lean",
-          "imports": [
-            "GameServer",
-            "Mathlib.Tactic.Common"
-          ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         }
       ]
     },
-    "total_levels": 45,
+    "total_levels": 44,
     "unique_definitions": [
       "IsNormalSubgroup",
       "IsSubgroup",
@@ -1575,39 +2989,91 @@
       "inv",
       "mul",
       "neg"
+    ],
+    "unique_new_theorems": [
+      "id_is_inv_id",
+      "id_op",
+      "inv_dist",
+      "inv_of_inv_is_g",
+      "inv_op",
+      "inv_op_cancel",
+      "is_id",
+      "is_inverse",
+      "one_step_id",
+      "one_step_inv",
+      "one_step_op",
+      "one_step_test",
+      "op_assoc",
+      "op_cancel",
+      "op_comm",
+      "op_conj",
+      "op_id",
+      "op_inv",
+      "op_left_cancel",
+      "subgroup_intersection"
+    ],
+    "unique_statements": [
+      "id_is_inv_id",
+      "id_op",
+      "inv_dist",
+      "inv_of_inv_is_g",
+      "inv_op",
+      "inv_op_cancel",
+      "is_id",
+      "is_inverse",
+      "one_step_id",
+      "one_step_inv",
+      "one_step_op",
+      "one_step_test",
+      "op_assoc",
+      "op_cancel",
+      "op_comm",
+      "op_conj",
+      "op_id",
+      "op_inv",
+      "op_left_cancel",
+      "shoes_and_socks",
+      "subgroup_intersection"
     ]
   },
   "Chr0mium24/math-atlas-lean": {
     "branch": "main",
     "worlds": {
-      "Game": [
+      "SpectralWorld": [
         {
           "file": "Game/Levels/SpectralWorld.lean",
+          "level": 0,
           "imports": [
             "Game.Levels.SpectralWorld.L01_Orthogonal"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/SpectralWorld/L01_Orthogonal.lean",
+          "level": 1,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
-        },
-        {
-          "file": "Game/Metadata.lean",
-          "imports": [
-            "GameServer",
-            "Mathlib.Analysis.InnerProductSpace.Basic",
-            "Verbose.English.All"
+          "definitions": [],
+          "new_theorems": [
+            "cancel_of_ne",
+            "real_inner_smul_left",
+            "real_inner_smul_right"
           ],
-          "definitions": []
+          "statements": []
         }
       ]
     },
-    "total_levels": 3,
-    "unique_definitions": []
+    "total_levels": 2,
+    "unique_definitions": [],
+    "unique_new_theorems": [
+      "cancel_of_ne",
+      "real_inner_smul_left",
+      "real_inner_smul_right"
+    ],
+    "unique_statements": []
   },
   "matematiflo/HeidelbergLeanGame": {
     "branch": "main",
@@ -1615,26 +3081,32 @@
       "Game": [
         {
           "file": "Game/Inventory.lean",
+          "level": 0,
           "imports": [
             "Game.Metadata"
           ],
           "definitions": [
-            "unit",
-            "irred",
-            "prime",
+            "SO",
+            "Three",
+            "a_unit",
+            "b_unit",
             "cancellation_in_Nat",
             "equality_implies_divide_in_Nat",
-            "substitution_in_Nat",
-            "b_unit",
-            "a_unit",
-            "pred",
-            "SO",
+            "irred",
             "orderIneq",
-            "Three"
-          ]
-        },
+            "pred",
+            "prime",
+            "substitution_in_Nat",
+            "unit"
+          ],
+          "new_theorems": [],
+          "statements": []
+        }
+      ],
+      "DemoWorld": [
         {
           "file": "Game/Levels/DemoWorld.lean",
+          "level": 0,
           "imports": [
             "Game.Levels.DemoWorld.L01",
             "Game.Levels.DemoWorld.L02",
@@ -1643,62 +3115,103 @@
             "Game.Levels.DemoWorld.L05",
             "Game.Levels.DemoWorld.L06"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/DemoWorld/L01.lean",
+          "level": 1,
           "imports": [
             "Game.Metadata",
             "Game.Inventory"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "eq_imp_succ_eq"
+          ]
         },
         {
           "file": "Game/Levels/DemoWorld/L01_HelloWorld.lean",
+          "level": 1,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/DemoWorld/L02.lean",
+          "level": 2,
           "imports": [
             "Game.Levels.DemoWorld.L01"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "zero_ne_succ"
+          ]
         },
         {
           "file": "Game/Levels/DemoWorld/L03.lean",
+          "level": 3,
           "imports": [
             "Game.Levels.DemoWorld.L02"
           ],
           "definitions": [
             "pred"
+          ],
+          "new_theorems": [
+            "congrArg",
+            "zero_ne_succ"
+          ],
+          "statements": [
+            "succ_inj"
           ]
         },
         {
           "file": "Game/Levels/DemoWorld/L04.lean",
+          "level": 4,
           "imports": [
             "Game.Levels.DemoWorld.L03"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "neq_imp_succ_neq"
+          ]
         },
         {
           "file": "Game/Levels/DemoWorld/L05.lean",
+          "level": 5,
           "imports": [
             "Game.Levels.DemoWorld.L04"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "step"
+          ]
         },
         {
           "file": "Game/Levels/DemoWorld/L06.lean",
+          "level": 6,
           "imports": [
             "Game.Levels.DemoWorld.L05"
           ],
-          "definitions": []
-        },
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "eq_dec"
+          ]
+        }
+      ],
+      "PrimeImpliesIrreducible": [
         {
           "file": "Game/Levels/PrimeImpliesIrreducible.lean",
+          "level": 0,
           "imports": [
             "Game.Levels.PrimeImpliesIrreducible.LV01_CancellationInNat",
             "Game.Levels.PrimeImpliesIrreducible.LV02_EqImplDiv",
@@ -1707,60 +3220,117 @@
             "Game.Levels.PrimeImpliesIrreducible.LV05_AUnit",
             "Game.Levels.PrimeImpliesIrreducible.LV06_FinalBoss"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/PrimeImpliesIrreducible/LV01_CancellationInNat.lean",
+          "level": 1,
           "imports": [
             "Game.Metadata",
             "Game.Inventory"
           ],
           "definitions": [
+            "irred",
+            "prime",
             "unit"
+          ],
+          "new_theorems": [
+            "Nat.mul_left_cancel",
+            "Nat.pos_of_ne_zero"
+          ],
+          "statements": [
+            "cancellation_in_Nat"
           ]
         },
         {
           "file": "Game/Levels/PrimeImpliesIrreducible/LV02_EqImplDiv.lean",
+          "level": 2,
           "imports": [
             "Game.Metadata",
             "Game.Inventory"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [
+            "Dvd.dvd",
+            "Eq.symm",
+            "Nat.mul_one",
+            "cancellation_in_Nat"
+          ],
+          "statements": [
+            "equality_implies_divide_in_Nat"
+          ]
         },
         {
           "file": "Game/Levels/PrimeImpliesIrreducible/LV03_Substitution.lean",
+          "level": 3,
           "imports": [
             "Game.Metadata",
             "Game.Inventory"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [
+            "Nat.mul_assoc",
+            "equality_implies_divide_in_Nat",
+            "substitution_in_Nat"
+          ],
+          "statements": [
+            "substitution_in_Nat"
+          ]
         },
         {
           "file": "Game/Levels/PrimeImpliesIrreducible/LV04_BUnit.lean",
+          "level": 4,
           "imports": [
             "Game.Metadata",
             "Game.Inventory"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [
+            "Nat.mul_comm",
+            "substitution_in_Nat"
+          ],
+          "statements": [
+            "b_unit"
+          ]
         },
         {
           "file": "Game/Levels/PrimeImpliesIrreducible/LV05_AUnit.lean",
+          "level": 5,
           "imports": [
             "Game.Metadata",
             "Game.Inventory"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [
+            "b_unit"
+          ],
+          "statements": [
+            "a_unit"
+          ]
         },
         {
           "file": "Game/Levels/PrimeImpliesIrreducible/LV06_FinalBoss.lean",
+          "level": 6,
           "imports": [
             "Game.Metadata",
             "Game.Inventory"
           ],
-          "definitions": []
-        },
+          "definitions": [],
+          "new_theorems": [
+            "a_unit",
+            "prime_is_irred"
+          ],
+          "statements": [
+            "prime_is_irred"
+          ]
+        }
+      ],
+      "StrictInequality": [
         {
           "file": "Game/Levels/StrIneqWorld.lean",
+          "level": 0,
           "imports": [
             "Game.Levels.StrictInequality.L01",
             "Game.Levels.StrictInequality.L02",
@@ -1768,58 +3338,86 @@
             "Game.Levels.StrictInequality.L04",
             "Game.Levels.StrictInequality.L05"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/StrictInequality/L01.lean",
+          "level": 1,
           "imports": [
             "Game.Inventory"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [
+            "orderIneq"
+          ],
+          "statements": [
+            "sineq_consistent"
+          ]
         },
         {
           "file": "Game/Levels/StrictInequality/L02.lean",
+          "level": 2,
           "imports": [
             "Game.Levels.StrictInequality.L01"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "sineq_symm"
+          ]
         },
         {
           "file": "Game/Levels/StrictInequality/L03.lean",
+          "level": 3,
           "imports": [
             "Game.Levels.StrictInequality.L02"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "sineq_conn"
+          ]
         },
         {
           "file": "Game/Levels/StrictInequality/L04.lean",
+          "level": 4,
           "imports": [
             "Game.Levels.StrictInequality.L03"
           ],
           "definitions": [
-            "Three"
+            "Three",
+            "Three.x",
+            "Three.y",
+            "Three.z"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "sineq_three_not_tight"
           ]
         },
         {
           "file": "Game/Levels/StrictInequality/L05.lean",
+          "level": 5,
           "imports": [
             "Game.Levels.StrictInequality.L04"
           ],
-          "definitions": []
-        },
-        {
-          "file": "Game/Metadata.lean",
-          "imports": [
-            "GameServer"
-          ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "sineq_three_not_cotrans"
+          ]
         }
       ]
     },
-    "total_levels": 23,
+    "total_levels": 22,
     "unique_definitions": [
       "SO",
       "Three",
+      "Three.x",
+      "Three.y",
+      "Three.z",
       "a_unit",
       "b_unit",
       "cancellation_in_Nat",
@@ -1830,14 +3428,52 @@
       "prime",
       "substitution_in_Nat",
       "unit"
+    ],
+    "unique_new_theorems": [
+      "Dvd.dvd",
+      "Eq.symm",
+      "Nat.mul_assoc",
+      "Nat.mul_comm",
+      "Nat.mul_left_cancel",
+      "Nat.mul_one",
+      "Nat.pos_of_ne_zero",
+      "a_unit",
+      "b_unit",
+      "cancellation_in_Nat",
+      "congrArg",
+      "equality_implies_divide_in_Nat",
+      "orderIneq",
+      "prime_is_irred",
+      "substitution_in_Nat",
+      "zero_ne_succ"
+    ],
+    "unique_statements": [
+      "a_unit",
+      "b_unit",
+      "cancellation_in_Nat",
+      "eq_dec",
+      "eq_imp_succ_eq",
+      "equality_implies_divide_in_Nat",
+      "neq_imp_succ_neq",
+      "prime_is_irred",
+      "sineq_conn",
+      "sineq_consistent",
+      "sineq_symm",
+      "sineq_three_not_cotrans",
+      "sineq_three_not_tight",
+      "step",
+      "substitution_in_Nat",
+      "succ_inj",
+      "zero_ne_succ"
     ]
   },
   "timothy-all/FTAGame": {
     "branch": "main",
     "worlds": {
-      "Game": [
+      "DivisionWorld": [
         {
           "file": "Game/Levels/DivisionWorld.lean",
+          "level": 0,
           "imports": [
             "Game.Levels.DivisionWorld.L01_division",
             "Game.Levels.DivisionWorld.L02_division",
@@ -1846,83 +3482,129 @@
             "Game.Levels.DivisionWorld.L05_division",
             "Game.Levels.DivisionWorld.L06_division"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/DivisionWorld/L01_division.lean",
+          "level": 1,
           "imports": [
             "Game.Levels.WOPWorld",
             "Game.Levels.absWorld"
           ],
           "definitions": [
-            "Rem",
-            "Rem",
             "Rem"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "dvd_iff"
           ]
         },
         {
           "file": "Game/Levels/DivisionWorld/L02_division.lean",
+          "level": 2,
           "imports": [
             "Game.Levels.DivisionWorld.L01_division"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "not_dvd_pos"
+          ]
         },
         {
           "file": "Game/Levels/DivisionWorld/L03_division.lean",
+          "level": 3,
           "imports": [
             "Game.Levels.DivisionWorld.L02_division"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "divisor_le_rem"
+          ]
         },
         {
           "file": "Game/Levels/DivisionWorld/L04_division.lean",
+          "level": 4,
           "imports": [
             "Game.Levels.DivisionWorld.L03_division"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "div_alg_dvd"
+          ]
         },
         {
           "file": "Game/Levels/DivisionWorld/L05_division.lean",
+          "level": 5,
           "imports": [
             "Game.Levels.DivisionWorld.L04_division"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "div_alg_pos"
+          ]
         },
         {
           "file": "Game/Levels/DivisionWorld/L05a_division.lean",
+          "level": 5,
           "imports": [
             "Game.Levels.DivisionWorld.L04_division"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "rem_ne"
+          ]
         },
         {
           "file": "Game/Levels/DivisionWorld/L06_division.lean",
+          "level": 6,
           "imports": [
             "Game.Levels.DivisionWorld.L05_division"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "div_alg"
+          ]
         },
         {
           "file": "Game/Levels/DivisionWorld/L07_division.lean",
+          "level": 7,
           "imports": [
             "Game.Levels.DivisionWorld.L06_division"
           ],
           "definitions": [
-            "divalg",
             "DivAlg",
-            "divalg",
             "divalg"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "dvd_rem"
           ]
         },
         {
           "file": "Game/Levels/DivisionWorld/L08_division.lean",
+          "level": 8,
           "imports": [
             "Game.Levels.DivisionWorld.L07_division"
           ],
-          "definitions": []
-        },
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "dvd_zero_rem"
+          ]
+        }
+      ],
+      "FTAWorld": [
         {
           "file": "Game/Levels/FTAWorld.lean",
+          "level": 0,
           "imports": [
             "Game.Levels.FTAWorld.L01_FTA",
             "Game.Levels.FTAWorld.L02_FTA",
@@ -1938,114 +3620,186 @@
             "Game.Levels.FTAWorld.L12_FTA",
             "Game.Levels.FTAWorld.L13_FTA"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/FTAWorld/L01_FTA.lean",
+          "level": 1,
           "imports": [
             "Game.Levels.GCDWorld",
             "Game.Levels.PrimeWorld"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "gcd_prime_one"
+          ]
         },
         {
           "file": "Game/Levels/FTAWorld/L02_FTA.lean",
+          "level": 2,
           "imports": [
             "Game.Levels.FTAWorld.L01_FTA"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "prime_dvd_mul"
+          ]
         },
         {
           "file": "Game/Levels/FTAWorld/L03_FTA.lean",
+          "level": 3,
           "imports": [
             "Game.Levels.FTAWorld.L02_FTA"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "prime_dvd_prime"
+          ]
         },
         {
           "file": "Game/Levels/FTAWorld/L04_FTA.lean",
+          "level": 4,
           "imports": [
             "Game.Levels.FTAWorld.L03_FTA"
           ],
           "definitions": [
-            "List.Mem.tail"
+            "List.Mem.tail",
+            "List.tail"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "prime_tail"
           ]
         },
         {
           "file": "Game/Levels/FTAWorld/L05_FTA.lean",
+          "level": 5,
           "imports": [
             "Game.Levels.FTAWorld.L04_FTA"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "prime_dvd_prod"
+          ]
         },
         {
           "file": "Game/Levels/FTAWorld/L06_FTA.lean",
+          "level": 6,
           "imports": [
             "Game.Levels.FTAWorld.L05_FTA"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "prime_prod_pos"
+          ]
         },
         {
           "file": "Game/Levels/FTAWorld/L07_FTA.lean",
+          "level": 7,
           "imports": [
             "Game.Levels.FTAWorld.L06_FTA"
           ],
           "definitions": [
-            "List.Perm"
+            "List.Perm",
+            "List.Perm.cons",
+            "List.Perm.swap",
+            "List.Perm.trans"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "mem_perm_cons"
           ]
         },
         {
           "file": "Game/Levels/FTAWorld/L08_FTA.lean",
+          "level": 8,
           "imports": [
             "Game.Levels.FTAWorld.L07_FTA"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "prod_perm_eq_self"
+          ]
         },
         {
           "file": "Game/Levels/FTAWorld/L09_FTA.lean",
+          "level": 9,
           "imports": [
             "Game.Levels.FTAWorld.L08_FTA"
           ],
           "definitions": [
             "List.Perm.symm"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "not_perm_tails"
           ]
         },
         {
           "file": "Game/Levels/FTAWorld/L10_FTA.lean",
+          "level": 10,
           "imports": [
             "Game.Levels.FTAWorld.L09_FTA"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "perm_prime"
+          ]
         },
         {
           "file": "Game/Levels/FTAWorld/L11_FTA.lean",
+          "level": 11,
           "imports": [
             "Game.Levels.FTAWorld.L10_FTA"
           ],
           "definitions": [
-            "NUF",
-            "NUF",
             "NUF"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "mem_NUF_gt"
           ]
         },
         {
           "file": "Game/Levels/FTAWorld/L12_FTA.lean",
+          "level": 12,
           "imports": [
             "Game.Levels.FTAWorld.L11_FTA"
           ],
           "definitions": [
             "Eq.subst"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "mem_NUF_mem"
           ]
         },
         {
           "file": "Game/Levels/FTAWorld/L13_FTA.lean",
+          "level": 13,
           "imports": [
             "Game.Levels.FTAWorld.L12_FTA"
           ],
-          "definitions": []
-        },
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "fta_unique"
+          ]
+        }
+      ],
+      "GCDWorld": [
         {
           "file": "Game/Levels/GCDWorld.lean",
+          "level": 0,
           "imports": [
             "Game.Levels.GCDWorld.L01_GCD",
             "Game.Levels.GCDWorld.L02_GCD",
@@ -2058,96 +3812,152 @@
             "Game.Levels.GCDWorld.L09_GCD",
             "Game.Levels.GCDWorld.L10_GCD"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/GCDWorld/L01_GCD.lean",
+          "level": 1,
           "imports": [
             "Game.Levels.DivisionWorld"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "bdd_divisors"
+          ]
         },
         {
           "file": "Game/Levels/GCDWorld/L02_GCD.lean",
+          "level": 2,
           "imports": [
             "Game.Levels.GCDWorld.L01_GCD"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "gcd_exists"
+          ]
         },
         {
           "file": "Game/Levels/GCDWorld/L03_GCD.lean",
+          "level": 3,
           "imports": [
             "Game.Levels.GCDWorld.L02_GCD"
           ],
           "definitions": [
-            "gcd",
             "GCD",
-            "gcd",
             "gcd"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "gcd_pos"
           ]
         },
         {
           "file": "Game/Levels/GCDWorld/L04_GCD.lean",
+          "level": 4,
           "imports": [
             "Game.Levels.GCDWorld.L03_GCD"
           ],
           "definitions": [
-            "Bez",
-            "Bez",
             "Bez"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "Bez_symm"
           ]
         },
         {
           "file": "Game/Levels/GCDWorld/L05_GCD.lean",
+          "level": 5,
           "imports": [
             "Game.Levels.GCDWorld.L04_GCD"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "Bezout_ne_left"
+          ]
         },
         {
           "file": "Game/Levels/GCDWorld/L06_GCD.lean",
+          "level": 6,
           "imports": [
             "Game.Levels.GCDWorld.L05_GCD"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "Bezout_ne"
+          ]
         },
         {
           "file": "Game/Levels/GCDWorld/L06a_GCD.lean",
+          "level": 6,
           "imports": [
             "Game.Levels.GCDWorld.L05_GCD"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "test"
+          ]
         },
         {
           "file": "Game/Levels/GCDWorld/L07_GCD.lean",
+          "level": 7,
           "imports": [
             "Game.Levels.GCDWorld.L06_GCD"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "div_alg_mem_Bez"
+          ]
         },
         {
           "file": "Game/Levels/GCDWorld/L08_GCD.lean",
+          "level": 8,
           "imports": [
             "Game.Levels.GCDWorld.L07_GCD"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "Bezout_min_dvd_left"
+          ]
         },
         {
           "file": "Game/Levels/GCDWorld/L09_GCD.lean",
+          "level": 9,
           "imports": [
             "Game.Levels.GCDWorld.L08_GCD"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "Bezout_min_dvd"
+          ]
         },
         {
           "file": "Game/Levels/GCDWorld/L10_GCD.lean",
+          "level": 10,
           "imports": [
             "Game.Levels.GCDWorld.L09_GCD"
           ],
-          "definitions": []
-        },
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "Bezout"
+          ]
+        }
+      ],
+      "OrderWorld": [
         {
           "file": "Game/Levels/OrderWorld.lean",
+          "level": 0,
           "imports": [
             "Game.Levels.OrderWorld.L01_order",
             "Game.Levels.OrderWorld.L02_order",
@@ -2165,132 +3975,221 @@
             "Game.Levels.OrderWorld.L14_order",
             "Game.Levels.OrderWorld.L15_order"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/OrderWorld/L01_order.lean",
+          "level": 1,
           "imports": [
             "Game.Levels.TestWorld"
           ],
           "definitions": [
-            "Zplus"
+            "Zplus",
+            "add_closure",
+            "lt_def"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "lt_trans"
           ]
         },
         {
           "file": "Game/Levels/OrderWorld/L02_order.lean",
+          "level": 2,
           "imports": [
             "Game.Levels.OrderWorld.L01_order"
           ],
           "definitions": [
             "le_def"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "le_def",
+            "le_lt_trans"
           ]
         },
         {
           "file": "Game/Levels/OrderWorld/L03_order.lean",
+          "level": 3,
           "imports": [
             "Game.Levels.OrderWorld.L02_order"
           ],
           "definitions": [
+            "non_trivial",
             "pos_nonempty"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "one_ne_zero"
           ]
         },
         {
           "file": "Game/Levels/OrderWorld/L04_order.lean",
+          "level": 4,
           "imports": [
             "Game.Levels.OrderWorld.L03_order"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "lt_self"
+          ]
         },
         {
           "file": "Game/Levels/OrderWorld/L05_order.lean",
+          "level": 5,
           "imports": [
             "Game.Levels.OrderWorld.L04_order"
           ],
           "definitions": [
             "trichotomy"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "not_lt"
           ]
         },
         {
           "file": "Game/Levels/OrderWorld/L06_order.lean",
+          "level": 6,
           "imports": [
             "Game.Levels.OrderWorld.L05_order"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "mem_Zplus"
+          ]
         },
         {
           "file": "Game/Levels/OrderWorld/L07_order.lean",
+          "level": 7,
           "imports": [
             "Game.Levels.OrderWorld.L06_order"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "add_neg_lt_swap"
+          ]
         },
         {
           "file": "Game/Levels/OrderWorld/L08_order.lean",
+          "level": 8,
           "imports": [
             "Game.Levels.OrderWorld.L07_order"
           ],
           "definitions": [
             "mul_closure"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "one_pos"
           ]
         },
         {
           "file": "Game/Levels/OrderWorld/L09_order.lean",
+          "level": 9,
           "imports": [
             "Game.Levels.OrderWorld.L08_order"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "add_le_lt"
+          ]
         },
         {
           "file": "Game/Levels/OrderWorld/L10_order.lean",
+          "level": 10,
           "imports": [
             "Game.Levels.OrderWorld.L09_order"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "mul_on_left_lt"
+          ]
         },
         {
           "file": "Game/Levels/OrderWorld/L11_order.lean",
+          "level": 11,
           "imports": [
             "Game.Levels.OrderWorld.L10_order"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "pos_mul_pos_left"
+          ]
         },
         {
           "file": "Game/Levels/OrderWorld/L11a_order.lean",
+          "level": 11,
           "imports": [
             "Game.Levels.OrderWorld.L10_order"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "tle_sub_imp_nonpos"
+          ]
         },
         {
           "file": "Game/Levels/OrderWorld/L12_order.lean",
+          "level": 12,
           "imports": [
             "Game.Levels.OrderWorld.L11_order"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "ne_zero_dichotomy"
+          ]
         },
         {
           "file": "Game/Levels/OrderWorld/L13_order.lean",
+          "level": 13,
           "imports": [
             "Game.Levels.OrderWorld.L12_order"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "mul_eq_zero"
+          ]
         },
         {
           "file": "Game/Levels/OrderWorld/L14_order.lean",
+          "level": 14,
           "imports": [
             "Game.Levels.OrderWorld.L13_order"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "left_mul_cancel"
+          ]
         },
         {
           "file": "Game/Levels/OrderWorld/L15_order.lean",
+          "level": 15,
           "imports": [
             "Game.Levels.OrderWorld.L14_order"
           ],
-          "definitions": []
-        },
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "left_mul_cancel_lt"
+          ]
+        }
+      ],
+      "PrimeWorld": [
         {
           "file": "Game/Levels/PrimeWorld.lean",
+          "level": 0,
           "imports": [
             "Game.Levels.PrimeWorld.L01_prime",
             "Game.Levels.PrimeWorld.L02_prime",
@@ -2304,96 +4203,159 @@
             "Game.Levels.PrimeWorld.L10_prime",
             "Game.Levels.PrimeWorld.L11_prime"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/PrimeWorld/L01_prime.lean",
+          "level": 1,
           "imports": [
             "Game.Levels.WOPWorld"
           ],
           "definitions": [
-            "Prime",
             "Prime"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "prime_ne_zero"
           ]
         },
         {
           "file": "Game/Levels/PrimeWorld/L02_prime.lean",
+          "level": 2,
           "imports": [
             "Game.Levels.PrimeWorld.L01_prime"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "prime_pos"
+          ]
         },
         {
           "file": "Game/Levels/PrimeWorld/L03_prime.lean",
+          "level": 3,
           "imports": [
             "Game.Levels.PrimeWorld.L02_prime"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "prime_dvd_one"
+          ]
         },
         {
           "file": "Game/Levels/PrimeWorld/L04_prime.lean",
+          "level": 4,
           "imports": [
             "Game.Levels.PrimeWorld.L03_prime"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "composite"
+          ]
         },
         {
           "file": "Game/Levels/PrimeWorld/L05_prime.lean",
+          "level": 5,
           "imports": [
             "Game.Levels.PrimeWorld.L04_prime"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "prime_div"
+          ]
         },
         {
           "file": "Game/Levels/PrimeWorld/L06_prime.lean",
+          "level": 6,
           "imports": [
             "Game.Levels.PrimeWorld.L05_prime"
           ],
           "definitions": [
-            "List.prod",
+            "List",
+            "List.Mem",
             "List.prime",
-            "List"
+            "List.prod"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "prime_singleton"
           ]
         },
         {
           "file": "Game/Levels/PrimeWorld/L07_prime.lean",
+          "level": 7,
           "imports": [
             "Game.Levels.PrimeWorld.L06_prime"
           ],
           "definitions": [
-            "List.Mem.head"
+            "List.Mem.head",
+            "List.head",
+            "List.tail"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "prime_prod_empty",
+            "silly"
           ]
         },
         {
           "file": "Game/Levels/PrimeWorld/L08_prime.lean",
+          "level": 8,
           "imports": [
             "Game.Levels.PrimeWorld.L07_prime"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "pos_mul_prime"
+          ]
         },
         {
           "file": "Game/Levels/PrimeWorld/L09_prime.lean",
+          "level": 9,
           "imports": [
             "Game.Levels.PrimeWorld.L08_prime"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "factor_of_prime_dvd"
+          ]
         },
         {
           "file": "Game/Levels/PrimeWorld/L10_prime.lean",
+          "level": 10,
           "imports": [
             "Game.Levels.PrimeWorld.L09_prime"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "prime_list_step"
+          ]
         },
         {
           "file": "Game/Levels/PrimeWorld/L11_prime.lean",
+          "level": 11,
           "imports": [
             "Game.Levels.PrimeWorld.L10_prime"
           ],
-          "definitions": []
-        },
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "fta_exists"
+          ]
+        }
+      ],
+      "RingWorld": [
         {
           "file": "Game/Levels/TestWorld.lean",
+          "level": 0,
           "imports": [
             "Game.Levels.TestWorld.L16_test",
             "Game.Levels.TestWorld.L15_test",
@@ -2412,144 +4374,241 @@
             "Game.Levels.TestWorld.L02_test",
             "Game.Levels.TestWorld.L01_test"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/TestWorld/L01_test.lean",
+          "level": 1,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "add_on_right",
+            "silly"
+          ]
         },
         {
           "file": "Game/Levels/TestWorld/L02_test.lean",
+          "level": 2,
           "imports": [
             "Game.Metadata",
             "Game.Levels.TestWorld.L01_test"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "add_on_left"
+          ]
         },
         {
           "file": "Game/Levels/TestWorld/L03_test.lean",
+          "level": 3,
           "imports": [
             "Game.Metadata",
             "Game.Levels.TestWorld.L02_test"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "mul_on_left"
+          ]
         },
         {
           "file": "Game/Levels/TestWorld/L04_test.lean",
+          "level": 4,
           "imports": [
             "Game.Metadata",
             "Game.Levels.TestWorld.L03_test"
           ],
           "definitions": [
+            "add_comm",
             "add_zero"
-          ]
+          ],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/TestWorld/L05_test.lean",
+          "level": 5,
           "imports": [
             "Game.Metadata",
             "Game.Levels.TestWorld.L04_test"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "zero_unique"
+          ]
         },
         {
           "file": "Game/Levels/TestWorld/L06_test.lean",
+          "level": 6,
           "imports": [
             "Game.Metadata",
             "Game.Levels.TestWorld.L05_test"
           ],
           "definitions": [
-            "add_assoc"
+            "add_assoc",
+            "add_neg_self"
+          ],
+          "new_theorems": [
+            "neg_unique"
+          ],
+          "statements": [
+            "neg_unique"
           ]
         },
         {
           "file": "Game/Levels/TestWorld/L07_test.lean",
+          "level": 7,
           "imports": [
             "Game.Metadata",
             "Game.Levels.TestWorld.L06_test"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [
+            "add_eq_self"
+          ],
+          "statements": [
+            "add_eq_self"
+          ]
         },
         {
           "file": "Game/Levels/TestWorld/L08_test.lean",
+          "level": 8,
           "imports": [
             "Game.Metadata",
             "Game.Levels.TestWorld.L07_test"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [
+            "neg_add"
+          ],
+          "statements": [
+            "neg_add"
+          ]
         },
         {
           "file": "Game/Levels/TestWorld/L09_test.lean",
+          "level": 9,
           "imports": [
             "Game.Metadata",
             "Game.Levels.TestWorld.L08_test"
           ],
           "definitions": [
             "mul_add"
-          ]
+          ],
+          "new_theorems": [
+            "add_eq_self"
+          ],
+          "statements": []
         },
         {
           "file": "Game/Levels/TestWorld/L10_test.lean",
+          "level": 10,
           "imports": [
             "Game.Metadata",
             "Game.Levels.TestWorld.L09_test"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [
+            "neg_mul_right"
+          ],
+          "statements": [
+            "neg_mul_right"
+          ]
         },
         {
           "file": "Game/Levels/TestWorld/L11_test.lean",
+          "level": 11,
           "imports": [
             "Game.Metadata",
             "Game.Levels.TestWorld.L10_test"
           ],
           "definitions": [
             "mul_comm"
+          ],
+          "new_theorems": [
+            "neg_mul_left"
+          ],
+          "statements": [
+            "neg_mul_left"
           ]
         },
         {
           "file": "Game/Levels/TestWorld/L12_test.lean",
+          "level": 12,
           "imports": [
             "Game.Levels.TestWorld.L11_test"
           ],
           "definitions": [
-            "dvd_def"
+            "dvd_def",
+            "mul_one"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "dvd_refl"
           ]
         },
         {
           "file": "Game/Levels/TestWorld/L13_test.lean",
+          "level": 13,
           "imports": [
             "Game.Levels.TestWorld.L12_test"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "one_dvd"
+          ]
         },
         {
           "file": "Game/Levels/TestWorld/L14_test.lean",
+          "level": 14,
           "imports": [
             "Game.Levels.TestWorld.L13_test"
           ],
           "definitions": [
             "mul_assoc"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "dvd_trans"
           ]
         },
         {
           "file": "Game/Levels/TestWorld/L15_test.lean",
+          "level": 15,
           "imports": [
             "Game.Levels.TestWorld.L14_test"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "dvd_mul"
+          ]
         },
         {
           "file": "Game/Levels/TestWorld/L16_test.lean",
+          "level": 16,
           "imports": [
             "Game.Levels.TestWorld.L15_test"
           ],
-          "definitions": []
-        },
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "dvd_linear"
+          ]
+        }
+      ],
+      "WOPWorld": [
         {
           "file": "Game/Levels/WOPWorld.lean",
+          "level": 0,
           "imports": [
             "Game.Levels.WOPWorld.L01_WOP",
             "Game.Levels.WOPWorld.L02_WOP",
@@ -2562,100 +4621,161 @@
             "Game.Levels.WOPWorld.L09_WOP",
             "Game.Levels.WOPWorld.L10_WOP"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/WOPWorld/L01_WOP.lean",
+          "level": 1,
           "imports": [
             "Game.Levels.OrderWorld"
           ],
           "definitions": [
             "Set",
-            "Set"
+            "Set.mem",
+            "mem_def"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "mem_def",
+            "mem_flip_set"
           ]
         },
         {
           "file": "Game/Levels/WOPWorld/L02_WOP.lean",
+          "level": 2,
           "imports": [
             "Game.Levels.WOPWorld.L01_WOP"
           ],
           "definitions": [
-            "Set.nonempty",
-            "Set.subset",
             "Set.empty",
+            "Set.nonempty",
             "Set.notsubset",
-            "Set.nonempty"
+            "Set.subset"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "flip_ne_pos"
           ]
         },
         {
           "file": "Game/Levels/WOPWorld/L03_WOP.lean",
+          "level": 3,
           "imports": [
             "Game.Levels.WOPWorld.L02_WOP"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "min_flip_max"
+          ]
         },
         {
           "file": "Game/Levels/WOPWorld/L04_WOP.lean",
+          "level": 4,
           "imports": [
             "Game.Levels.WOPWorld.L03_WOP"
           ],
           "definitions": [
             "WOP"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "POW_strict"
           ]
         },
         {
           "file": "Game/Levels/WOPWorld/L05_WOP.lean",
+          "level": 5,
           "imports": [
             "Game.Levels.WOPWorld.L04_WOP"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "bdd_imp_strict_bdd"
+          ]
         },
         {
           "file": "Game/Levels/WOPWorld/L06_WOP.lean",
+          "level": 6,
           "imports": [
             "Game.Levels.WOPWorld.L05_WOP"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "POW"
+          ]
         },
         {
           "file": "Game/Levels/WOPWorld/L07_WOP.lean",
+          "level": 7,
           "imports": [
             "Game.Levels.WOPWorld.L06_WOP"
           ],
           "definitions": [
             "And.intro"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "nibzo"
           ]
         },
         {
           "file": "Game/Levels/WOPWorld/L08_WOP.lean",
+          "level": 8,
           "imports": [
             "Game.Levels.WOPWorld.L07_WOP"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "dvd_le"
+          ]
         },
         {
           "file": "Game/Levels/WOPWorld/L09_WOP.lean",
+          "level": 9,
           "imports": [
             "Game.Levels.WOPWorld.L08_WOP"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "mul_step_up"
+          ]
         },
         {
           "file": "Game/Levels/WOPWorld/L10_WOP.lean",
+          "level": 10,
           "imports": [
             "Game.Levels.WOPWorld.L09_WOP"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "Archimedean"
+          ]
         },
         {
           "file": "Game/Levels/WOPWorld/L11_WOP.lean",
+          "level": 11,
           "imports": [
             "Game.Levels.WOPWorld.L10_WOP"
           ],
-          "definitions": []
-        },
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "induction_principle"
+          ]
+        }
+      ],
+      "absWorld": [
         {
           "file": "Game/Levels/absWorld.lean",
+          "level": 0,
           "imports": [
             "Game.Levels.absWorld.L01_abs",
             "Game.Levels.absWorld.L02_abs",
@@ -2663,71 +4783,75 @@
             "Game.Levels.absWorld.L04_abs",
             "Game.Levels.absWorld.L05_abs"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/absWorld/L01_abs.lean",
+          "level": 1,
           "imports": [
             "Game.Levels.OrderWorld"
           ],
           "definitions": [
-            "abs",
             "abs"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "dvd_abs"
           ]
         },
         {
           "file": "Game/Levels/absWorld/L02_abs.lean",
+          "level": 2,
           "imports": [
             "Game.Levels.absWorld.L01_abs"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "abs_dvd"
+          ]
         },
         {
           "file": "Game/Levels/absWorld/L03_abs.lean",
+          "level": 3,
           "imports": [
             "Game.Levels.absWorld.L02_abs"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "abs_nonneg"
+          ]
         },
         {
           "file": "Game/Levels/absWorld/L04_abs.lean",
+          "level": 4,
           "imports": [
             "Game.Levels.absWorld.L03_abs"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "abs_pos"
+          ]
         },
         {
           "file": "Game/Levels/absWorld/L05_abs.lean",
+          "level": 5,
           "imports": [
             "Game.Levels.absWorld.L04_abs"
           ],
-          "definitions": []
-        },
-        {
-          "file": "Game/Metadata.lean",
-          "imports": [
-            "GameServer"
-          ],
-          "definitions": [
-            "Set",
-            "Set.subset",
-            "Set.notsubset",
-            "Set.nonempty",
-            "Set.empty",
-            "delabSetMk",
-            "RossRing",
-            "Zplus",
-            "Prime",
-            "List.prod",
-            "List.prime",
-            "abs",
-            "GCD",
-            "DivAlg"
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "abs_eq"
           ]
         }
       ]
     },
-    "total_levels": 101,
+    "total_levels": 100,
     "unique_definitions": [
       "And.intro",
       "Bez",
@@ -2735,18 +4859,24 @@
       "Eq.subst",
       "GCD",
       "List",
+      "List.Mem",
       "List.Mem.head",
       "List.Mem.tail",
       "List.Perm",
+      "List.Perm.cons",
+      "List.Perm.swap",
       "List.Perm.symm",
+      "List.Perm.trans",
+      "List.head",
       "List.prime",
       "List.prod",
+      "List.tail",
       "NUF",
       "Prime",
       "Rem",
-      "RossRing",
       "Set",
       "Set.empty",
+      "Set.mem",
       "Set.nonempty",
       "Set.notsubset",
       "Set.subset",
@@ -2754,26 +4884,135 @@
       "Zplus",
       "abs",
       "add_assoc",
+      "add_closure",
+      "add_comm",
+      "add_neg_self",
       "add_zero",
-      "delabSetMk",
       "divalg",
       "dvd_def",
       "gcd",
       "le_def",
+      "lt_def",
+      "mem_def",
       "mul_add",
       "mul_assoc",
       "mul_closure",
       "mul_comm",
+      "mul_one",
+      "non_trivial",
       "pos_nonempty",
       "trichotomy"
+    ],
+    "unique_new_theorems": [
+      "add_eq_self",
+      "neg_add",
+      "neg_mul_left",
+      "neg_mul_right",
+      "neg_unique"
+    ],
+    "unique_statements": [
+      "Archimedean",
+      "Bez_symm",
+      "Bezout",
+      "Bezout_min_dvd",
+      "Bezout_min_dvd_left",
+      "Bezout_ne",
+      "Bezout_ne_left",
+      "POW",
+      "POW_strict",
+      "abs_dvd",
+      "abs_eq",
+      "abs_nonneg",
+      "abs_pos",
+      "add_eq_self",
+      "add_le_lt",
+      "add_neg_lt_swap",
+      "add_on_left",
+      "add_on_right",
+      "bdd_divisors",
+      "bdd_imp_strict_bdd",
+      "composite",
+      "div_alg",
+      "div_alg_dvd",
+      "div_alg_mem_Bez",
+      "div_alg_pos",
+      "divisor_le_rem",
+      "dvd_abs",
+      "dvd_iff",
+      "dvd_le",
+      "dvd_linear",
+      "dvd_mul",
+      "dvd_refl",
+      "dvd_rem",
+      "dvd_trans",
+      "dvd_zero_rem",
+      "factor_of_prime_dvd",
+      "flip_ne_pos",
+      "fta_exists",
+      "fta_unique",
+      "gcd_exists",
+      "gcd_pos",
+      "gcd_prime_one",
+      "induction_principle",
+      "le_def",
+      "le_lt_trans",
+      "left_mul_cancel",
+      "left_mul_cancel_lt",
+      "lt_self",
+      "lt_trans",
+      "mem_NUF_gt",
+      "mem_NUF_mem",
+      "mem_Zplus",
+      "mem_def",
+      "mem_flip_set",
+      "mem_perm_cons",
+      "min_flip_max",
+      "mul_eq_zero",
+      "mul_on_left",
+      "mul_on_left_lt",
+      "mul_step_up",
+      "ne_zero_dichotomy",
+      "neg_add",
+      "neg_mul_left",
+      "neg_mul_right",
+      "neg_unique",
+      "nibzo",
+      "not_dvd_pos",
+      "not_lt",
+      "not_perm_tails",
+      "one_dvd",
+      "one_ne_zero",
+      "one_pos",
+      "perm_prime",
+      "pos_mul_pos_left",
+      "pos_mul_prime",
+      "prime_div",
+      "prime_dvd_mul",
+      "prime_dvd_one",
+      "prime_dvd_prime",
+      "prime_dvd_prod",
+      "prime_list_step",
+      "prime_ne_zero",
+      "prime_pos",
+      "prime_prod_empty",
+      "prime_prod_pos",
+      "prime_singleton",
+      "prime_tail",
+      "prod_perm_eq_self",
+      "rem_ne",
+      "silly",
+      "test",
+      "tle_sub_imp_nonpos",
+      "zero_unique"
     ]
   },
   "nlohrer/proof-game-pumping-lemma": {
     "branch": "main",
     "worlds": {
-      "Game": [
+      "FormalLanguages": [
         {
           "file": "Game/FormalLanguages/Automata.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Data.Set.Basic",
             "Mathlib.Data.Nat.Defs",
@@ -2781,52 +5020,87 @@
             "Mathlib.Computability.DFA"
           ],
           "definitions": [
-            "charListToWord",
-            "stringToWord",
             "DFA",
-            "example_dfa",
-            "processFrom",
-            "process",
-            "stateSequenceFrom",
-            "stateSequence",
+            "accepted_lang",
+            "charListToWord",
+            "dfa_pumping",
             "ex_word",
             "ex_word2",
-            "accepted_lang",
-            "dfa_pumping"
+            "example_dfa",
+            "process",
+            "processFrom",
+            "stateSequence",
+            "stateSequenceFrom",
+            "stringToWord"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "general_pigeon",
+            "nodup_subset_nodup",
+            "nodup_subset_sub",
+            "pigeon",
+            "pigeon_prep",
+            "state_len",
+            "state_len_from",
+            "state_sub"
           ]
         },
         {
           "file": "Game/FormalLanguages/BasicDefinitions.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Data.Set.Basic",
             "Mathlib.Data.Nat.Defs"
           ],
           "definitions": [
-            "ex_alphabet",
-            "Word",
-            "w",
-            "w",
-            "Word.chars",
             "Language",
+            "Symbol.pow",
+            "Word",
+            "Word.cat",
+            "Word.chars",
             "Word.count",
             "Word.length",
-            "Word.cat",
             "Word.pow",
-            "Symbol.pow",
             "anbn",
             "anbn_lang",
-            "pumping_property"
+            "ex_alphabet",
+            "pumping_property",
+            "w"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "Symbol.pow_chars",
+            "Word.cat_chars",
+            "count_uneq"
           ]
         },
         {
           "file": "Game/FormalLanguages/Lemmas.lean",
+          "level": 0,
           "imports": [
             "Game.FormalLanguages.BasicDefinitions"
           ],
-          "definitions": []
-        },
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "Symbol.pow_count",
+            "Symbol.pow_len",
+            "Word.cat_assoc",
+            "Word.cat_char_subset_left",
+            "Word.cat_char_subset_right",
+            "Word.cat_count",
+            "Word.cat_count_zero",
+            "Word.cat_eps",
+            "Word.cat_len",
+            "Word.cons_a",
+            "not_pump"
+          ]
+        }
+      ],
+      "LeanBasics": [
         {
           "file": "Game/Levels/LeanBasics.lean",
+          "level": 0,
           "imports": [
             "Game.Levels.LeanBasics.L01_rfl",
             "Game.Levels.LeanBasics.L02_exact",
@@ -2844,115 +5118,167 @@
             "Game.Levels.LeanBasics.L14_induction",
             "Game.Levels.LeanBasics.L15_rcases"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/LeanBasics/L01_rfl.lean",
+          "level": 1,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/LeanBasics/L02_exact.lean",
+          "level": 2,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/LeanBasics/L03_rw.lean",
+          "level": 3,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/LeanBasics/L04_intro.lean",
+          "level": 4,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/LeanBasics/L05_apply.lean",
+          "level": 5,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/LeanBasics/L06_have.lean",
+          "level": 6,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/LeanBasics/L07_clear.lean",
+          "level": 7,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/LeanBasics/L08_constructor.lean",
+          "level": 8,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/LeanBasics/L09_simp.lean",
+          "level": 9,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/LeanBasics/L10_simp_all.lean",
+          "level": 10,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/LeanBasics/L11_omega.lean",
+          "level": 11,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/LeanBasics/L12_split_ifs.lean",
+          "level": 12,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/LeanBasics/L13_use.lean",
+          "level": 13,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/LeanBasics/L14_induction.lean",
+          "level": 14,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/LeanBasics/L15_rcases.lean",
+          "level": 15,
           "imports": [
             "Game.Metadata"
           ],
-          "definitions": []
-        },
+          "definitions": [],
+          "new_theorems": [
+            "False.elim"
+          ],
+          "statements": []
+        }
+      ],
+      "Lemmas": [
         {
           "file": "Game/Levels/Lemmas.lean",
+          "level": 0,
           "imports": [
             "Game.Levels.Lemmas.L01_Introduction",
             "Game.Levels.Lemmas.L02_cat_eps",
@@ -2967,181 +5293,258 @@
             "Game.Levels.Lemmas.L11_pow_cons_count_eq",
             "Game.Levels.Lemmas.L12_pow_cons_count_uneq"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/Lemmas/L01_Introduction.lean",
+          "level": 1,
           "imports": [
             "Game.Metadata"
           ],
           "definitions": [
+            "Regular.Word",
+            "Regular.Word.cat",
             "Word",
-            "Word.cat",
-            "Word",
-            "Word.cat",
-            "Regular.Word"
-          ]
+            "Word.cat"
+          ],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/Lemmas/L02_cat_eps.lean",
+          "level": 2,
           "imports": [
             "Game.Levels.Lemmas.L01_Introduction",
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "cat_eps"
+          ]
         },
         {
           "file": "Game/Levels/Lemmas/L03_cat_assoc.lean",
+          "level": 3,
           "imports": [
             "Game.Levels.Lemmas.L02_cat_eps",
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "cat_assoc"
+          ]
         },
         {
           "file": "Game/Levels/Lemmas/L04_cat_chars.lean",
+          "level": 4,
           "imports": [
             "Game.Levels.Lemmas.L03_cat_assoc",
             "Game.Metadata"
           ],
           "definitions": [
-            "Word.chars",
-            "Word.chars",
-            "Regular.Word.chars"
+            "Regular.Word.chars",
+            "Word.chars"
+          ],
+          "new_theorems": [
+            "Set.union_assoc"
+          ],
+          "statements": [
+            "cat_chars"
           ]
         },
         {
           "file": "Game/Levels/Lemmas/L05_cons_cat_cancel.lean",
+          "level": 5,
           "imports": [
             "Game.Levels.Lemmas.L04_cat_chars",
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "cons_cat_cancel"
+          ]
         },
         {
           "file": "Game/Levels/Lemmas/L06_cat_count.lean",
+          "level": 6,
           "imports": [
             "Game.Levels.Lemmas.L05_cons_cat_cancel",
             "Game.Metadata"
           ],
           "definitions": [
-            "Word.count",
-            "Word.count",
-            "Regular.Word.count"
+            "Regular.Word.count",
+            "Word.count"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "cat_count"
           ]
         },
         {
           "file": "Game/Levels/Lemmas/L07_cat_count_zero.lean",
+          "level": 7,
           "imports": [
             "Game.Levels.Lemmas.L06_cat_count",
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [
+            "Nat.add_eq_zero_iff"
+          ],
+          "statements": [
+            "cat_count_zero"
+          ]
         },
         {
           "file": "Game/Levels/Lemmas/L08_cat_len.lean",
+          "level": 8,
           "imports": [
             "Game.Levels.Lemmas.L07_cat_count_zero",
             "Game.Metadata"
           ],
           "definitions": [
-            "Word.length",
-            "Word.length",
-            "Regular.Word.length"
+            "Regular.Word.length",
+            "Word.length"
+          ],
+          "new_theorems": [
+            "Nat.add_assoc",
+            "Nat.zero_add"
+          ],
+          "statements": [
+            "cat_len"
           ]
         },
         {
           "file": "Game/Levels/Lemmas/L09_pow_len.lean",
+          "level": 9,
           "imports": [
             "Game.Levels.Lemmas.L08_cat_len",
             "Game.Metadata"
           ],
           "definitions": [
+            "Regular.Symbol.pow",
+            "Regular.Word.pow",
             "Symbol.pow",
-            "Symbol.pow",
-            "Word.pow",
-            "Regular.Symbol.pow"
+            "Word.pow"
+          ],
+          "new_theorems": [
+            "Nat.one_add"
+          ],
+          "statements": [
+            "pow_len"
           ]
         },
         {
           "file": "Game/Levels/Lemmas/L10_pow_count.lean",
+          "level": 10,
           "imports": [
             "Game.Levels.Lemmas.L09_pow_len",
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "pow_count"
+          ]
         },
         {
           "file": "Game/Levels/Lemmas/L11_pow_cons_count_eq.lean",
+          "level": 11,
           "imports": [
             "Game.Levels.Lemmas.L10_pow_count",
             "Game.Metadata"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "pow_cons_count_eq"
+          ]
         },
         {
           "file": "Game/Levels/Lemmas/L12_pow_cons_count_uneq.lean",
+          "level": 12,
           "imports": [
             "Game.Levels.Lemmas.L11_pow_cons_count_eq",
             "Game.Metadata"
           ],
-          "definitions": []
-        },
+          "definitions": [],
+          "new_theorems": [],
+          "statements": [
+            "cat_char_subset_left",
+            "cat_char_subset_right",
+            "pow_cons_count_uneq"
+          ]
+        }
+      ],
+      "NonregProof": [
         {
           "file": "Game/Levels/NonregProof.lean",
+          "level": 0,
           "imports": [
             "Game.Levels.NonregProof.L01_First",
             "Game.Levels.NonregProof.L02_Proof"
           ],
-          "definitions": []
+          "definitions": [],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/NonregProof/L01_First.lean",
+          "level": 1,
           "imports": [
             "Game.Levels.Lemmas.L12_pow_cons_count_uneq",
             "Game.Metadata"
           ],
           "definitions": [
             "Language",
-            "pumping_property",
-            "Language",
+            "Regular.Language",
+            "Regular.anbn",
+            "Regular.anbn_lang",
+            "Regular.pumping_property",
             "anbn",
-            "anbn",
-            "pumping_property",
-            "Regular.Language"
-          ]
+            "pumping_property"
+          ],
+          "new_theorems": [],
+          "statements": []
         },
         {
           "file": "Game/Levels/NonregProof/L02_Proof.lean",
+          "level": 2,
           "imports": [
             "Game.Levels.NonregProof.L01_First",
             "Game.Metadata"
           ],
-          "definitions": []
-        },
-        {
-          "file": "Game/Metadata.lean",
-          "imports": [
-            "GameServer.Commands",
-            "Game.FormalLanguages.BasicDefinitions",
-            "Mathlib.Tactic.Common",
-            "Game.Tactics.Have"
+          "definitions": [],
+          "new_theorems": [
+            "ne_of_beq_false"
           ],
-          "definitions": []
-        },
+          "statements": [
+            "v_subset_ab"
+          ]
+        }
+      ],
+      "Tactics": [
         {
           "file": "Game/Tactics/Have.lean",
+          "level": 0,
           "imports": [
             "Lean"
           ],
           "definitions": [
             "Lean.Parser.Term.haveIdLhs",
             "haveLetCore"
-          ]
+          ],
+          "new_theorems": [],
+          "statements": []
         }
       ]
     },
-    "total_levels": 37,
+    "total_levels": 36,
     "unique_definitions": [
       "DFA",
       "Language",
@@ -3149,9 +5552,14 @@
       "Regular.Language",
       "Regular.Symbol.pow",
       "Regular.Word",
+      "Regular.Word.cat",
       "Regular.Word.chars",
       "Regular.Word.count",
       "Regular.Word.length",
+      "Regular.Word.pow",
+      "Regular.anbn",
+      "Regular.anbn_lang",
+      "Regular.pumping_property",
       "Symbol.pow",
       "Word",
       "Word.cat",
@@ -3176,20 +5584,75 @@
       "stateSequenceFrom",
       "stringToWord",
       "w"
+    ],
+    "unique_new_theorems": [
+      "False.elim",
+      "Nat.add_assoc",
+      "Nat.add_eq_zero_iff",
+      "Nat.one_add",
+      "Nat.zero_add",
+      "Set.union_assoc",
+      "ne_of_beq_false"
+    ],
+    "unique_statements": [
+      "Symbol.pow_chars",
+      "Symbol.pow_count",
+      "Symbol.pow_len",
+      "Word.cat_assoc",
+      "Word.cat_char_subset_left",
+      "Word.cat_char_subset_right",
+      "Word.cat_chars",
+      "Word.cat_count",
+      "Word.cat_count_zero",
+      "Word.cat_eps",
+      "Word.cat_len",
+      "Word.cons_a",
+      "cat_assoc",
+      "cat_char_subset_left",
+      "cat_char_subset_right",
+      "cat_chars",
+      "cat_count",
+      "cat_count_zero",
+      "cat_eps",
+      "cat_len",
+      "cons_cat_cancel",
+      "count_uneq",
+      "general_pigeon",
+      "nodup_subset_nodup",
+      "nodup_subset_sub",
+      "not_pump",
+      "pigeon",
+      "pigeon_prep",
+      "pow_cons_count_eq",
+      "pow_cons_count_uneq",
+      "pow_count",
+      "pow_len",
+      "state_len",
+      "state_len_from",
+      "state_sub",
+      "v_subset_ab"
     ]
   },
   "Mezzovilla/proofquest": {
     "branch": "main",
     "worlds": {
-      "tests": [
+      "toy_example": [
         {
           "file": "tests/toy_example/Basic.lean",
+          "level": 0,
           "imports": [
             "Mathlib.Tactic"
           ],
           "definitions": [
             "A",
             "B"
+          ],
+          "new_theorems": [],
+          "statements": [
+            "lemma1",
+            "lemma2",
+            "lemma3",
+            "main"
           ]
         }
       ]
@@ -3198,6 +5661,13 @@
     "unique_definitions": [
       "A",
       "B"
+    ],
+    "unique_new_theorems": [],
+    "unique_statements": [
+      "lemma1",
+      "lemma2",
+      "lemma3",
+      "main"
     ]
   }
 }

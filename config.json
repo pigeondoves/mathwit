@@ -140,7 +140,23 @@
     "msg_start": "Fetching topology & Mathlib quest levels from {count} repos...",
     "msg_repo": "  [OK] {repo} -> worlds: {worlds}, levels: {levels}, definitions: {defs}",
     "msg_err": "  [ERR] {repo}: {err}",
-    "msg_done": "Done! Saved quest metrics to {path}"
+    "msg_done": "Done! Saved quest metrics to {path}",
+    "new_def_re": "^\\s*NewDefinition\\s+(.+)$",
+    "new_thm_re": "^\\s*NewTheorem\\s+(.+)$",
+    "stmt_re": "^\\s*(?:Statement|theorem|lemma)\\s+([^\\s:({\\[]+)",
+    "world_re": "^\\s*World\\s+\"([^\"]+)\"",
+    "level_re": "^\\s*Level\\s+(\\d+)",
+    "default_branch": "main",
+    "skip_prefixes": [
+      ".sofi-test-folders/",
+      "vendor/",
+      "FormalisingMathematics2024/Solutions/"
+    ],
+    "skip_files": [
+      "Game.lean",
+      "lakefile.lean",
+      "Game/Metadata.lean"
+    ]
   },
   "community_mapping": {
     "enabled": true,
