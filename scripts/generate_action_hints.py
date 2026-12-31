@@ -17,6 +17,22 @@ def build_game_url(gid, stype, ah):
         return ah.get("official_url_tpl").format(game_id=gid)
     return ah.get("github_url_tpl").format(repo=gid)
 
+def resolve_game_from_token(conn, raw_token):
+    clean_tok = raw_token.strip("`").strip()
+    if "/" in clean_tok:
+        return clean_tok
+    row = conn.execute("""
+        SELECT g.game_id
+        FROM inventory_items i
+        JOIN levels l ON i.level_id = l.id
+        JOIN games g ON l.game_id = g.game_id
+        WHERE i.name = ? OR i.display_name = ?
+        LIMIT 1
+    """, (clean_tok, clean_tok)).fetchone()
+    if row:
+        return list(row).pop(0)
+    return "hhu-adam/robo"
+
 def format_level_label(w, lnum, fpath, stype, gid):
     w_clean = (w or "").strip()
     f_clean = Path(fpath).stem if (fpath or "").strip() else ""
@@ -110,7 +126,7 @@ def main():
             comm_list = rm.get("community_quests", ())
             off_list = rm.get("official_locations", ())
             if comm_list:
-                gid = list(comm_list).pop(0).split(" ").pop(0)
+                gid = resolve_game_from_token(conn, list(comm_list).pop(0).split(" ").pop(0))
                 stype = game_types.get(gid, "community")
                 url = build_game_url(gid, stype, ah)
                 lvl = find_target_level(conn, gid, stype, all_tokens)
@@ -118,7 +134,7 @@ def main():
                 tags.append(make_tag(gid))
             elif off_list:
                 raw_loc = list(off_list).pop(0)
-                gid = raw_loc.split(" ").pop(0)
+                gid = resolve_game_from_token(conn, raw_loc.split(" ").pop(0))
                 stype = game_types.get(gid, "official")
                 url = build_game_url(gid, stype, ah)
                 lvl = find_target_level(conn, gid, stype, all_tokens)
