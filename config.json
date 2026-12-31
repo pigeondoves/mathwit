@@ -499,8 +499,8 @@
   },
   "action_hints": {
     "header": "ПОДСКАЗКА ДЛЯ ИЗУЧАЮЩИХ.",
-    "official_url_tpl": "https://hhu.de{game_id}",
-    "github_url_tpl": "https://github.com{repo}",
+    "official_url_tpl": "https://adam.math.hhu.de/#/g/{game_id}",
+    "github_url_tpl": "https://github.com/{repo}",
     "tpl_single_official": "Тебе надо сыграть в {url}, дойдя до уровня {level} — и тогда станет ясно.",
     "tpl_single_community": "Тебе надо пройти {url} до {level} — и тогда станет ясно.",
     "tpl_combo_header": "Чтобы выкупить задачу, пройди:",

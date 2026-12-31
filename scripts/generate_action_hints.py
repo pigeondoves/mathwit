@@ -31,8 +31,8 @@ def find_target_level(conn, gid, stype, tokens):
         if row:
             w, lnum, fpath = row
             if stype == "official" and lnum > 0:
-                return f"{w} / Level {lnum}"
-            return f"{w} ({Path(fpath).name})"
+                return f"{w} / Level {lnum}" if w else f"Level {lnum}"
+            return f"{w} ({Path(fpath).name})" if w else Path(fpath).name
 
     fallback = conn.execute("""
         SELECT world, level_num, file_path
