@@ -1,0 +1,162 @@
+[
+  {
+    "dom_idx": 0,
+    "vk_id": "-137428927_30",
+    "date": "13 янв 2017",
+    "has_text": true,
+    "text_prefix": "Коэффициенты кругового многочлена всегда равны ±1.",
+    "already_done": false,
+    "has_input_in_dom": false,
+    "has_send_btn_in_dom": false
+  },
+  {
+    "dom_idx": 1,
+    "vk_id": "-137428927_30",
+    "date": "",
+    "has_text": false,
+    "text_prefix": "",
+    "already_done": false,
+    "has_input_in_dom": false,
+    "has_send_btn_in_dom": false
+  },
+  {
+    "dom_idx": 2,
+    "vk_id": "-137428927_21",
+    "date": "13 янв 2017",
+    "has_text": true,
+    "text_prefix": "Пусть Q, R являются формальными языками. Если Q является разрешимым по Тьюрингу, а R - рекурсивно перечислимым, тогда Q - R всегда является рекурсивно перечисли",
+    "already_done": false,
+    "has_input_in_dom": false,
+    "has_send_btn_in_dom": false
+  },
+  {
+    "dom_idx": 3,
+    "vk_id": "-137428927_21",
+    "date": "",
+    "has_text": false,
+    "text_prefix": "",
+    "already_done": false,
+    "has_input_in_dom": false,
+    "has_send_btn_in_dom": false
+  },
+  {
+    "dom_idx": 4,
+    "vk_id": "-137428927_14",
+    "date": "12 янв 2017",
+    "has_text": true,
+    "text_prefix": "Пусть X это открытое подмножество вещественных чисел, построенное таким образом что окрестность любого вещественного числа содержит в себе элемент подмножества ",
+    "already_done": false,
+    "has_input_in_dom": false,
+    "has_send_btn_in_dom": false
+  },
+  {
+    "dom_idx": 5,
+    "vk_id": "-137428927_14",
+    "date": "",
+    "has_text": false,
+    "text_prefix": "",
+    "already_done": false,
+    "has_input_in_dom": false,
+    "has_send_btn_in_dom": false
+  },
+  {
+    "dom_idx": 6,
+    "vk_id": "-137428927_13",
+    "date": "12 янв 2017",
+    "has_text": true,
+    "text_prefix": "Ортогональное дополнение ортогональнального дополнения подпространства W векторного пространства V всегда равно W.",
+    "already_done": false,
+    "has_input_in_dom": false,
+    "has_send_btn_in_dom": false
+  },
+  {
+    "dom_idx": 7,
+    "vk_id": "-137428927_13",
+    "date": "",
+    "has_text": false,
+    "text_prefix": "",
+    "already_done": false,
+    "has_input_in_dom": false,
+    "has_send_btn_in_dom": false
+  },
+  {
+    "dom_idx": 8,
+    "vk_id": "-137428927_6",
+    "date": "12 янв 2017",
+    "has_text": true,
+    "text_prefix": "Композиция двух выпуклых функций всегда является выпуклой функцией.",
+    "already_done": false,
+    "has_input_in_dom": false,
+    "has_send_btn_in_dom": false
+  },
+  {
+    "dom_idx": 9,
+    "vk_id": "-137428927_6",
+    "date": "",
+    "has_text": false,
+    "text_prefix": "",
+    "already_done": false,
+    "has_input_in_dom": false,
+    "has_send_btn_in_dom": false
+  },
+  {
+    "dom_idx": 10,
+    "vk_id": "-137428927_5",
+    "date": "12 янв 2017",
+    "has_text": true,
+    "text_prefix": "Множество является компактным тогда и только тогда когда оно также является замкнутым и ограниченным.",
+    "already_done": false,
+    "has_input_in_dom": false,
+    "has_send_btn_in_dom": false
+  },
+  {
+    "dom_idx": 11,
+    "vk_id": "-137428927_5",
+    "date": "",
+    "has_text": false,
+    "text_prefix": "",
+    "already_done": false,
+    "has_input_in_dom": false,
+    "has_send_btn_in_dom": false
+  },
+  {
+    "dom_idx": 12,
+    "vk_id": "-137428927_3",
+    "date": "12 янв 2017",
+    "has_text": true,
+    "text_prefix": "Мультипликативная группа кольца Z/(p^n), где p - простое число, является циклической.",
+    "already_done": false,
+    "has_input_in_dom": false,
+    "has_send_btn_in_dom": false
+  },
+  {
+    "dom_idx": 13,
+    "vk_id": "-137428927_3",
+    "date": "",
+    "has_text": false,
+    "text_prefix": "",
+    "already_done": false,
+    "has_input_in_dom": false,
+    "has_send_btn_in_dom": false
+  },
+  {
+    "dom_idx": 14,
+    "vk_id": "-137428927_2",
+    "date": "12 янв 2017",
+    "has_text": true,
+    "text_prefix": "Каждая бесконечная группа имеет хотя бы одну истинную бесконечную подгруппу.",
+    "already_done": false,
+    "has_input_in_dom": false,
+    "has_send_btn_in_dom": false
+  },
+  {
+    "dom_idx": 15,
+    "vk_id": "-137428927_2",
+    "date": "",
+    "has_text": false,
+    "text_prefix": "",
+    "already_done": false,
+    "has_input_in_dom": false,
+    "has_send_btn_in_dom": false
+  }
+]
