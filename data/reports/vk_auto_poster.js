@@ -23,17 +23,26 @@
     .slice(0, CFG.keyLen);
 
   let loadDone = () => {
-    try {
-      let arr = Array.from(new Set([...(DATA.confirmedVkIds || []), ...JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]")]));
-      let cleaned = arr.filter((item) => !RETRY_IDS.some((bad) => String(item).startsWith(bad)));
-      if (cleaned.length !== arr.length) {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(cleaned));
-        console.log(`[mathwit] Сброшены ${arr.length - cleaned.length} недоотправленных записей для досылки.`);
+    let baseSet = new Set();
+    let retrySet = new Set(RETRY_IDS);
+    for (let cid of (DATA.confirmedVkIds || [])) {
+      let clean = String(cid).split("#")[0].trim();
+      if (clean && !retrySet.has(clean)) {
+        baseSet.add(clean);
       }
-      return new Set(cleaned);
-    } catch (_) {
-      return new Set();
     }
+    try {
+      let arr = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+      for (let item of arr) {
+        let baseId = String(item).split("#")[0].trim();
+        if (baseId && !retrySet.has(baseId) && !retrySet.has(String(item))) {
+          baseSet.add(baseId);
+          baseSet.add(String(item));
+        }
+      }
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(baseSet)));
+    } catch (_) {}
+    return baseSet;
   };
 
   let saveDone = (setObj) => {

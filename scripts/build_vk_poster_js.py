@@ -36,6 +36,22 @@ def main():
             elif vid not in confirmed_ids:
                 retry_ids.add(vid)
 
+    confirmed_ids = set()
+    retry_ids = set()
+    audit_items = list()
+    audit_file = Path(paths.get("vk_audit", ""))
+    if audit_file.is_file():
+        audit_items = json.loads(audit_file.read_text(encoding="utf-8")).get("items", ())
+        for it in audit_items:
+            vid = it.get("vk_id", "").strip()
+            if not vid:
+                continue
+            if it.get("our_comments_count", 0) > 0:
+                confirmed_ids.add(vid)
+                retry_ids.discard(vid)
+            elif vid not in confirmed_ids:
+                retry_ids.add(vid)
+
     conn = sqlite3.connect(paths.get("unified_sqlite"))
     rows = conn.execute("""
         SELECT post_id, vk_id, preview, action_hint
@@ -73,6 +89,8 @@ def main():
     payload = {
         "byVkId": by_vk_id,
         "byTextKey": by_text_key,
+        "confirmedVkIds": sorted(confirmed_ids),
+        "retryVkIds": sorted(retry_ids),
         "confirmedVkIds": sorted(confirmed_ids),
         "retryVkIds": sorted(retry_ids),
         "cfg": {
