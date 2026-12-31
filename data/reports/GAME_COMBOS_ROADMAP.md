@@ -1,0 +1,245 @@
+# Оптимальные комбинации игр для выкупа CAT_1_LEAN_CORE и CAT_2_IN_MATHLIB (78 постов)
+
+## 1. Глобальный жадный маршрут (Greedy Set Cover: какую игру брать следующей)
+- **Шаг 1:** `andrewpringle/lean-server-vector-calculus-game` (`official`) -> суммарно покрыто **27/78** постов (34.6%)
+- **Шаг 2:** `kvanvels/TG4` (`community`) -> суммарно покрыто **52/78** постов (66.7%)
+- **Шаг 3:** `emilyriehl/reintroductiontoproofs` (`official`) -> суммарно покрыто **61/78** постов (78.2%)
+- **Шаг 4:** `nlohrer/proof-game-pumping-lemma` (`community`) -> суммарно покрыто **69/78** постов (88.5%)
+- **Шаг 5:** `alexkontorovich/realanalysisgame` (`official`) -> суммарно покрыто **74/78** постов (94.9%)
+- **Шаг 6:** `emilyriehl/verbosereintroductiontoproofs` (`official`) -> суммарно покрыто **76/78** постов (97.4%)
+
+## 2. Подбор оптимальных связок игр по каждому из 78 постов
+- **Пост #11** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `83%`):
+  - Текст: Пусть X_n - последовательность случайных величин таких что lim E[X_n] = 0. Тогда P[lim(X_n) = 0] = 1
+  - Комбинация игр: **alexkontorovich/realanalysisgame + leanprover-community/nng4 + andrewpringle/lean-server-vector-calculus-game**
+- **Пост #13** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `81%`):
+  - Текст: Спрямляемая кривая бросается случайным образом между двумя параллельными прямыми. Ее длина строго меньше расстояния между этими прямыми. Тогда вероятность того, что эта кривая пересечет хотя бы одну из прямых не зависит от формы кривой и является линейной функцией ее длины. #стохастическая_геометрия #задача_бюффона_лапласа
+  - Комбинация игр: **andrewpringle/lean-server-vector-calculus-game + nlohrer/proof-game-pumping-lemma + ImperialCollegeLondon/formalising-mathematics-2024**
+- **Пост #35** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `81%`):
+  - Текст: Задача минимизации интеграла Дирихле   \iint |grad u|^2 dx dy   в области G в R^2 для функций, удовлетворяющих граничному условию,   эквивалентна задаче Дирихле для уравнения Лапласа в этой области [с тем же граничным условием].   #анализ, #дифференциальные_уравнения_в_частных_производных
+  - Комбинация игр: **andrewpringle/lean-server-vector-calculus-game + nlohrer/proof-game-pumping-lemma + tachyonicbytes/lean4quantum-game**
+- **Пост #66** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `81%`):
+  - Текст: эпиморфизм из артинова кольца сюрьективен
+  - Комбинация игр: **hhu-adam/robo + nlohrer/proof-game-pumping-lemma + andrewpringle/lean-server-vector-calculus-game**
+- **Пост #109** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `81%`):
+  - Текст: Всякое конечное тело является полем и всякое конечное поле является телом.
+  - Комбинация игр: **hhu-adam/robo + nlohrer/proof-game-pumping-lemma + andrewpringle/lean-server-vector-calculus-game**
+- **Пост #24** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `80%`):
+  - Текст: В продолжение предыдущей темы ... Итак, пусть у нас снова имеется ассоциативное, коммутативное кольцо k = ( K, +, * ) с нулем 0 и единицей 1. Пусть f - формальный степенной ряд над k. Тогда : (1) Ряд a_0 + a_1*f + a_2*f^2 + a_3*f^3 + ... ... сходится тогда и только тогда, когда предел последовательности степеней f равен нулю. (2) Последовательность степеней f сходится к нулю тогда и только тогда, когда f - есть некоторая положительная степень буквы.
+  - Комбинация игр: **alexkontorovich/realanalysisgame + k88-b/numbertheorygame + trequetrum/lean4game-logic**
+- **Пост #84** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `80%`):
+  - Текст: Формула dim(V_1+V_2)=dim(V_1)+dim(V_2)-dim(V_1V_2) обобщается на n-мерные пространства, как формула включений-исключений
+  - Комбинация игр: **zrtmrh/linearalgebragame + k88-b/numbertheorygame + trequetrum/lean4game-logic**
+- **Пост #6** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `79%`):
+  - Текст: В каждом сепарабельном банаховом пространстве существует базис Шаудера.
+  - Комбинация игр: **zrtmrh/linearalgebragame + nlohrer/proof-game-pumping-lemma + andrewpringle/lean-server-vector-calculus-game**
+- **Пост #7** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `79%`):
+  - Текст: На n-элементном множестве существует n^n^2 различных магм
+  - Комбинация игр: **hhu-adam/robo + nlohrer/proof-game-pumping-lemma + andrewpringle/lean-server-vector-calculus-game**
+- **Пост #12** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `79%`):
+  - Текст: В метрическом пространстве данный шар не может содержаться в шаре меньшего радиуса.
+  - Комбинация игр: **alexkontorovich/realanalysisgame + nlohrer/proof-game-pumping-lemma + andrewpringle/lean-server-vector-calculus-game**
+- **Пост #30** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `79%`):
+  - Текст: Над любым банаховым пространством существует нетривиальный ограниченный линейный функционал.
+  - Комбинация игр: **zrtmrh/linearalgebragame + andrewpringle/lean-server-vector-calculus-game + tachyonicbytes/lean4quantum-game**
+- **Пост #5** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `78%`):
+  - Текст: Для любого бесконечномерного векторного пространства L, также как и в конечномерном случае, существует канонический изоморфизм с дважды сопряженным к нему пространством L^{**}
+  - Комбинация игр: **zrtmrh/linearalgebragame + nlohrer/proof-game-pumping-lemma + tachyonicbytes/lean4quantum-game**
+- **Пост #31** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `78%`):
+  - Текст: Кривизна определяет метрику (т.е. росток тензора кривизны — полный локальный метрический инвариант). В частности, если вы знаете гауссову кривизну везде на поверхности, то вы сможете восстановить метрику.   #дифференциальная_геометрия
+  - Комбинация игр: **andrewpringle/lean-server-vector-calculus-game + nlohrer/proof-game-pumping-lemma + tachyonicbytes/lean4quantum-game**
+- **Пост #94** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `78%`):
+  - Текст: Пусть G — компакт в R^n. Тогда W_2^1(G) вкладывается в C(G) с соответствующей оценкой нормы: || f ||_{C(G)} <= M || f ||_{W_2^1(G)}, где константа M > 0 не зависит от конкретного элемента f из W_2^1(G).
+  - Комбинация игр: **zrtmrh/linearalgebragame + alexkontorovich/realanalysisgame + k88-b/numbertheorygame**
+- **Пост #25** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `77%`):
+  - Текст: Пусть k = ( K, +, * ) - ассоциативное и коммутативное кольцо с единицей ( 0 - нуль в k, 1 - единица в k ). Пусть s - буква над k, тогда предел s^n при n стремящимся к бесконечности равен нулю. Значит если f произвольный элемент k[­[s]], то предел f^n при n стремящимся к бесконечности тоже равен нулю.
+  - Комбинация игр: **alexkontorovich/realanalysisgame + emilyriehl/verbosereintroductiontoproofs + andrewpringle/lean-server-vector-calculus-game**
+- **Пост #70** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `77%`):
+  - Текст: Если линейный оператор определен на [всем] Гильбертовом пространстве, то он ограничен.   #функциональный_анализ
+  - Комбинация игр: **zrtmrh/linearalgebragame + nlohrer/proof-game-pumping-lemma + tachyonicbytes/lean4quantum-game**
+- **Пост #89** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `77%`):
+  - Текст: В каждом сепарабельном банаховом пространстве существует базис Шаудера
+  - Комбинация игр: **zrtmrh/linearalgebragame + nlohrer/proof-game-pumping-lemma + andrewpringle/lean-server-vector-calculus-game**
+- **Пост #119** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `77%`):
+  - Текст: Любой метрический компакт можно непрерывно вложить в n-мерный гиперкуб для достаточно большого n.
+  - Комбинация игр: **alexkontorovich/realanalysisgame + nlohrer/proof-game-pumping-lemma + andrewpringle/lean-server-vector-calculus-game**
+- **Пост #54** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `76%`):
+  - Текст: Пусть A — линейный ограниченный оператор, действующий из гильбертова пространства U в гильбертовo пространствo V. Пусть образ R(A) оператора A замкнут и не совпадает со всем пространством V. Тогда оператор A является компактным.   #функциональный_анализ
+  - Комбинация игр: **zrtmrh/linearalgebragame + alexkontorovich/realanalysisgame + matematiflo/HeidelbergLeanGame**
+- **Пост #134** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `76%`):
+  - Текст: Произведение двух положительно определённых линейных операторов, действующих в одном линейном пространстве, является положительно определённым оператором.
+  - Комбинация игр: **zrtmrh/linearalgebragame + andrewpringle/lean-server-vector-calculus-game + nlohrer/proof-game-pumping-lemma**
+- **Пост #41** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `75%`):
+  - Текст: Если A и B - коммутативные кольца с единицей, и их кольца многочленов изоморфны, то A и B изоморфны. #коммутативная_алгебра, #алгебраическая_геометрия
+  - Комбинация игр: **hhu-adam/robo + nlohrer/proof-game-pumping-lemma + ImperialCollegeLondon/formalising-mathematics-2024**
+- **Пост #130** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `75%`):
+  - Текст: Если уравнение Au=f с положительным оператором A имеет решение, то это решение сообщает функционалу энергии J(u)=(Au,u)-2(u,f) экстремальное значение. И наоборот, элемент гильбертова пространства, реализующий экстремум функционала энергии J(u), удовлетворяет операторному уравнению Au=f.
+  - Комбинация игр: **zrtmrh/linearalgebragame + tachyonicbytes/lean4quantum-game + andrewpringle/lean-server-vector-calculus-game**
+- **Пост #15** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `74%`):
+  - Текст: Пусть k - конечное, ассоциативное, коммутативное кольцо с единицей. Тогда k[­[t]] компактно в естественной топологии (смотри предыдущие задачи на формальные степенные ряды). #топология
+  - Комбинация игр: **alexkontorovich/realanalysisgame + nlohrer/proof-game-pumping-lemma + andrewpringle/lean-server-vector-calculus-game**
+- **Пост #153** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `73%`):
+  - Текст: Множество является компактным тогда и только тогда когда оно также является замкнутым и ограниченным.
+  - Комбинация игр: **alexkontorovich/realanalysisgame + nlohrer/proof-game-pumping-lemma + Mezzovilla/proofquest**
+- **Пост #112** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `71%`):
+  - Текст: Если функция бесконечно дифференцируема в некоторой точке, то она непрерывна в её окрестности.
+  - Комбинация игр: **alexkontorovich/realanalysisgame + nlohrer/proof-game-pumping-lemma + tachyonicbytes/lean4quantum-game**
+- **Пост #28** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `70%`):
+  - Текст: Если I — собственный идеал в кольце многочленов от n переменных K, то алгебраическое множество V(I), опрелеляемое этим идеалом, может быть пусто.
+  - Комбинация игр: **hhu-adam/robo + andrewpringle/lean-server-vector-calculus-game + tachyonicbytes/lean4quantum-game**
+- **Пост #139** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `59%`):
+  - Текст: Пусть X - компактное, cвязное, однородное, несчётное подмножество множества R^2, тогда X гомеоморфно кругу (1-сфере).
+  - Комбинация игр: **alexkontorovich/realanalysisgame + andrewpringle/lean-server-vector-calculus-game + mmasdeu/geometry**
+- **Пост #23** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `54%`):
+  - Текст: В произвольном метрическом пространстве М открытый шар с меньшим радиусом всегда содержится в открытом шаре с большим радиусом.   #общая_топология
+  - Комбинация игр: **alexkontorovich/realanalysisgame + nlohrer/proof-game-pumping-lemma + andrewpringle/lean-server-vector-calculus-game**
+- **Пост #127** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `51%`):
+  - Текст: Если в неограниченном полном по Дедекинду линейно упорядоченном множестве всякое семейство попарно дизъюнктных интервалов не более чем счетно, то такое множество изоморфно вещественной прямой.
+  - Комбинация игр: **alexkontorovich/realanalysisgame + nlohrer/proof-game-pumping-lemma + andrewpringle/lean-server-vector-calculus-game**
+- **Пост #93** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `49%`):
+  - Текст: Всякое сжимающее отображение метрического пространства в себя имеет неподвижную точку, причем только одну
+  - Комбинация игр: **hhu-adam/robo + nlohrer/proof-game-pumping-lemma + andrewpringle/lean-server-vector-calculus-game**
+- **Пост #108** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `49%`):
+  - Текст: Подпространство компакта компактно в индуцированной топологии, если и только если оно замкнуто.
+  - Комбинация игр: **alexkontorovich/realanalysisgame + djvelleman/stg4 + jadabouhawili/knightsandknaves-lean4game**
+- **Пост #80** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `48%`):
+  - Текст: Пусть R — кольцо, I — непустое подмножество R: IR ⊆ I. Тогда I — правый идеал R.
+  - Комбинация игр: **hhu-adam/robo + andrewpringle/lean-server-vector-calculus-game + alexkontorovich/realanalysisgame**
+- **Пост #95** (`CAT_2_IN_MATHLIB` | `CombinatoricsAndGraphs` | выкуп: `39%`):
+  - Текст: Всякое поле можно линейно упорядочить
+  - Комбинация игр: **andrewpringle/lean-server-vector-calculus-game + leanprover-community/mathematics_in_lean + zrtmrh/linearalgebragame**
+- **Пост #124** (`CAT_2_IN_MATHLIB` | `CommutativeAlgebraAndFields` | выкуп: `39%`):
+  - Текст: Легенькая, но занимательная (лже-)теоремка: влияет ли наличие дополнительной информации на независимость событий? Положим X1 и X2 — независимые события, A — некоторое событие ненулевой вероятности. Тогда "условные события" X1|A и X2|A — также независимы, т. е. P(X1X2 | A) = P(X1 | A) P(X2 | A).
+  - Комбинация игр: **emilyriehl/reintroductiontoproofs + PatrickMassot/GlimpseOfLean + jadabouhawili/knightsandknaves-lean4game**
+- **Пост #91** (`CAT_2_IN_MATHLIB` | `AnalysisPDEAndProbability` | выкуп: `38%`):
+  - Текст: Любая схема содержит замкнутую точку.
+  - Комбинация игр: **alexkontorovich/realanalysisgame + kvanvels/TG4 + matematiflo/HeidelbergLeanGame**
+- **Пост #79** (`CAT_2_IN_MATHLIB` | `CommutativeAlgebraAndFields` | выкуп: `34%`):
+  - Текст: Пусть M - модуль над нётеревым кольцом R, I - идеал, порождённый элементами (x_1,...,x_n). Также i-ая группа гомологий комплекса Кошуля K(x_1,...,x_n), тензорно умноженного на сам модуль M (а именно, H_i(K(x_1,...,x_n) \otimes M) тривиальна для i>0. Тогда I-глубина модуля M равна нулю.
+  - Комбинация игр: **leanprover-community/mathematics_in_lean + emilyriehl/reintroductiontoproofs + jadabouhawili/knightsandknaves-lean4game**
+- **Пост #106** (`CAT_1_LEAN_CORE` | `AnalysisPDEAndProbability` | выкуп: `34%`):
+  - Текст: В любой конкретной категории мономорфизмы являются вложениями.
+  - Комбинация игр: **PatrickMassot/GlimpseOfLean + kvanvels/TG4 + trequetrum/lean4game-logic**
+- **Пост #50** (`CAT_2_IN_MATHLIB` | `CategoryTheory` | выкуп: `33%`):
+  - Текст: Категория компактных метрических пространств, конечно же, не является малой   #дескриптивная_теория_множеств
+  - Комбинация игр: **Mezzovilla/proofquest + ImperialCollegeLondon/formalising-mathematics-2024 + kvanvels/TG4**
+- **Пост #62** (`CAT_2_IN_MATHLIB` | `CategoryTheory` | выкуп: `33%`):
+  - Текст: Кольцо целых любого числового поля порождено одним элементом   #теория_чисел
+  - Комбинация игр: **Mezzovilla/proofquest + matematiflo/HeidelbergLeanGame + kvanvels/TG4**
+- **Пост #65** (`CAT_1_LEAN_CORE` | `CombinatoricsAndGraphs` | выкуп: `33%`):
+  - Текст: Всякая модулярная решетка [в смысле теории упорядочения — м.л.] дистрибутивна
+  - Комбинация игр: **kvanvels/TG4 + Mezzovilla/proofquest + emilyriehl/reintroductiontoproofs**
+- **Пост #97** (`CAT_2_IN_MATHLIB` | `CategoryTheory` | выкуп: `33%`):
+  - Текст: Всякий бесконечный гиперграф с конечной четной степенью любой вершины, можно представить в виде объединения непересекающихся простых циклов
+  - Комбинация игр: **Mezzovilla/proofquest + matematiflo/HeidelbergLeanGame + kvanvels/TG4**
+- **Пост #99** (`CAT_1_LEAN_CORE` | `AlgebraicTopology` | выкуп: `31%`):
+  - Текст: Если в двойственной категории К_ор есть терминальный объект и произведение любой пары объектов, то в категории К (двойственной первой) есть произведение любых конечных семейств объектов
+  - Комбинация игр: **ImperialCollegeLondon/formalising-mathematics-2024 + kvanvels/TG4 + emilyriehl/reintroductiontoproofs**
+- **Пост #103** (`CAT_1_LEAN_CORE` | `GeneralTopology` | выкуп: `31%`):
+  - Текст: Всякая малая категория является локально малой и наоборот
+  - Комбинация игр: **kvanvels/TG4 + matematiflo/HeidelbergLeanGame + emilyriehl/reintroductiontoproofs**
+- **Пост #126** (`CAT_2_IN_MATHLIB` | `CategoryTheory` | выкуп: `31%`):
+  - Текст: Любой континуум может быть представлен в виде объединения его собственных подконтинуумов
+  - Комбинация игр: **kvanvels/TG4 + matematiflo/HeidelbergLeanGame + Mezzovilla/proofquest**
+- **Пост #8** (`CAT_2_IN_MATHLIB` | `AlgebraicTopology` | выкуп: `30%`):
+  - Текст: Если на счётном множестве точек строить граф так, что при построении ребра между парой точек, каждый раз подбрасывать монетку (один раз), то можно получить разные графы
+  - Комбинация игр: **ImperialCollegeLondon/formalising-mathematics-2024 + emilyriehl/reintroductiontoproofs + Mezzovilla/proofquest**
+- **Пост #51** (`CAT_2_IN_MATHLIB` | `GeneralTopology` | выкуп: `29%`):
+  - Текст: Любой многогранник в R^n комбинаторно эквивалентен многограннику с вершинами в узлах решетки.
+  - Комбинация игр: **Mezzovilla/proofquest + kvanvels/TG4 + matematiflo/HeidelbergLeanGame**
+- **Пост #140** (`CAT_2_IN_MATHLIB` | `ManifoldsAndLieGroups` | выкуп: `29%`):
+  - Текст: Пусть E(S) - случайное блуждание на дискретном, счётном пространстве S, где для каждой точки выполняется условие равенста вероятностей последующих переходов, тогда, за бесконечное время, каждая точка пространства S будет посещена бесконечное количество раз.
+  - Комбинация игр: **Mezzovilla/proofquest + emilyriehl/reintroductiontoproofs + kvanvels/TG4**
+- **Пост #147** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `29%`):
+  - Текст: Пусть f: R → R удовлетворяет f(x + y) = f(x) + f(y) ∀ x, y ∈ R. Тогда f линейна.
+  - Комбинация игр: **alexkontorovich/realanalysisgame + djvelleman/stg4 + zrtmrh/linearalgebragame**
+- **Пост #100** (`CAT_2_IN_MATHLIB` | `AlgebraicTopology` | выкуп: `28%`):
+  - Текст: Существует такое подлежащее симплициальное множество симплициальной группы, которое не является комплексом Кана
+  - Комбинация игр: **kvanvels/TG4 + timothy-all/FTAGame + Mezzovilla/proofquest**
+- **Пост #152** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `28%`):
+  - Текст: Композиция двух выпуклых функций всегда является выпуклой функцией.
+  - Комбинация игр: **nlohrer/proof-game-pumping-lemma + andrewpringle/lean-server-vector-calculus-game + tachyonicbytes/lean4quantum-game**
+- **Пост #42** (`CAT_2_IN_MATHLIB` | `CommutativeAlgebraAndFields` | выкуп: `27%`):
+  - Текст: Если K — (хаусдорфово) топологическое поле, плотное в хаусдорфовом топологическом кольце L, то и L поле. В частности, пополнение топологического поля всегда является полем.
+  - Комбинация игр: **emilyriehl/reintroductiontoproofs + Mezzovilla/proofquest + githubavailable/programverificationgame**
+- **Пост #69** (`CAT_2_IN_MATHLIB` | `AnalysisPDEAndProbability` | выкуп: `26%`):
+  - Текст: Всякая группа является фундаментальной группой Хаусдорфова компактного пространства.
+  - Комбинация игр: **kvanvels/TG4 + matematiflo/HeidelbergLeanGame + emilyriehl/reintroductiontoproofs**
+- **Пост #98** (`CAT_2_IN_MATHLIB` | `CategoryTheory` | выкуп: `26%`):
+  - Текст: Если выборочное распределение нормально, то и генеральное распределение нормально
+  - Комбинация игр: **kvanvels/TG4 + timothy-all/FTAGame + emilyriehl/reintroductiontoproofs**
+- **Пост #104** (`CAT_1_LEAN_CORE` | `AnalysisPDEAndProbability` | выкуп: `26%`):
+  - Текст: Любой ацикличный комплекс абелевых групп стягиваем.
+  - Комбинация игр: **kvanvels/TG4 + timothy-all/FTAGame + emilyriehl/reintroductiontoproofs**
+- **Пост #125** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `26%`):
+  - Текст: Пусть B произвольное подмножество евклидова пространства R^n, тогда произвольное сжимающее отображение f:B→R^m можно продолжить до сжимающего отображения g:R^n → R^m
+  - Комбинация игр: **k88-b/numbertheorygame + nlohrer/proof-game-pumping-lemma + alexkontorovich/realanalysisgame**
+- **Пост #137** (`CAT_2_IN_MATHLIB` | `AlgebraicGeometry` | выкуп: `26%`):
+  - Текст: Любой планарный граф является однозначно 5-раскрашиваемым
+  - Комбинация игр: **kvanvels/TG4 + Mezzovilla/proofquest + timothy-all/FTAGame**
+- **Пост #37** (`CAT_2_IN_MATHLIB` | `AlgebraicTopology` | выкуп: `25%`):
+  - Текст: В любой конкретной категории выполняется аналог теоремы Кантора-Бернштейна, в частности, в категории групп.
+  - Комбинация игр: **kvanvels/TG4 + emilyriehl/reintroductiontoproofs + ImperialCollegeLondon/formalising-mathematics-2024**
+- **Пост #96** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `25%`):
+  - Текст: Любая \Sigma^0_n-формула арифметики эквивалентна некоторой \Sigma^0_1-формуле.
+  - Комбинация игр: **k88-b/numbertheorygame + nlohrer/proof-game-pumping-lemma + leanprover-community/nng4**
+- **Пост #122** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `25%`):
+  - Текст: По Дедекинду в полной семантике второго порядка арифметика Пеано с аксиомой индукции второго порядка — категорична. То есть, все модели этой теории изоморфны. Если записать континуум гипотезу на языке арифметики Пеано второго порядка, то она либо истинна во всех предложениях арифметики второго порядка, либо ложна. В силу неразрешимости гипотезы возможны оба варианта. Однако, если построить мета-метатеорию арифметики, на базе двух арифметик второго порядка с ложной и истиной гипотезами, то при сравнении двух метатеорий и их изоморфности мы получаем противоречие. Значит, континуум гипотеза либо верна, либо нет. И это доказуемо :D
+  - Комбинация игр: **andrewpringle/lean-server-vector-calculus-game + nlohrer/proof-game-pumping-lemma + tachyonicbytes/lean4quantum-game**
+- **Пост #27** (`CAT_1_LEAN_CORE` | `CommutativeAlgebraAndFields` | выкуп: `24%`):
+  - Текст: Если A — алгебра над кольцом R, то идеал алгебры А — идеал кольца А.
+  - Комбинация игр: **emilyriehl/reintroductiontoproofs + kvanvels/TG4 + githubavailable/programverificationgame**
+- **Пост #102** (`CAT_1_LEAN_CORE` | `GeneralTopology` | выкуп: `24%`):
+  - Текст: Всякий биморфизм является изоморфизмом и всякий изоморфизм - биморфизм
+  - Комбинация игр: **kvanvels/TG4 + emilyriehl/reintroductiontoproofs + AamindMandragora/lean4game**
+- **Пост #123** (`CAT_2_IN_MATHLIB` | `CategoryTheory` | выкуп: `24%`):
+  - Текст: Всякое множество симплициальных циклов образует абелеву группу. Тоже верно и для множества границ симплициальных цепей. Всякая граница является циклом и наоборот.
+  - Комбинация игр: **kvanvels/TG4 + matematiflo/HeidelbergLeanGame + emilyriehl/reintroductiontoproofs**
+- **Пост #148** (`CAT_2_IN_MATHLIB` | `AnalysisPDEAndProbability` | выкуп: `24%`):
+  - Текст: Коэффициенты кругового многочлена всегда равны ±1.
+  - Комбинация игр: **kvanvels/TG4 + emilyriehl/reintroductiontoproofs + matematiflo/HeidelbergLeanGame**
+- **Пост #59** (`CAT_2_IN_MATHLIB` | `CategoryTheory` | выкуп: `23%`):
+  - Текст: Для любой слабой гомотопической эквивалентности X->Y существует слабая гомотопическая эквивалентность Y->X   #алгебраическая_топология
+  - Комбинация игр: **kvanvels/TG4 + timothy-all/FTAGame + ImperialCollegeLondon/formalising-mathematics-2024**
+- **Пост #131** (`CAT_2_IN_MATHLIB` | `CommutativeAlgebraAndFields` | выкуп: `23%`):
+  - Текст: Если M,N,P — конечнопорождённые модули над нётеровым коммутативным кольцом R, такие что M⊕P изоморфно N⊕P, то M изоморфно N.
+  - Комбинация игр: **Mezzovilla/proofquest + githubavailable/programverificationgame + emilyriehl/reintroductiontoproofs**
+- **Пост #81** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `22%`):
+  - Текст: Максимальный идеал единственен
+  - Комбинация игр: **nlohrer/proof-game-pumping-lemma + tachyonicbytes/lean4quantum-game + andrewpringle/lean-server-vector-calculus-game**
+- **Пост #129** (`CAT_2_IN_MATHLIB` | `PARTIAL_GAMES_MATHLIB` | выкуп: `22%`):
+  - Текст: Пусть ε - некоторая система подмножеств Ω, где Ω - некоторое пространство элементарных событий . Обозначим через ε' систему подмножеств Ω, состоящую из множеств, входящих в ε, дополнений к ним и конечных или счетных объединений множеств из ε. Положим А0 = ε, А1 = (А0)', А2 = (А1)' и т.д. Тогда при некотором n система An будет являться сигма-алгеброй, порожденной А.
+  - Комбинация игр: **tachyonicbytes/lean4quantum-game + nlohrer/proof-game-pumping-lemma + leanprover-community/nng4**
+- **Пост #10** (`CAT_2_IN_MATHLIB` | `AnalysisPDEAndProbability` | выкуп: `21%`):
+  - Текст: Нильпотентность формального степенного ряда равносильна нильпотентности всех его коэффициентов.
+  - Комбинация игр: **kvanvels/TG4 + matematiflo/HeidelbergLeanGame + emilyriehl/reintroductiontoproofs**
+- **Пост #87** (`CAT_2_IN_MATHLIB` | `CombinatoricsAndGraphs` | выкуп: `21%`):
+  - Текст: Фактор-пространство S^1, являющееся многообразием (без границы), гомеоморфно S^1.
+  - Комбинация игр: **kvanvels/TG4 + emilyriehl/reintroductiontoproofs + alexkontorovich/realanalysisgame**
+- **Пост #2** (`CAT_2_IN_MATHLIB` | `CategoryTheory` | выкуп: `20%`):
+  - Текст: Человек может нарисовать руками замкнутую кривую на плоскости так, что она не будет проходить через вершины квадрата
+  - Комбинация игр: **Chr0mium24/math-atlas-lean + timothy-all/FTAGame + emilyriehl/reintroductiontoproofs**
+- **Пост #60** (`CAT_2_IN_MATHLIB` | `CommutativeAlgebraAndFields` | выкуп: `20%`):
+  - Текст: вот, кстати, по мотивам записи Рината.   Вот мой старый [студенческий вопрос]: почему бы для поля Q(sqrt(5)) вместо кольца целых не рассматривать Z[sqrt(5)]?   многие вычисления проще, а в остальном примерно то же самое   т.е. зачем именно давать такое нетривиальное определение кольца целых [алгебраических] чисел?   Кто какие предложит хорошие варианты ответа?   (5 можно заменить на любое другое 1 mod 4)   #теория_чисел
+  - Комбинация игр: **emilyriehl/reintroductiontoproofs + leanprover-community/mathematics_in_lean + jadabouhawili/knightsandknaves-lean4game**
+- **Пост #67** (`CAT_2_IN_MATHLIB` | `CommutativeAlgebraAndFields` | выкуп: `20%`):
+  - Текст: Предупреждение: этот пост содержит (ложный) контрпример из общей топологии.   Существует такое топологическое пространство X, что X \times X гомеоморфно \R^3   (по-моему, очень красивая задача вообще)   #общая_топология
+  - Комбинация игр: **githubavailable/programverificationgame + Chr0mium24/math-atlas-lean + emilyriehl/verbosereintroductiontoproofs**
+- **Пост #101** (`CAT_2_IN_MATHLIB` | `CommutativeAlgebraAndFields` | выкуп: `19%`):
+  - Текст: Симплициальное множество X является комплексом Кана тогда и только тогда, когда для любого набора (x_0, . . . , x_k, . . . , x_n), состоящего из (n-1)-симплексов в Y, такого, что (d_i)(y_j) = (d_j-1)(y_i), существует n-симплекс y такой, что (d_i)y = y_i.
+  - Комбинация игр: **emilyriehl/verbosereintroductiontoproofs + djvelleman/stg4 + leanprover-community/nng4**
+- **Пост #143** (`CAT_2_IN_MATHLIB` | `CommutativeAlgebraAndFields` | выкуп: `18%`):
+  - Текст: Пусть R и S - два кольца, выполняющих требование ассоциативности. Если существует эквивалентность категории левых модулей над R, R-Mod и категорий левых модулей над S, S-mod, то, поскольку R-Mod и S-Mod эквиаленты тогда и только тогда когда категории модулей Mod-R и Mod-S также эквивалентны, R и S изоморфны.
+  - Комбинация игр: **githubavailable/programverificationgame + jadabouhawili/knightsandknaves-lean4game + timothy-all/FTAGame**
+- **Пост #145** (`CAT_2_IN_MATHLIB` | `AlgebraicTopology` | выкуп: `18%`):
+  - Текст: Пусть K это ассоциативное кольцо с единичным элементом, а R подкольцо кольца K. Допустим что в K выполняется следующее условие обрыва возрастающих цепей: всякая последовательность идеалов (для некоммутативных колец — левых идеалов) p_1 ⊂ p_2 ⊂ ⋯ ⊂ p_n ⊂ … стабилизируется. Тогда в R также выполняется вышеуказанное условие.
+  - Комбинация игр: **emilyriehl/reintroductiontoproofs + githubavailable/programverificationgame + ImperialCollegeLondon/formalising-mathematics-2024**
+- **Пост #111** (`CAT_2_IN_MATHLIB` | `AnalysisPDEAndProbability` | выкуп: `16%`):
+  - Текст: Бесконечномерная сфера не стягиваема в точку.
+  - Комбинация игр: **zrtmrh/linearalgebragame + andrewpringle/lean-server-vector-calculus-game + githubavailable/programverificationgame**
+- **Пост #9** (`CAT_2_IN_MATHLIB` | `CategoryTheory` | выкуп: `15%`):
+  - Текст: Для произвольных пространств X и Y верно, что любой путь в Y^X будет гомотопией из X в Y
+  - Комбинация игр: **Chr0mium24/math-atlas-lean + emilyriehl/reintroductiontoproofs + PatrickMassot/GlimpseOfLean**
+- **Пост #32** (`CAT_2_IN_MATHLIB` | `CommutativeAlgebraAndFields` | выкуп: `14%`):
+  - Текст: Вектор X =(X_1, ... ,X_n) имеет многомерное нормальное распределение <=> его компоненты X_i имеют одномерное нормальное распределение.
+  - Комбинация игр: **kvanvels/TG4 + emilyriehl/reintroductiontoproofs + AamindMandragora/lean4game**

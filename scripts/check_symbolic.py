@@ -78,11 +78,11 @@ def index_community_sqlite(sqlite_path, cmap, flt):
     kinds = flt["allowed_kinds"]
     placeholders = ",".join("?" for _ in kinds)
     query = f"""
-        SELECT l.repo_id, l.world, l.level_num, l.file_path, i.name
+        SELECT l.game_id, l.world, l.level_num, l.file_path, i.name
         FROM inventory_items i
-        JOIN levels l ON i.level_id = l.id
-        WHERE i.kind IN ({placeholders})
-        ORDER BY l.repo_id, l.level_num, l.file_path
+        JOIN levels l ON i.level_id = l.id JOIN games g ON l.game_id = g.game_id
+        WHERE g.source_type = 'community' AND i.kind IN ({placeholders})
+        ORDER BY l.game_id, l.level_num, l.file_path
     """
     min_len = flt["min_name_len"]
     ign_pref = tuple(flt["ignore_prefixes"])
@@ -111,7 +111,7 @@ def main():
     ptypes = json.loads(Path(paths["post_types"]).read_text(encoding="utf-8"))
 
     unlocked, locations = index_official(db, cfg["profile"])
-    quest_hits = index_community_sqlite(paths["community_sqlite"], cmap, flt)
+    quest_hits = index_community_sqlite(paths["unified_sqlite"], cmap, flt)
     sig_re = cfg["nlp"]["clean_signature_re"]
 
     ok_list, lock_list, quest_list, ood_partial = [], [], [], []

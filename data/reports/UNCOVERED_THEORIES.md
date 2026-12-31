@@ -1,0 +1,341 @@
+# Классификация 73 непокрытых постов по разделам Mathlib (ONNX BERT)
+
+## Алгебраическая топология и теория гомотопий (`AlgebraicTopology`) — 12 постов
+- **Необходимые модули Mathlib:** `Mathlib.AlgebraicTopology.SimplicialSet, Mathlib.AlgebraicTopology.FundamentalGroupoid.Basic, Mathlib.Topology.Homotopy.Basic`
+- **Недостающие в играх типы:** `SimplicialSet, KanComplex, FundamentalGroup, CWComplex, HomotopyEquiv`
+- **Смежные тренажёры / графы:** 1Lab (Cubical Agda), leanblueprint: SphereEversion / Infinity-Cosmos
+
+- **Пост #8** (`score=0.6359`) [ТЕОРЕМА / Граф Радо]:
+  - Текст: Если на счётном множестве точек строить граф так, что при построении ребра между парой точек, каждый раз подбрасывать монетку (один раз), то
+  - Lean 4: `theorem post_8 (G₁ G₂ : SimpleGraph ℕ) (h₁ : IsRadoGraph G₁) (h₂ : IsRadoGraph G₂) : Nonempty (G₁ ≃g G₂) := by sorry`
+  - Не хватает в играх: `SimpleGraph, IsRadoGraph, SimpleGraph.Iso`
+- **Пост #99** (`score=0.5875`) [ТЕОРЕМА / Двойственность]:
+  - Текст: Если в двойственной категории К_ор есть терминальный объект и произведение любой пары объектов, то в категории К (двойственной первой) есть 
+  - Lean 4: `theorem post_99 (C : Type*) [Category C] [HasTerminal Cᵒᵖ] [HasBinaryProducts Cᵒᵖ] : HasInitial C ∧ HasBinaryCoproducts C := by sorry`
+  - Не хватает в играх: `CategoryTheory.Category, Opposite, HasInitial, HasBinaryCoproducts`
+- **Пост #77** (`score=0.5319`) [ТЕОРЕМА]:
+  - Текст: вот для разнообразия, меня удивило очень на втором или третьем курсе: фундаментальная группа прямой над конечным полем не только нетривиальн
+  - Lean 4: `theorem post_77 (q : ℕ) [Fact (IsPrimePow q)] : ¬ IsFinite (EtaleFundamentalGroup (AffineLine (GaloisField q 1))) := by sorry`
+  - Не хватает в играх: `EtaleFundamentalGroup, GaloisField`
+- **Пост #121** (`score=0.4608`) [ЛОЖЬ / ¬P (теорема Нётер)]:
+  - Текст: Если действие симметрично относительно группы Пуанкаре, то ток Нётер не сохраняется
+  - Lean 4: `theorem post_121 (L : LagrangianFieldTheory) (hSym : IsInvariantUnderPoincare L) : IsConserved (NoetherCurrent L) := by sorry`
+  - Не хватает в играх: `LagrangianFieldTheory, PoincareGroup`
+- **Пост #75** (`score=0.4554`) [ТЕОРЕМА / Серр]:
+  - Текст: Еще удивительный факт из положительной характеристики.   Бывают гладкие проективные многообразия, у которых ромб Ходжа несимметричен относит
+  - Lean 4: `theorem post_75 : ∃ (p : ℕ) (_ : Fact p.Prime) (X : SmoothProjectiveVariety (AlgebraicClosure (ZMod p))), hodgeNumber X 1 0 ≠ hodgeNumber X 0 1 := by sorry`
+  - Не хватает в играх: `SmoothProjectiveVariety, HodgeCohomology`
+- **Пост #47** (`score=0.3602`) [ТЕОРЕМА / Таннака-Крейн]:
+  - Текст: Всякая связная компактная группа Ли единственным образом отождествляется с \R-точками связной алгебраической группы над \R.   #алгебраически
+  - Lean 4: `theorem post_47 (G : Type*) [LieGroup ℝ G] [CompactSpace G] [ConnectedSpace G] : ∃! (H : LinearAlgebraicGroup ℝ), Nonempty (G ≃* H.RealPoints) := by sorry`
+  - Не хватает в играх: `LieGroup, LinearAlgebraicGroup`
+- **Пост #73** (`score=0.3467`) [ТЕОРЕМА / Лефшец]:
+  - Текст: Пусть X —- комплексное проективное многообразие, а Y — гиперповерхность в X, класс которой очень обилен. Тогда вложение Y в X индуцирует вло
+  - Lean 4: `theorem post_73 (X : ComplexProjectiveVariety) (Y : Hypersurface X) (hY : IsVeryAmple Y) : ∀ k < X.dim - 1, Function.Bijective (SingularHomologyInclusion k Y X) := by sorry`
+  - Не хватает в играх: `ComplexProjectiveVariety, IsVeryAmple, SingularHomology`
+- **Пост #21** (`score=0.3442`) [ТЕОРЕМА]:
+  - Текст: Любое CM абелево многообразие* над полем характеристики p определено над конечным полем. В частности, любое суперсингулярное абелево многооб
+  - Lean 4: `theorem post_21 (p : ℕ) [Fact p.Prime] (A : AbelianVariety (AlgebraicClosure (ZMod p))) (hCM : HasComplexMultiplication A) : DefinedOverFiniteField A := by sorry`
+  - Не хватает в играх: `AbelianVariety, AlgebraicClosure`
+- **Пост #37** (`score=0.2501`) [ЛОЖЬ / ¬P]:
+  - Текст: В любой конкретной категории выполняется аналог теоремы Кантора-Бернштейна, в частности, в категории групп.
+  - Lean 4: `theorem post_37 : ¬ (∀ (C : Type*) [Category C] [ConcreteCategory C] (X Y : C) (f : X ⟶ Y) (g : Y ⟶ X), Mono f → Mono g → Nonempty (X ≅ Y)) := by sorry`
+  - Не хватает в играх: `Category, ConcreteCategory, Mono, Iso`
+- **Пост #100** (`score=0.2173`) [ЛОЖЬ / ¬P (теорема Мура)]:
+  - Текст: Существует такое подлежащее симплициальное множество симплициальной группы, которое не является комплексом Кана
+  - Lean 4: `theorem post_100 : ¬ (∃ (G : SimplicialGroup), ¬ IsKanComplex G.toSimplicialSet) := by sorry`
+  - Не хватает в играх: `SimplicialGroup, SimplicialSet, IsKanComplex`
+- **Пост #53** (`score=0.2034`) [ТЕОРЕМА / Белый]:
+  - Текст: На (замкнутой) римановой поверхности есть непостоянная мероморфная функция с критическими значениями только в {0, 1, \infty}
+  - Lean 4: `theorem post_53 (X : CompactRiemannSurface) : DefinedOverAlgebraicNumbers X ↔ ∃ f : MeromorphicMap X RiemannSphere, CriticalValues f ⊆ {0, 1, ∞} := by sorry`
+  - Не хватает в играх: `CompactRiemannSurface, MeromorphicMap`
+- **Пост #145** (`score=0.1216`) [ЛОЖЬ / ¬P (теорема Икина-Нагаты)]:
+  - Текст: Пусть K это ассоциативное кольцо с единичным элементом, а R подкольцо кольца K. Допустим что в K выполняется следующее условие обрыва возрас
+  - Lean 4: `theorem post_145 : ¬ (∀ (R K : Type*) [CommRing R] [CommRing K] [Algebra R K], Module.Finite R K → IsNoetherianRing K → IsNoetherianRing R) := by sorry`
+  - Не хватает в играх: `IsNoetherianRing, Module.Finite, Algebra`
+
+## Гладкие и комплексные многообразия, расслоения и группы Ли (`ManifoldsAndLieGroups`) — 2 постов
+- **Необходимые модули Mathlib:** `Mathlib.Geometry.Manifold.ChartedSpace, Mathlib.Geometry.Manifold.Algebra.LieGroup, Mathlib.Geometry.Manifold.VectorBundle.Basic`
+- **Недостающие в играх типы:** `ChartedSpace, SmoothManifoldWithCorners, LieGroup, VectorBundle, Diffeomorph`
+- **Смежные тренажёры / графы:** leanblueprint: SphereEversion
+
+- **Пост #140** (`score=0.5018`) [ТЕОРЕМА / Пойа и марковские цепи]:
+  - Текст: Пусть E(S) - случайное блуждание на дискретном, счётном пространстве S, где для каждой точки выполняется условие равенста вероятностей после
+  - Lean 4: `theorem post_140 (S : Type*) [Countable S] (W : RandomWalk S) (h_rec : IsRecurrent W) : ∀ x y : S, ∃ n : ℕ, TransitionProb W n x y > 0 := by sorry`
+  - Не хватает в играх: `Countable, RandomWalk, MeasureTheory`
+- **Пост #49** (`score=0.2574`) [ЛОЖЬ / ¬P]:
+  - Текст: Пусть X —- тотальное пространство голоморфного локально тривиального расслоения над гладким (комплексным) проективным многообразием, слой ко
+  - Lean 4: `theorem post_49 : ¬ (∀ (B F X : ComplexManifold) (p : HolomorphicBundle X B F), IsStein B → IsStein F → IsStein X) := by sorry`
+  - Не хватает в играх: `ComplexManifold, HolomorphicBundle, IsStein`
+
+## Алгебраическая геометрия, схемы и пучки (`AlgebraicGeometry`) — 3 постов
+- **Необходимые модули Mathlib:** `Mathlib.AlgebraicGeometry.Scheme, Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Scheme`
+- **Недостающие в играх типы:** `AlgebraicGeometry.Scheme, LocallyRingedSpace, ProjectiveSpace, PicardGroup`
+- **Смежные тренажёры / графы:** ImperialCollegeLondon/formalising-mathematics-2024 (Section16commutativeAlgebra)
+
+- **Пост #137** (`score=0.4126`) [ЛОЖЬ / ¬P]:
+  - Текст: Любой планарный граф является однозначно 5-раскрашиваемым
+  - Lean 4: `theorem post_137 : ¬ (∀ (V : Type*) [Fintype V] (G : SimpleGraph V), G.IsPlanar → UniqueUpToPerm (G.Coloring (Fin 5))) := by sorry`
+  - Не хватает в играх: `SimpleGraph, SimpleGraph.Coloring`
+- **Пост #144** (`score=0.4039`) [ЛОЖЬ / ¬P (сфера Пуанкаре при n=3)]:
+  - Текст: Каждая гомологическая n-сфера гомеоморфна соответствующей n-сфере.
+  - Lean 4: `theorem post_144 : ¬ (∀ (n : ℕ) (M : HomologySphere n), Nonempty (M ≃ₜ Metric.sphere (0 : EuclideanSpace ℝ (Fin (n + 1))) 1)) := by sorry`
+  - Не хватает в играх: `HomologySphere, Homeomorph`
+- **Пост #46** (`score=0.2838`) [ТЕОРЕМА]:
+  - Текст: Преобразование Ли-Беклунда сохраняет порядок однокомпонентной одномерной пуассоновой структуры.   #геометрия
+  - Lean 4: `theorem post_46 (P : PoissonStructure1D) (T : LieBacklundTransform P) : PreservesOrder T P := by sorry`
+  - Не хватает в играх: `PoissonStructure1D, JetBundle`
+
+## Теория категорий и гомологическая алгебра (`CategoryTheory`) — 13 постов
+- **Необходимые модули Mathlib:** `Mathlib.CategoryTheory.Category.Basic, Mathlib.CategoryTheory.Limits.Shapes.Terminal, Mathlib.Algebra.Homology.HomologicalComplex`
+- **Недостающие в играх типы:** `CategoryTheory.Category, Mono, Epi, Equivalence, HomologicalComplex`
+- **Смежные тренажёры / графы:** The Incredible Proof Machine (Haskell), 1Lab / agda-categories
+
+- **Пост #36** (`score=0.7073`) [ТЕОРЕМА]:
+  - Текст: Для любого равномерно эллиптического дифференциального оператора второго порядка в [ограниченной] области в R^n справедлив принцип экстремум
+  - Lean 4: `theorem post_36 (Ω : Set (EuclideanSpace ℝ (Fin n))) (hΩ : IsOpen Ω ∧ Bornology.IsBounded Ω) (L : EllipticOperator2 Ω) (u : Ω → ℝ) (hLu : L u = 0) : WeakMaximumPrinciple u Ω := by sorry`
+  - Не хватает в играх: `EllipticOperator2, Bornology.IsBounded`
+- **Пост #58** (`score=0.6874`) [ЛОЖЬ / ¬P]:
+  - Текст: Линейная проекция двумерного симплекса на одну из его граней - локально тривиальное расслоение.   #алгебраическая_топология
+  - Lean 4: `theorem post_58 : ¬ IsLocallyTrivialFibration (simplexFaceProjection 2) := by sorry`
+  - Не хватает в играх: `Simplex, IsLocallyTrivialFibration`
+- **Пост #2** (`score=0.5787`) [ТЕОРЕМА]:
+  - Текст: Человек может нарисовать руками замкнутую кривую на плоскости так, что она не будет проходить через вершины квадрата
+  - Lean 4: `theorem post_2 (γ : Path (0 : EuclideanSpace ℝ (Fin 2)) 0) : ∃ s : Square, ∀ v ∈ s.vertices, v ∉ Set.range γ := by sorry`
+  - Не хватает в играх: `EuclideanSpace, Path, Square`
+- **Пост #62** (`score=0.5418`) [ЛОЖЬ / ¬P]:
+  - Текст: Кольцо целых любого числового поля порождено одним элементом   #теория_чисел
+  - Lean 4: `theorem post_62 : ¬ (∀ (K : Type*) [Field K] [NumberField K], IsSimpleExtension ℤ (NumberField.RingOfIntegers K)) := by sorry`
+  - Не хватает в играх: `NumberField, RingOfIntegers`
+- **Пост #9** (`score=0.5005`) [ЛОЖЬ / ¬P]:
+  - Текст: Для произвольных пространств X и Y верно, что любой путь в Y^X будет гомотопией из X в Y
+  - Lean 4: `theorem post_9 : ¬ (∀ (X Y : Type*) [TopologicalSpace X] [TopologicalSpace Y] (γ : Path (f : C(X, Y)) g), Continuous (Function.uncurry (fun t x => γ t x))) := by sorry`
+  - Не хватает в играх: `ContinuousMap, Path, CompactOpen`
+- **Пост #48** (`score=0.4959`) [ЛОЖЬ / ¬P]:
+  - Текст: Всякое компактное многообразие допускает не более одной структуры группы Ли   #группы_Ли
+  - Lean 4: `theorem post_48 : ¬ (∀ (M : Type*) [TopologicalSpace M] [CompactSpace M] (G₁ G₂ : LieGroupStructure M), Nonempty (G₁ ≃* G₂)) := by sorry`
+  - Не хватает в играх: `LieGroup, CompactSpace`
+- **Пост #126** (`score=0.4714`) [ТЕОРЕМА / Серпинский]:
+  - Текст: Любой континуум может быть представлен в виде объединения его собственных подконтинуумов
+  - Lean 4: `theorem post_126 (X : Type*) [TopologicalSpace X] [CompactSpace X] [ConnectedSpace X] [T2Space X] (h_nt : Nontrivial X) : ∃ A B : Set X, IsClosed A ∧ IsConnected A ∧ A ≠ Set.univ ∧ IsClosed B ∧ IsConnected B ∧ B ≠ Set.univ ∧ A ∪ B = Set.univ := by sorry`
+  - Не хватает в играх: `CompactSpace, ConnectedSpace, T2Space`
+- **Пост #97** (`score=0.4577`) [ТЕОРЕМА]:
+  - Текст: Всякий бесконечный гиперграф с конечной четной степенью любой вершины, можно представить в виде объединения непересекающихся простых циклов
+  - Lean 4: `theorem post_97 (H : Hypergraph V) (h_even : ∀ v : V, Even (H.degree v) ∧ Finite (H.incidentEdges v)) : CanDecomposeIntoSimpleCycles H := by sorry`
+  - Не хватает в играх: `Hypergraph, SimpleCycle`
+- **Пост #50** (`score=0.3883`) [ТЕОРЕМА]:
+  - Текст: Категория компактных метрических пространств, конечно же, не является малой   #дескриптивная_теория_множеств
+  - Lean 4: `theorem post_50 : ¬ Small.{0} CompactMetricSpaceCat := by sorry`
+  - Не хватает в играх: `CategoryTheory.Small, MetricSpace`
+- **Пост #59** (`score=0.3403`) [ЛОЖЬ / ¬P]:
+  - Текст: Для любой слабой гомотопической эквивалентности X->Y существует слабая гомотопическая эквивалентность Y->X   #алгебраическая_топология
+  - Lean 4: `theorem post_59 : ¬ (∀ (X Y : Type*) [TopologicalSpace X] [TopologicalSpace Y] (f : C(X, Y)), IsWeakHomotopyEquiv f → ∃ g : C(Y, X), IsWeakHomotopyEquiv g) := by sorry`
+  - Не хватает в играх: `IsWeakHomotopyEquiv, ContinuousMap`
+- **Пост #123** (`score=0.2839`) [ТЕОРЕМА]:
+  - Текст: Всякое множество симплициальных циклов образует абелеву группу. Тоже верно и для множества границ симплициальных цепей. Всякая граница являе
+  - Lean 4: `theorem post_123 (K : SimplicialComplex) (n : ℕ) : IsAddSubgroup (SimplicialCycles K n) ∧ IsAddSubgroup (SimplicialBoundaries K n) := by sorry`
+  - Не хватает в играх: `SimplicialComplex, AddSubgroup`
+- **Пост #98** (`score=0.2721`) [ЛОЖЬ / ¬P]:
+  - Текст: Если выборочное распределение нормально, то и генеральное распределение нормально
+  - Lean 4: `theorem post_98 : ¬ (∀ (D : ProbabilityMeasure ℝ) (n : ℕ), IsGaussianSampleMean D n → IsGaussianMeasure D) := by sorry`
+  - Не хватает в играх: `ProbabilityMeasure, GaussianReal`
+- **Пост #44** (`score=0.1986`) [ЛОЖЬ / ¬P]:
+  - Текст: Конечнолистное накрытие CW-комплексов, дающее изоморфизм на целочисленных гомологиях — эквивалентность.   #топология
+  - Lean 4: `theorem post_44 : ¬ (∀ (X Y : CWComplex) (p : C(X, Y)), IsFiniteCovering p → (∀ n, Function.Bijective (SingularHomologyMap n p)) → Nonempty (X ≃ₕ Y)) := by sorry`
+  - Не хватает в играх: `CWComplex, IsFiniteCovering, SingularHomology`
+
+## Коммутативная алгебра, кольца, модули и теория полей (`CommutativeAlgebraAndFields`) — 18 постов
+- **Необходимые модули Mathlib:** `Mathlib.RingTheory.Noetherian, Mathlib.RingTheory.PowerSeries.Basic, Mathlib.NumberTheory.NumberField.Basic`
+- **Недостающие в играх типы:** `IsNoetherianRing, Ideal, PowerSeries, CyclotomicPolynomial, LinearOrderedField`
+- **Смежные тренажёры / графы:** ImperialCollegeLondon/formalising-mathematics-2024 (Section14, Section16, Section19)
+
+- **Пост #52** (`score=0.5045`) [ЛОЖЬ / ¬P (S^7)]:
+  - Текст: Всякое параллелизуемое (то есть с тривиальным касательным расслоением) гладкое многообразие допускает структуру группы Ли на нём.
+  - Lean 4: `theorem post_52 : ¬ (∀ (M : SmoothManifold), IsParallelizable M → Nonempty (LieGroupStructure M)) := by sorry`
+  - Не хватает в играх: `TangentBundle, IsParallelizable, LieGroup`
+- **Пост #101** (`score=0.4907`) [ТЕОРЕМА / Определение комплекса Кана]:
+  - Текст: Симплициальное множество X является комплексом Кана тогда и только тогда, когда для любого набора (x_0, . . . , x_k, . . . , x_n), состоящег
+  - Lean 4: `theorem post_101 (X : SimplicialSet) : IsKanComplex X ↔ ∀ (n : ℕ) (k : Fin (n + 2)) (horn : Horn n k → X), ∃ filler : Simplex n → X, ExtendsHorn filler horn := by sorry`
+  - Не хватает в играх: `SimplicialSet, IsKanComplex, Horn`
+- **Пост #116** (`score=0.4894`) [ЛОЖЬ / ¬P (не CW-комплексы)]:
+  - Текст: Если у двух топологических пространств X и Y, \pi_n(X) изоморфна \pi_n(Y) и H_n(X) изоморфна H_n(Y) при любых n, то пространства X и Y гомот
+  - Lean 4: `theorem post_116 : ¬ (∀ (X Y : Type*) [TopologicalSpace X] [TopologicalSpace Y], (∀ n, Nonempty (HomotopyGroup n X ≃* HomotopyGroup n Y) ∧ Nonempty (SingularHomology n X ≃+ SingularHomology n Y)) → Nonempty (X ≃ₕ Y)) := by sorry`
+  - Не хватает в играх: `HomotopyGroup, SingularHomology, HomotopyEquiv`
+- **Пост #124** (`score=0.4874`) [ТЕОРЕМА / Условная независимость]:
+  - Текст: Легенькая, но занимательная (лже-)теоремка: влияет ли наличие дополнительной информации на независимость событий? Положим X1 и X2 — независи
+  - Lean 4: `theorem post_124 : ∃ (Ω : Type*) (_ : MeasureSpace Ω) (P : Measure Ω) (_ : IsProbabilityMeasure P) (X₁ X₂ Y : Set Ω), IndepSet X₁ X₂ P ∧ ¬ CondIndepSet X₁ X₂ Y P := by sorry`
+  - Не хватает в играх: `IsProbabilityMeasure, IndepSet, CondIndep`
+- **Пост #29** (`score=0.4766`) [ЛОЖЬ / ¬P]:
+  - Текст: 1)Локально тривиальное расслоение со слоем окружность является главным U(1)-расслоением.   2) В частности, если расслоение со слоем окружнос
+  - Lean 4: `theorem post_29 : ¬ (∀ (B : Type*) [TopologicalSpace B] (E : FiberBundle Circle B), IsPrincipalBundle U1 E) := by sorry`
+  - Не хватает в играх: `FiberBundle, PrincipalBundle, Circle`
+- **Пост #76** (`score=0.4617`) [ТЕОРЕМА / Артин-Шрайер]:
+  - Текст: Продолжение предыдущей записи: например, у прямой в характеристике p есть неразветвленное (!!) накрытие Галуа с группой Галуа SL_n(F_p), для
+  - Lean 4: `theorem post_76 (p : ℕ) [Fact p.Prime] (n : ℕ) : ∃ Y : Curve (AlgebraicClosure (ZMod p)), IsUnramifiedGaloisCover Y (AffineLine (AlgebraicClosure (ZMod p))) (SL (Fin n) (ZMod p)) := by sorry`
+  - Не хватает в играх: `EtaleFundamentalGroup, AffineLine, Matrix.SpecialLinearGroup`
+- **Пост #60** (`score=0.4424`) [ТЕОРЕМА]:
+  - Текст: вот, кстати, по мотивам записи Рината.   Вот мой старый [студенческий вопрос]: почему бы для поля Q(sqrt(5)) вместо кольца целых не рассматр
+  - Lean 4: `theorem post_60 : ¬ IsDedekindDomain (AdjoinSqrt5 : Subring (QuadraticField 5)) := by sorry`
+  - Не хватает в играх: `IsDedekindDomain, NumberField.RingOfIntegers`
+- **Пост #43** (`score=0.436`) [ЛОЖЬ / ¬P (при i=2)]:
+  - Текст: Для всякой топологической пары (X, A) гомотопические группы \pi_i(X, A) коммутативны при i>1
+  - Lean 4: `theorem post_43 : ¬ (∀ (X : Type*) [TopologicalSpace X] (A : Set X) (x₀ : A), IsCommutative (RelativeHomotopyGroup 2 X A x₀)) := by sorry`
+  - Не хватает в играх: `RelativeHomotopyGroup, TopologicalSpace`
+- **Пост #79** (`score=0.4251`) [ТЕОРЕМА / Глубина и комплекс Кошуля]:
+  - Текст: Пусть M - модуль над нётеревым кольцом R, I - идеал, порождённый элементами (x_1,...,x_n). Также i-ая группа гомологий комплекса Кошуля K(x_
+  - Lean 4: `theorem post_79 (R : Type*) [CommRing R] [IsNoetherianRing R] (M : Type*) [AddCommGroup M] [Module R M] (x : Fin n → R) : Depth (Ideal.span (Set.range x)) M = n - MaxNonzeroKoszulHomology x M := by sorry`
+  - Не хватает в играх: `IsNoetherianRing, Module, KoszulComplex`
+- **Пост #135** (`score=0.4183`) [ЛОЖЬ / ¬P (экзотические ℝ^4 Дональдсона)]:
+  - Текст: При любом n в пространстве R^n есть, с точностью до эквивалетности, ровно одна структура дифференцируемого многообразия.
+  - Lean 4: `theorem post_135 : ¬ (∀ n : ℕ, Subsingleton (SmoothStructure (Fin n → ℝ))) := by sorry`
+  - Не хватает в играх: `SmoothManifoldWithCorners, Diffeomorph`
+- **Пост #42** (`score=0.4009`) [ЛОЖЬ / ¬P]:
+  - Текст: Если K — (хаусдорфово) топологическое поле, плотное в хаусдорфовом топологическом кольце L, то и L поле. В частности, пополнение топологичес
+  - Lean 4: `theorem post_42 : ¬ (∀ (K L : Type*) [Field K] [TopologicalSpace K] [TopologicalRing L] [T2Space L] (i : K →+* L), DenseRange i → IsField L) := by sorry`
+  - Не хватает в играх: `TopologicalRing, T2Space, DenseRange`
+- **Пост #67** (`score=0.3811`) [ЛОЖЬ / Контрпример]:
+  - Текст: Предупреждение: этот пост содержит (ложный) контрпример из общей топологии.   Существует такое топологическое пространство X, что X \times X
+  - Lean 4: `theorem post_67 : ¬ (∃ (X : Type*) [TopologicalSpace X], ¬ NormalSpace (X × X) ∧ ...) := by sorry`
+  - Не хватает в играх: `TopologicalSpace, NormalSpace`
+- **Пост #27** (`score=0.3769`) [ЛОЖЬ / ¬P]:
+  - Текст: Если A — алгебра над кольцом R, то идеал алгебры А — идеал кольца А.
+  - Lean 4: `theorem post_27 : ¬ (∀ (R A : Type*) [CommRing R] [Ring A] [Algebra R A] (I : Submodule R A), IsTwoSidedIdeal I) := by sorry`
+  - Не хватает в играх: `Algebra, Submodule, TwoSidedIdeal`
+- **Пост #131** (`score=0.3527`) [ЛОЖЬ / ¬P (проективные модули над дедекиндовыми кольцами)]:
+  - Текст: Если M,N,P — конечнопорождённые модули над нётеровым коммутативным кольцом R, такие что M⊕P изоморфно N⊕P, то M изоморфно N.
+  - Lean 4: `theorem post_131 : ¬ (∀ (R : Type*) [CommRing R] [IsNoetherianRing R] (M N P : Type*) [AddCommGroup M] [Module R M] [Module.Finite R M] [AddCommGroup N] [Module R N] [Module.Finite R N] [AddCommGroup P] [Module R P] [Module.Finite R P], Nonempty ((M × P) ≃ₗ[R] (N × P)) → Nonempty (M ≃ₗ[R] N)) := by sorry`
+  - Не хватает в играх: `IsNoetherianRing, Module.Finite, LinearEquiv`
+- **Пост #143** (`score=0.3408`) [ТЕОРЕМА / Эквивалентность Мориты]:
+  - Текст: Пусть R и S - два кольца, выполняющих требование ассоциативности. Если существует эквивалентность категории левых модулей над R, R-Mod и кат
+  - Lean 4: `theorem post_143 (R S : Type*) [Ring R] [Ring S] (hEq : Nonempty (ModuleCat R ≌ ModuleCat S)) : MoritaEquivalent R S := by sorry`
+  - Не хватает в играх: `ModuleCat, CategoryTheory.Equivalence`
+- **Пост #32** (`score=0.3128`) [ЛОЖЬ / ¬P]:
+  - Текст: Вектор X =(X_1, ... ,X_n) имеет многомерное нормальное распределение <=> его компоненты X_i имеют одномерное нормальное распределение.
+  - Lean 4: `theorem post_32 : ¬ (∀ (n : ℕ) (X : Ω → Fin n → ℝ), (∀ i, IsGaussian (fun ω => X ω i)) → IsMultivariateGaussian X) := by sorry`
+  - Не хватает в играх: `ProbabilitySpace, IsMultivariateGaussian`
+- **Пост #40** (`score=0.3038`) [ТЕОРЕМА]:
+  - Текст: Об одном эллиптическом пучке, и теореме Бертини   рассмотрим эллиптическую поверхность y^2 = x^3 + a(t) x, а(t) — полином   (можно еще добав
+  - Lean 4: `theorem post_40 (k : Type*) [Field k] (S : EllipticSurface k) : BertiniTheoremHolds S := by sorry`
+  - Не хватает в играх: `EllipticSurface, Scheme`
+- **Пост #78** (`score=0.1889`) [ЛОЖЬ / ¬P (октонионы S^7)]:
+  - Текст: H-пространство на S^7 является группой Ли
+  - Lean 4: `theorem post_78 : ¬ (∀ (H : HSpaceStructure (Sphere 7)), Nonempty (LieGroupStructure (Sphere 7))) := by sorry`
+  - Не хватает в играх: `HSpaceStructure, LieGroup, Sphere`
+
+## Общая топология и континуумы (`GeneralTopology`) — 8 постов
+- **Необходимые модули Mathlib:** `Mathlib.Topology.Basic, Mathlib.Topology.CompactOpen, Mathlib.Topology.Connected.Basic`
+- **Недостающие в играх типы:** `TopologicalSpace, T2Space, IsConnected, ContinuousMap, TopologicalRing`
+- **Смежные тренажёры / графы:** PatrickMassot/GlimpseOfLean, ImperialCollegeLondon/formalising-mathematics-2024 (Section10)
+
+- **Пост #51** (`score=0.3966`) [ЛОЖЬ / ¬P (при n≥4)]:
+  - Текст: Любой многогранник в R^n комбинаторно эквивалентен многограннику с вершинами в узлах решетки.
+  - Lean 4: `theorem post_51 : ¬ (∀ (n : ℕ) (P : ConvexPolytope (Fin n → ℝ)), ∃ Q : LatticePolytope n, CombinatoriallyEquiv P Q) := by sorry`
+  - Не хватает в играх: `ConvexPolytope, LatticePolytope`
+- **Пост #103** (`score=0.3828`) [ЛОЖЬ / ¬P (Set не малая, но локально малая)]:
+  - Текст: Всякая малая категория является локально малой и наоборот
+  - Lean 4: `theorem post_103 : ¬ (∀ (C : Type u) [Category.{v} C], Small.{w} C ↔ LocallySmall.{w} C) := by sorry`
+  - Не хватает в играх: `CategoryTheory.Category, Small, LocallySmall`
+- **Пост #55** (`score=0.3815`) [ЛОЖЬ / ¬P (многообразие Уайтхеда)]:
+  - Текст: Стягиваемое многообразие гомеоморфно R^n   #геометрия_многообразий
+  - Lean 4: `theorem post_55 : ¬ (∀ (n : ℕ) (M : TopologicalManifold n), ContractibleSpace M → Nonempty (M ≃ₜ (Fin n → ℝ))) := by sorry`
+  - Не хватает в играх: `TopologicalManifold, ContractibleSpace, Homeomorph`
+- **Пост #72** (`score=0.358`) [ТЕОРЕМА]:
+  - Текст: Группа Пикара линейной алгебраической группы конечна.   #алгебраические_группы
+  - Lean 4: `theorem post_72 (k : Type*) [Field k] (G : LinearAlgebraicGroup k) : Finite (PicardGroup G) := by sorry`
+  - Не хватает в играх: `LinearAlgebraicGroup, PicardGroup`
+- **Пост #102** (`score=0.2076`) [ЛОЖЬ / ¬P (кольца ℤ → ℚ)]:
+  - Текст: Всякий биморфизм является изоморфизмом и всякий изоморфизм - биморфизм
+  - Lean 4: `theorem post_102 : ¬ (∀ (C : Type*) [Category C] {X Y : C} (f : X ⟶ Y), (Mono f ∧ Epi f) ↔ IsIso f) := by sorry`
+  - Не хватает в играх: `CategoryTheory.Category, Mono, Epi, IsIso`
+- **Пост #118** (`score=0.185`) [ТЕОРЕМА / Кодаира]:
+  - Текст: Всякое компактное комплексное многообразие вкладывается в \CP^N для достаточно большого N.   Всякое не компактное комплексное многообразие в
+  - Lean 4: `theorem post_118 (X : CompactComplexManifold) : IsAlgebraic X ↔ ∃ N, Nonempty (HolomorphicEmbedding X (ComplexProjectiveSpace N)) := by sorry`
+  - Не хватает в играх: `CompactComplexManifold, ComplexProjectiveSpace`
+- **Пост #14** (`score=0.158`) [ЛОЖЬ / ¬P]:
+  - Текст: Тотальное пространство тривиального расслоения S^n x R^k не диффеоморфно никакому нетривиальному векторному расслоению над S^n
+  - Lean 4: `theorem post_14 : ¬ (∀ (n k : ℕ) (E : VectorBundle ℝ (Fin k) (Metric.sphere (0 : EuclideanSpace ℝ (Fin (n+1))) 1)), Nonempty (TotalSpace E ≃ diffeomorph (S^n × ℝ^k))) := by sorry`
+  - Не хватает в играх: `VectorBundle, Diffeomorph`
+- **Пост #64** (`score=0.0848`) [ТЕОРЕМА]:
+  - Текст: Любая абелева схема A/S S-проективна.   #алгебраическая_геометрия
+  - Lean 4: `theorem post_64 (S : Scheme) (A : AbelianScheme S) : IsProjectiveMorphism A.toScheme S := by sorry`
+  - Не хватает в играх: `AlgebraicGeometry.Scheme, AbelianScheme`
+
+## Теория графов, гиперграфы и дискретная геометрия (`CombinatoricsAndGraphs`) — 4 постов
+- **Необходимые модули Mathlib:** `Mathlib.Combinatorics.SimpleGraph.Basic, Mathlib.Combinatorics.SimpleGraph.Coloring, Mathlib.Order.Lattice`
+- **Недостающие в играх типы:** `SimpleGraph, Coloring, Hypergraph, ConvexPolytope, DistribLattice`
+- **Смежные тренажёры / графы:** ImperialCollegeLondon/formalising-mathematics-2024 (Section06, Section18)
+
+- **Пост #95** (`score=0.4094`) [ЛОЖЬ / ¬P (поле ℂ или F_p)]:
+  - Текст: Всякое поле можно линейно упорядочить
+  - Lean 4: `theorem post_95 : ¬ (∀ (K : Type*) [Field K], Nonempty (LinearOrderedField K)) := by sorry`
+  - Не хватает в играх: `Field, LinearOrderedField`
+- **Пост #87** (`score=0.364`) [ТЕОРЕМА]:
+  - Текст: Фактор-пространство S^1, являющееся многообразием (без границы), гомеоморфно S^1.
+  - Lean 4: `theorem post_87 (R : Setoid Circle) (hM : IsTopologicalManifold1 (Quotient R)) : Nonempty (Quotient R ≃ₜ Circle) := by sorry`
+  - Не хватает в играх: `Circle, Quotient, Homeomorph`
+- **Пост #83** (`score=0.3502`) [ЛОЖЬ / ¬P]:
+  - Текст: Тривиальное на гомологиях и гомотопических группах отображение CW-комплексов гомотопно постоянному.
+  - Lean 4: `theorem post_83 : ¬ (∀ (X Y : CWComplex) (f : C(X, Y)), IsTrivialOnHomologyAndHomotopy f → IsNullHomotopic f) := by sorry`
+  - Не хватает в играх: `CWComplex, IsNullHomotopic, SingularHomology`
+- **Пост #65** (`score=0.1747`) [ЛОЖЬ / ¬P (решётка M_3)]:
+  - Текст: Всякая модулярная решетка [в смысле теории упорядочения — м.л.] дистрибутивна
+  - Lean 4: `theorem post_65 : ¬ (∀ (L : Type*) [Lattice L], IsModularLattice L → IsDistribLattice L) := by sorry`
+  - Не хватает в играх: `Lattice, IsModularLattice, IsDistribLattice`
+
+## Дифференциальные уравнения, физика и теория вероятностей (`AnalysisPDEAndProbability`) — 13 постов
+- **Необходимые модули Mathlib:** `Mathlib.Probability.Distributions.Gaussian.Real, Mathlib.Analysis.Calculus.FDeriv.Basic`
+- **Недостающие в играх типы:** `GaussianReal, EllipticOperator, RandomWalk`
+- **Смежные тренажёры / графы:** ImperialCollegeLondon/formalising-mathematics-2024 (Section13measureTheory)
+
+- **Пост #86** (`score=0.5872`) [ЛОЖЬ / ¬P (поверхности Дольгарчёва)]:
+  - Текст: Если два гладких четырехмерных многообразия гомеоморфны и допускают комплексную структуру, то они диффеоморфны.
+  - Lean 4: `theorem post_86 : ¬ (∀ (M N : SmoothManifold 4), Nonempty (M ≃ₜ N) → Nonempty (ComplexStructure M) → Nonempty (ComplexStructure N) → Nonempty (Diffeomorph M N)) := by sorry`
+  - Не хватает в играх: `SmoothManifoldWithCorners, ComplexStructure, Diffeomorph`
+- **Пост #91** (`score=0.5861`) [ЛОЖЬ / ¬P (аффинная схема без замкнутых точек)]:
+  - Текст: Любая схема содержит замкнутую точку.
+  - Lean 4: `theorem post_91 : ¬ (∀ (X : AlgebraicGeometry.Scheme), Nonempty X → ∃ x : X, IsClosed ({x} : Set X)) := by sorry`
+  - Не хватает в играх: `AlgebraicGeometry.Scheme, IsClosed`
+- **Пост #38** (`score=0.5768`) [ТЕОРЕМА]:
+  - Текст: Существует комплексный грассманиан отличный от проективного пространства являющийся торическим многообразием.
+  - Lean 4: `theorem post_38 : ∃ (k n : ℕ), 1 < k ∧ k < n - 1 ∧ IsToricVariety (Grassmannian ℂ k n) := by sorry`
+  - Не хватает в играх: `Grassmannian, IsToricVariety`
+- **Пост #104** (`score=0.5579`) [ЛОЖЬ / ¬P (комплекс 0 → ℤ → ℤ/2 → 0)]:
+  - Текст: Любой ацикличный комплекс абелевых групп стягиваем.
+  - Lean 4: `theorem post_104 : ¬ (∀ (K : HomologicalComplex AddCommGrpCat (ComplexShape.up ℤ)), K.Acyclic → IsNullHomotopic (𝟙 K)) := by sorry`
+  - Не хватает в играх: `HomologicalComplex, AddCommGrpCat, Acyclic`
+- **Пост #111** (`score=0.5512`) [ТЕОРЕМА / Какутани]:
+  - Текст: Бесконечномерная сфера не стягиваема в точку.
+  - Lean 4: `theorem post_111 : ContractibleSpace (Metric.sphere (0 : lp (fun _ : ℕ => ℝ) 2) 1) := by sorry`
+  - Не хватает в играх: `lp, Metric.sphere, ContractibleSpace`
+- **Пост #10** (`score=0.5336`) [ЛОЖЬ / ¬P]:
+  - Текст: Нильпотентность формального степенного ряда равносильна нильпотентности всех его коэффициентов.
+  - Lean 4: `theorem post_10 : ¬ (∀ (R : Type*) [CommRing R] (f : PowerSeries R), IsNilpotent f ↔ ∀ n, IsNilpotent (PowerSeries.coeff R n f)) := by sorry`
+  - Не хватает в играх: `PowerSeries, IsNilpotent`
+- **Пост #148** (`score=0.5196`) [ЛОЖЬ / ¬P (n=105, коэффициент -2)]:
+  - Текст: Коэффициенты кругового многочлена всегда равны ±1.
+  - Lean 4: `theorem post_148 : ¬ (∀ (n k : ℕ), (Polynomial.cyclotomic n ℤ).coeff k ∈ ({-1, 0, 1} : Set ℤ)) := by sorry`
+  - Не хватает в играх: `Polynomial.cyclotomic, Polynomial.coeff`
+- **Пост #69** (`score=0.5129`) [ТЕОРЕМА]:
+  - Текст: Всякая группа является фундаментальной группой Хаусдорфова компактного пространства.
+  - Lean 4: `theorem post_69 (G : Type*) [Group G] : ∃ (X : Type*) (_ : TopologicalSpace X) (_ : CompactSpace X) (_ : T2Space X) (x₀ : X), Nonempty (FundamentalGroup X x₀ ≃* G) := by sorry`
+  - Не хватает в играх: `FundamentalGroup, CompactSpace, T2Space`
+- **Пост #3** (`score=0.4612`) [ТЕОРЕМА]:
+  - Текст: Любое многообразие без края размерности >4 можно триангулировать
+  - Lean 4: `theorem post_3 (M : Type*) [TopologicalSpace M] [ChartedSpace (EuclideanSpace ℝ (Fin 5)) M] [SmoothManifoldWithCorners (𝓡 5) M] : Nonempty (Triangulation M) := by sorry`
+  - Не хватает в играх: `ChartedSpace, SmoothManifoldWithCorners, Triangulation`
+- **Пост #106** (`score=0.455`) [ЛОЖЬ / ¬P (делимые абелевы группы ℚ → ℚ/ℤ)]:
+  - Текст: В любой конкретной категории мономорфизмы являются вложениями.
+  - Lean 4: `theorem post_106 : ¬ (∀ (C : Type*) [Category C] [ConcreteCategory C] {X Y : C} (f : X ⟶ Y), Mono f → Function.Injective (forget C |>.map f)) := by sorry`
+  - Не хватает в играх: `ConcreteCategory, Mono, forget`
+- **Пост #33** (`score=0.4524`) [ЛОЖЬ / ¬P]:
+  - Текст: Если два многообразия гомотопически эквивалентны, то и конфигурационные пространства пар точек на них тоже гомотопически эквивалентны.
+  - Lean 4: `theorem post_33 : ¬ (∀ (M N : SmoothManifold), Nonempty (M ≃ₕ N) → Nonempty (ConfigurationSpace M 2 ≃ₕ ConfigurationSpace N 2)) := by sorry`
+  - Не хватает в играх: `HomotopyEquiv, ConfigurationSpace`
+- **Пост #71** (`score=0.3495`) [ЛОЖЬ / ¬P]:
+  - Текст: Всякое голоморфное отображение между гиперкэлеровыми многообразиями однозначно определяется своим действием на вторых когомологиях.   #компл
+  - Lean 4: `theorem post_71 : ¬ (∀ (X Y : HyperkahlerManifold) (f g : HolomorphicMap X Y), SingularCohomologyMap 2 f = SingularCohomologyMap 2 g → f = g) := by sorry`
+  - Не хватает в играх: `HyperkahlerManifold, SingularCohomology`
+- **Пост #85** (`score=0.2082`) [ЛОЖЬ / ¬P (линзовые пространства)]:
+  - Текст: Если два компактных многообразия гомотопически эквивалентны, они гомеоморфны
+  - Lean 4: `theorem post_85 : ¬ (∀ (M N : CompactManifold), Nonempty (M ≃ₕ N) → Nonempty (M ≃ₜ N)) := by sorry`
+  - Не хватает в играх: `CompactManifold, HomotopyEquiv, Homeomorph`

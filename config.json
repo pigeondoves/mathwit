@@ -14,7 +14,12 @@
     "symbolic_md": "data/reports/SYMBOLIC_ROADMAP.md",
     "symbolic_json": "data/reports/symbolic_roadmap.json",
     "community_sqlite": "data/inventories/community_games.sqlite",
-    "combined_defs": "data/inventories/combined_allowed_defs.json"
+    "combined_defs": "data/inventories/combined_allowed_defs.json",
+    "unified_sqlite": "data/inventories/lean_games.sqlite",
+    "uncovered_md": "data/reports/UNCOVERED_THEORIES.md",
+    "uncovered_json": "data/reports/uncovered_theories.json",
+    "uncovered_specs": "data/memorial/uncovered_lean_specs.json",
+    "combos_md": "data/reports/GAME_COMBOS_ROADMAP.md"
   },
   "model": {
     "repo_id": "Xenova/paraphrase-multilingual-MiniLM-L12-v2",
@@ -137,7 +142,8 @@
     "skip_substrings": [
       "/solutions/"
     ],
-    "msg_sqlite_done": "Done! SQLite DB ready at {db} | Repos: {repos}, Levels: {levels}, Items: {items}"
+    "msg_sqlite_done": "Done! SQLite DB ready at {db} | Repos: {repos}, Levels: {levels}, Items: {items}",
+    "msg_unified_done": "Done! Unified SQLite DB at {db} | Official games: {off_r}, Community games: {comm_r}, Total levels: {lvls}, Total items: {items}"
   },
   "community_mapping": {
     "enabled": true,
@@ -173,5 +179,321 @@
       "SQG"
     ],
     "msg_built": "Done! Combined closed vocabulary saved to {out} (official: {off}, community: {comm}, total: {tot})"
+  },
+  "bert_theories": {
+    "title": "# Классификация 73 непокрытых постов по разделам Mathlib (ONNX BERT)",
+    "msg_done": "Done! Classified {cnt} uncovered posts into {domains} Mathlib theories -> {out}",
+    "domains": [
+      {
+        "id": "AlgebraicTopology",
+        "name": "Алгебраическая топология и теория гомотопий",
+        "anchor": "гомотопическая эквивалентность CW-комплекс симплициальное множество комплекс Кана фундаментальная группа гомологии сфера накрытие стягиваемое пространство",
+        "mathlib_imports": [
+          "Mathlib.AlgebraicTopology.SimplicialSet",
+          "Mathlib.AlgebraicTopology.FundamentalGroupoid.Basic",
+          "Mathlib.Topology.Homotopy.Basic"
+        ],
+        "missing_types": [
+          "SimplicialSet",
+          "KanComplex",
+          "FundamentalGroup",
+          "CWComplex",
+          "HomotopyEquiv"
+        ],
+        "alt_games": [
+          "1Lab (Cubical Agda)",
+          "leanblueprint: SphereEversion / Infinity-Cosmos"
+        ]
+      },
+      {
+        "id": "ManifoldsAndLieGroups",
+        "name": "Гладкие и комплексные многообразия, расслоения и группы Ли",
+        "anchor": "гладкое многообразие комплексное многообразие риманова поверхность диффеоморфизм касательное расслоение векторное расслоение группа Ли гиперкэлерово многообразие",
+        "mathlib_imports": [
+          "Mathlib.Geometry.Manifold.ChartedSpace",
+          "Mathlib.Geometry.Manifold.Algebra.LieGroup",
+          "Mathlib.Geometry.Manifold.VectorBundle.Basic"
+        ],
+        "missing_types": [
+          "ChartedSpace",
+          "SmoothManifoldWithCorners",
+          "LieGroup",
+          "VectorBundle",
+          "Diffeomorph"
+        ],
+        "alt_games": [
+          "leanblueprint: SphereEversion"
+        ]
+      },
+      {
+        "id": "AlgebraicGeometry",
+        "name": "Алгебраическая геометрия, схемы и пучки",
+        "anchor": "схема замкнутая точка абелево многообразие грассманиан торическое многообразие группа Пикара эллиптическая поверхность проективное многообразие пучок",
+        "mathlib_imports": [
+          "Mathlib.AlgebraicGeometry.Scheme",
+          "Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Scheme"
+        ],
+        "missing_types": [
+          "AlgebraicGeometry.Scheme",
+          "LocallyRingedSpace",
+          "ProjectiveSpace",
+          "PicardGroup"
+        ],
+        "alt_games": [
+          "ImperialCollegeLondon/formalising-mathematics-2024 (Section16commutativeAlgebra)"
+        ]
+      },
+      {
+        "id": "CategoryTheory",
+        "name": "Теория категорий и гомологическая алгебра",
+        "anchor": "конкретная категория мономорфизм биморфизм изоморфизм двойственная категория терминальный объект произведение копроизведение эквивалентность категорий ацикличный комплекс малая категория",
+        "mathlib_imports": [
+          "Mathlib.CategoryTheory.Category.Basic",
+          "Mathlib.CategoryTheory.Limits.Shapes.Terminal",
+          "Mathlib.Algebra.Homology.HomologicalComplex"
+        ],
+        "missing_types": [
+          "CategoryTheory.Category",
+          "Mono",
+          "Epi",
+          "Equivalence",
+          "HomologicalComplex"
+        ],
+        "alt_games": [
+          "The Incredible Proof Machine (Haskell)",
+          "1Lab / agda-categories"
+        ]
+      },
+      {
+        "id": "CommutativeAlgebraAndFields",
+        "name": "Коммутативная алгебра, кольца, модули и теория полей",
+        "anchor": "алгебра над кольцом идеал нётерово кольцо модуль формальный степенной ряд круговой многочлен линейно упорядоченное поле кольцо целых числового поля",
+        "mathlib_imports": [
+          "Mathlib.RingTheory.Noetherian",
+          "Mathlib.RingTheory.PowerSeries.Basic",
+          "Mathlib.NumberTheory.NumberField.Basic"
+        ],
+        "missing_types": [
+          "IsNoetherianRing",
+          "Ideal",
+          "PowerSeries",
+          "CyclotomicPolynomial",
+          "LinearOrderedField"
+        ],
+        "alt_games": [
+          "ImperialCollegeLondon/formalising-mathematics-2024 (Section14, Section16, Section19)"
+        ]
+      },
+      {
+        "id": "GeneralTopology",
+        "name": "Общая топология и континуумы",
+        "anchor": "топологическое пространство хаусдорфово пространство континуум связность компактность путь в пространстве отображений топологическое поле замкнутая кривая",
+        "mathlib_imports": [
+          "Mathlib.Topology.Basic",
+          "Mathlib.Topology.CompactOpen",
+          "Mathlib.Topology.Connected.Basic"
+        ],
+        "missing_types": [
+          "TopologicalSpace",
+          "T2Space",
+          "IsConnected",
+          "ContinuousMap",
+          "TopologicalRing"
+        ],
+        "alt_games": [
+          "PatrickMassot/GlimpseOfLean",
+          "ImperialCollegeLondon/formalising-mathematics-2024 (Section10)"
+        ]
+      },
+      {
+        "id": "CombinatoricsAndGraphs",
+        "name": "Теория графов, гиперграфы и дискретная геометрия",
+        "anchor": "планарный граф раскраска гиперграф случайный граф счётное множество вершин ребро многогранник узлы решётки модулярная дистрибутивная решётка",
+        "mathlib_imports": [
+          "Mathlib.Combinatorics.SimpleGraph.Basic",
+          "Mathlib.Combinatorics.SimpleGraph.Coloring",
+          "Mathlib.Order.Lattice"
+        ],
+        "missing_types": [
+          "SimpleGraph",
+          "Coloring",
+          "Hypergraph",
+          "ConvexPolytope",
+          "DistribLattice"
+        ],
+        "alt_games": [
+          "ImperialCollegeLondon/formalising-mathematics-2024 (Section06, Section18)"
+        ]
+      },
+      {
+        "id": "AnalysisPDEAndProbability",
+        "name": "Дифференциальные уравнения, физика и теория вероятностей",
+        "anchor": "эллиптический дифференциальный оператор многомерное нормальное распределение выборочное распределение случайное блуждание группа Пуанкаре ток Нётер независимость событий",
+        "mathlib_imports": [
+          "Mathlib.Probability.Distributions.Gaussian.Real",
+          "Mathlib.Analysis.Calculus.FDeriv.Basic"
+        ],
+        "missing_types": [
+          "GaussianReal",
+          "EllipticOperator",
+          "RandomWalk"
+        ],
+        "alt_games": [
+          "ImperialCollegeLondon/formalising-mathematics-2024 (Section13measureTheory)"
+        ]
+      }
+    ],
+    "eps": 1e-09,
+    "preview_len": 140,
+    "fmt_sec": "## {name} (`{id}`) — {count} постов",
+    "fmt_imp": "- **Необходимые модули Mathlib:** `{imports}`",
+    "fmt_miss": "- **Недостающие в играх типы:** `{missing}`",
+    "fmt_alt": "- **Смежные тренажёры / графы:** {alts}\n",
+    "fmt_item": "- **Пост #{index}** (`score={score}`) {status}:\n  - Текст: {preview}\n  - Lean 4: `{lean}`\n  - Не хватает в играх: `{missing}`",
+    "center_embeddings": true
+  },
+  "catalog_tiers": {
+    "cat_1_core_ids": [
+      27,
+      65,
+      99,
+      102,
+      103,
+      104,
+      106
+    ],
+    "cat_3_beyond_ids": [
+      3,
+      14,
+      21,
+      29,
+      33,
+      36,
+      38,
+      40,
+      43,
+      44,
+      46,
+      47,
+      48,
+      49,
+      52,
+      53,
+      55,
+      58,
+      64,
+      71,
+      72,
+      73,
+      75,
+      76,
+      77,
+      78,
+      83,
+      85,
+      86,
+      116,
+      118,
+      121,
+      135,
+      144
+    ],
+    "msg_done": "Done! Populated posts_catalog in {db} (total rows: {cnt})",
+    "cat3_domain_map": {
+      "ManifoldsAndLieGroups": [
+        3,
+        14,
+        29,
+        47,
+        48,
+        49,
+        52,
+        55,
+        71,
+        85,
+        86,
+        118,
+        135
+      ],
+      "AlgebraicGeometry": [
+        21,
+        38,
+        40,
+        53,
+        64,
+        72,
+        73,
+        75,
+        76,
+        77
+      ],
+      "AlgebraicTopology": [
+        33,
+        43,
+        44,
+        58,
+        78,
+        83,
+        116,
+        144
+      ],
+      "AnalysisPDEAndProbability": [
+        36,
+        46,
+        121
+      ]
+    },
+    "supplemental_projects_map": {
+      "ManifoldsAndLieGroups": "leanprover-community/sphere-eversion, leanprover-community/mathlib4 (Geometry.Manifold)",
+      "AlgebraicGeometry": "ImperialCollegeLondon/FLT, leanprover-community/lean-liquid",
+      "AlgebraicTopology": "leanprover-community/sphere-eversion, emilyriehl/infinity-cosmos, flo-van-doorn/spectral, 1Lab",
+      "AnalysisPDEAndProbability": "HEPLean/PhysLean",
+      "CategoryTheory": "nomeata/incredible, emilyriehl/infinity-cosmos, agda/agda-categories, 1Lab",
+      "CommutativeAlgebraAndFields": "ImperialCollegeLondon/FLT, ImperialCollegeLondon/formalising-mathematics-2024",
+      "GeneralTopology": "PatrickMassot/GlimpseOfLean, ImperialCollegeLondon/formalising-mathematics-2024",
+      "CombinatoricsAndGraphs": "ImperialCollegeLondon/formalising-mathematics-2024, leanprover-community/mathlib4 (Combinatorics)"
+    }
+  },
+  "game_combos": {
+    "target_categories": [
+      "CAT_1_LEAN_CORE",
+      "CAT_2_IN_MATHLIB"
+    ],
+    "top_k_games": 3,
+    "greedy_steps": 6,
+    "symbolic_weight": 0.55,
+    "vector_weight": 0.45,
+    "max_game_doc_chars": 6000,
+    "title": "# Оптимальные комбинации игр для выкупа CAT_1_LEAN_CORE и CAT_2_IN_MATHLIB (78 постов)\n",
+    "sec_greedy": "## 1. Глобальный жадный маршрут (Greedy Set Cover: какую игру брать следующей)",
+    "fmt_greedy": "- **Шаг {step}:** `{game}` (`{stype}`) -> суммарно покрыто **{cov}/{tot}** постов ({pct}%)",
+    "sec_posts": "\n## 2. Подбор оптимальных связок игр по каждому из 78 постов",
+    "fmt_post": "- **Пост #{pid}** (`{cat}` | `{dom}` | выкуп: `{score}%`):\n  - Текст: {preview}\n  - Комбинация игр: **{combo}**",
+    "msg_done": "Done! Computed game combos for {cnt} posts -> {out} and updated posts_catalog.game_combo"
+  },
+  "verify_pipeline": {
+    "expected_games": 24,
+    "expected_levels": 459,
+    "expected_items": 3643,
+    "expected_posts": 153,
+    "expected_cat3": 34,
+    "expected_combos": 78,
+    "required_files": [
+      "config.json",
+      "README.md",
+      "data/inventories/lean_games.sqlite",
+      "data/memorial/posts.json",
+      "data/memorial/post_types.json",
+      "data/memorial/uncovered_lean_specs.json",
+      "data/reports/SYMBOLIC_ROADMAP.md",
+      "data/reports/UNCOVERED_THEORIES.md",
+      "data/reports/GAME_COMBOS_ROADMAP.md"
+    ],
+    "msg_ok": "✅ ALL CHECKS PASSED: DB ({games} games, {levels} levels, {items} items, {posts} posts), CAT_3 supp={cat3}, combos={combos}, files & hardcode audit OK!",
+    "msg_fail": "❌ VERIFICATION FAILED: {err}",
+    "scripts_dir": "scripts",
+    "py_glob": "*.py",
+    "audit_script": "scripts/hardcode_audit.py",
+    "audit_ok_marker": "Hardcode audit пройден чисто"
   }
 }

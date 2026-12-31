@@ -12,18 +12,18 @@ def load_cfg():
 
 def init_db(conn):
     conn.executescript("""
-        CREATE TABLE IF NOT EXISTS repos (
-            repo_id TEXT PRIMARY KEY,
+        CREATE TABLE IF NOT EXISTS games (
+            game_id TEXT PRIMARY KEY,
             branch TEXT NOT NULL,
             stage_status TEXT NOT NULL
         );
         CREATE TABLE IF NOT EXISTS levels (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
-            repo_id TEXT NOT NULL,
+            game_id TEXT NOT NULL,
             world TEXT NOT NULL,
             level_num INTEGER NOT NULL,
             file_path TEXT NOT NULL,
-            UNIQUE(repo_id, file_path)
+            UNIQUE(game_id, file_path)
         );
         CREATE TABLE IF NOT EXISTS inventory_items (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -37,7 +37,7 @@ def init_db(conn):
 
 def insert_repo_data(conn, rid, branch, worlds, status):
     conn.execute(
-        "INSERT OR REPLACE INTO repos (repo_id, branch, stage_status) VALUES (?, ?, ?)",
+        "INSERT OR REPLACE INTO games (game_id, branch, stage_status) VALUES (?, ?, ?)",
         (rid, branch, status)
     )
     for wname, lvls in worlds.items():
@@ -45,10 +45,10 @@ def insert_repo_data(conn, rid, branch, worlds, status):
             fpath = lvl["file"]
             lnum = lvl.get("level", 0)
             conn.execute(
-                "INSERT OR IGNORE INTO levels (repo_id, world, level_num, file_path) VALUES (?, ?, ?, ?)",
+                "INSERT OR IGNORE INTO levels (game_id, world, level_num, file_path) VALUES (?, ?, ?, ?)",
                 (rid, wname, lnum, fpath)
             )
-            cur = conn.execute("SELECT id FROM levels WHERE repo_id = ? AND file_path = ?", (rid, fpath))
+            cur = conn.execute("SELECT id FROM levels WHERE game_id = ? AND file_path = ?", (rid, fpath))
             lid = cur.fetchone()[0]
             for kind, key in (("import", "imports"), ("definition", "definitions"), ("theorem", "new_theorems"), ("statement", "statements")):
                 for val in lvl.get(key, []):
@@ -88,7 +88,7 @@ def main():
     paths = cfg["paths"]
     mq = cfg["mathlib_quests"]
 
-    db_path = Path(paths["community_sqlite"])
+    db_path = Path(paths["unified_sqlite"])
     conn = sqlite3.connect(db_path)
     init_db(conn)
 
@@ -96,7 +96,7 @@ def main():
     if json_path.exists():
         existing_json = json.loads(json_path.read_text(encoding="utf-8"))
         for rid, info in existing_json.items():
-            row = conn.execute("SELECT stage_status FROM repos WHERE repo_id = ?", (rid,)).fetchone()
+            row = conn.execute("SELECT stage_status FROM games WHERE game_id = ?", (rid,)).fetchone()
             if not row:
                 insert_repo_data(conn, rid, info.get("branch", mq["default_branch"]), info.get("worlds", {}), "migrated")
 
@@ -114,15 +114,15 @@ def main():
     skip_subs = tuple(mq.get("skip_substrings", []))
     skip_files = set(mq.get("skip_files", []))
 
-    for rinfo in mq["repos"]:
+    for rinfo in mq["games"]:
         rid = rinfo["id"]
-        row = conn.execute("SELECT stage_status FROM repos WHERE repo_id = ?", (rid,)).fetchone()
+        row = conn.execute("SELECT stage_status FROM games WHERE game_id = ?", (rid,)).fetchone()
         if row:
             continue
 
         branch = rinfo.get("branch", mq["default_branch"])
         prefix = rinfo.get("prefix", "")
-        tree_url = f"{mq['api_host']}/repos/{rid}/git/trees/{branch}?recursive=1"
+        tree_url = f"{mq['api_host']}/games/{rid}/git/trees/{branch}?recursive=1"
         try:
             tree_data = json.loads(fetch_text(tree_url, mq["user_agent"], mq["timeout_sec"]))
             lean_files = [
@@ -159,10 +159,10 @@ def main():
         except Exception as err:
             print(mq["msg_err"].format(repo=rid, err=err), flush=True)
 
-    r_cnt = conn.execute("SELECT COUNT(*) FROM repos").fetchone()[0]
+    r_cnt = conn.execute("SELECT COUNT(*) FROM games").fetchone()[0]
     l_cnt = conn.execute("SELECT COUNT(*) FROM levels").fetchone()[0]
     i_cnt = conn.execute("SELECT COUNT(*) FROM inventory_items").fetchone()[0]
-    print(mq["msg_sqlite_done"].format(db=db_path, repos=r_cnt, levels=l_cnt, items=i_cnt))
+    print(mq["msg_sqlite_done"].format(db=db_path, games=r_cnt, levels=l_cnt, items=i_cnt))
 
 if __name__ == "__main__":
     main()

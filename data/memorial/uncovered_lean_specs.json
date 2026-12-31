@@ -1,0 +1,440 @@
+{
+  "2": {
+    "status": "[ТЕОРЕМА]",
+    "lean": "theorem post_2 (γ : Path (0 : EuclideanSpace ℝ (Fin 2)) 0) : ∃ s : Square, ∀ v ∈ s.vertices, v ∉ Set.range γ := by sorry",
+    "missing": "EuclideanSpace, Path, Square",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "3": {
+    "status": "[ТЕОРЕМА]",
+    "lean": "theorem post_3 (M : Type*) [TopologicalSpace M] [ChartedSpace (EuclideanSpace ℝ (Fin 5)) M] [SmoothManifoldWithCorners (𝓡 5) M] : Nonempty (Triangulation M) := by sorry",
+    "missing": "ChartedSpace, SmoothManifoldWithCorners, Triangulation",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "8": {
+    "status": "[ТЕОРЕМА / Граф Радо]",
+    "lean": "theorem post_8 (G₁ G₂ : SimpleGraph ℕ) (h₁ : IsRadoGraph G₁) (h₂ : IsRadoGraph G₂) : Nonempty (G₁ ≃g G₂) := by sorry",
+    "missing": "SimpleGraph, IsRadoGraph, SimpleGraph.Iso",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "9": {
+    "status": "[ЛОЖЬ / ¬P]",
+    "lean": "theorem post_9 : ¬ (∀ (X Y : Type*) [TopologicalSpace X] [TopologicalSpace Y] (γ : Path (f : C(X, Y)) g), Continuous (Function.uncurry (fun t x => γ t x))) := by sorry",
+    "missing": "ContinuousMap, Path, CompactOpen",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "10": {
+    "status": "[ЛОЖЬ / ¬P]",
+    "lean": "theorem post_10 : ¬ (∀ (R : Type*) [CommRing R] (f : PowerSeries R), IsNilpotent f ↔ ∀ n, IsNilpotent (PowerSeries.coeff R n f)) := by sorry",
+    "missing": "PowerSeries, IsNilpotent",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "14": {
+    "status": "[ЛОЖЬ / ¬P]",
+    "lean": "theorem post_14 : ¬ (∀ (n k : ℕ) (E : VectorBundle ℝ (Fin k) (Metric.sphere (0 : EuclideanSpace ℝ (Fin (n+1))) 1)), Nonempty (TotalSpace E ≃ diffeomorph (S^n × ℝ^k))) := by sorry",
+    "missing": "VectorBundle, Diffeomorph",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "21": {
+    "status": "[ТЕОРЕМА]",
+    "lean": "theorem post_21 (p : ℕ) [Fact p.Prime] (A : AbelianVariety (AlgebraicClosure (ZMod p))) (hCM : HasComplexMultiplication A) : DefinedOverFiniteField A := by sorry",
+    "missing": "AbelianVariety, AlgebraicClosure",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "27": {
+    "status": "[ЛОЖЬ / ¬P]",
+    "lean": "theorem post_27 : ¬ (∀ (R A : Type*) [CommRing R] [Ring A] [Algebra R A] (I : Submodule R A), IsTwoSidedIdeal I) := by sorry",
+    "missing": "Algebra, Submodule, TwoSidedIdeal",
+    "tier": "CAT_1_LEAN_CORE"
+  },
+  "29": {
+    "status": "[ЛОЖЬ / ¬P]",
+    "lean": "theorem post_29 : ¬ (∀ (B : Type*) [TopologicalSpace B] (E : FiberBundle Circle B), IsPrincipalBundle U1 E) := by sorry",
+    "missing": "FiberBundle, PrincipalBundle, Circle",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "32": {
+    "status": "[ЛОЖЬ / ¬P]",
+    "lean": "theorem post_32 : ¬ (∀ (n : ℕ) (X : Ω → Fin n → ℝ), (∀ i, IsGaussian (fun ω => X ω i)) → IsMultivariateGaussian X) := by sorry",
+    "missing": "ProbabilitySpace, IsMultivariateGaussian",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "33": {
+    "status": "[ЛОЖЬ / ¬P]",
+    "lean": "theorem post_33 : ¬ (∀ (M N : SmoothManifold), Nonempty (M ≃ₕ N) → Nonempty (ConfigurationSpace M 2 ≃ₕ ConfigurationSpace N 2)) := by sorry",
+    "missing": "HomotopyEquiv, ConfigurationSpace",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "36": {
+    "status": "[ТЕОРЕМА]",
+    "lean": "theorem post_36 (Ω : Set (EuclideanSpace ℝ (Fin n))) (hΩ : IsOpen Ω ∧ Bornology.IsBounded Ω) (L : EllipticOperator2 Ω) (u : Ω → ℝ) (hLu : L u = 0) : WeakMaximumPrinciple u Ω := by sorry",
+    "missing": "EllipticOperator2, Bornology.IsBounded",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "37": {
+    "status": "[ЛОЖЬ / ¬P]",
+    "lean": "theorem post_37 : ¬ (∀ (C : Type*) [Category C] [ConcreteCategory C] (X Y : C) (f : X ⟶ Y) (g : Y ⟶ X), Mono f → Mono g → Nonempty (X ≅ Y)) := by sorry",
+    "missing": "Category, ConcreteCategory, Mono, Iso",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "38": {
+    "status": "[ТЕОРЕМА]",
+    "lean": "theorem post_38 : ∃ (k n : ℕ), 1 < k ∧ k < n - 1 ∧ IsToricVariety (Grassmannian ℂ k n) := by sorry",
+    "missing": "Grassmannian, IsToricVariety",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "40": {
+    "status": "[ТЕОРЕМА]",
+    "lean": "theorem post_40 (k : Type*) [Field k] (S : EllipticSurface k) : BertiniTheoremHolds S := by sorry",
+    "missing": "EllipticSurface, Scheme",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "42": {
+    "status": "[ЛОЖЬ / ¬P]",
+    "lean": "theorem post_42 : ¬ (∀ (K L : Type*) [Field K] [TopologicalSpace K] [TopologicalRing L] [T2Space L] (i : K →+* L), DenseRange i → IsField L) := by sorry",
+    "missing": "TopologicalRing, T2Space, DenseRange",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "43": {
+    "status": "[ЛОЖЬ / ¬P (при i=2)]",
+    "lean": "theorem post_43 : ¬ (∀ (X : Type*) [TopologicalSpace X] (A : Set X) (x₀ : A), IsCommutative (RelativeHomotopyGroup 2 X A x₀)) := by sorry",
+    "missing": "RelativeHomotopyGroup, TopologicalSpace",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "44": {
+    "status": "[ЛОЖЬ / ¬P]",
+    "lean": "theorem post_44 : ¬ (∀ (X Y : CWComplex) (p : C(X, Y)), IsFiniteCovering p → (∀ n, Function.Bijective (SingularHomologyMap n p)) → Nonempty (X ≃ₕ Y)) := by sorry",
+    "missing": "CWComplex, IsFiniteCovering, SingularHomology",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "46": {
+    "status": "[ТЕОРЕМА]",
+    "lean": "theorem post_46 (P : PoissonStructure1D) (T : LieBacklundTransform P) : PreservesOrder T P := by sorry",
+    "missing": "PoissonStructure1D, JetBundle",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "47": {
+    "status": "[ТЕОРЕМА / Таннака-Крейн]",
+    "lean": "theorem post_47 (G : Type*) [LieGroup ℝ G] [CompactSpace G] [ConnectedSpace G] : ∃! (H : LinearAlgebraicGroup ℝ), Nonempty (G ≃* H.RealPoints) := by sorry",
+    "missing": "LieGroup, LinearAlgebraicGroup",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "48": {
+    "status": "[ЛОЖЬ / ¬P]",
+    "lean": "theorem post_48 : ¬ (∀ (M : Type*) [TopologicalSpace M] [CompactSpace M] (G₁ G₂ : LieGroupStructure M), Nonempty (G₁ ≃* G₂)) := by sorry",
+    "missing": "LieGroup, CompactSpace",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "49": {
+    "status": "[ЛОЖЬ / ¬P]",
+    "lean": "theorem post_49 : ¬ (∀ (B F X : ComplexManifold) (p : HolomorphicBundle X B F), IsStein B → IsStein F → IsStein X) := by sorry",
+    "missing": "ComplexManifold, HolomorphicBundle, IsStein",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "50": {
+    "status": "[ТЕОРЕМА]",
+    "lean": "theorem post_50 : ¬ Small.{0} CompactMetricSpaceCat := by sorry",
+    "missing": "CategoryTheory.Small, MetricSpace",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "51": {
+    "status": "[ЛОЖЬ / ¬P (при n≥4)]",
+    "lean": "theorem post_51 : ¬ (∀ (n : ℕ) (P : ConvexPolytope (Fin n → ℝ)), ∃ Q : LatticePolytope n, CombinatoriallyEquiv P Q) := by sorry",
+    "missing": "ConvexPolytope, LatticePolytope",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "52": {
+    "status": "[ЛОЖЬ / ¬P (S^7)]",
+    "lean": "theorem post_52 : ¬ (∀ (M : SmoothManifold), IsParallelizable M → Nonempty (LieGroupStructure M)) := by sorry",
+    "missing": "TangentBundle, IsParallelizable, LieGroup",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "53": {
+    "status": "[ТЕОРЕМА / Белый]",
+    "lean": "theorem post_53 (X : CompactRiemannSurface) : DefinedOverAlgebraicNumbers X ↔ ∃ f : MeromorphicMap X RiemannSphere, CriticalValues f ⊆ {0, 1, ∞} := by sorry",
+    "missing": "CompactRiemannSurface, MeromorphicMap",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "55": {
+    "status": "[ЛОЖЬ / ¬P (многообразие Уайтхеда)]",
+    "lean": "theorem post_55 : ¬ (∀ (n : ℕ) (M : TopologicalManifold n), ContractibleSpace M → Nonempty (M ≃ₜ (Fin n → ℝ))) := by sorry",
+    "missing": "TopologicalManifold, ContractibleSpace, Homeomorph",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "58": {
+    "status": "[ЛОЖЬ / ¬P]",
+    "lean": "theorem post_58 : ¬ IsLocallyTrivialFibration (simplexFaceProjection 2) := by sorry",
+    "missing": "Simplex, IsLocallyTrivialFibration",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "59": {
+    "status": "[ЛОЖЬ / ¬P]",
+    "lean": "theorem post_59 : ¬ (∀ (X Y : Type*) [TopologicalSpace X] [TopologicalSpace Y] (f : C(X, Y)), IsWeakHomotopyEquiv f → ∃ g : C(Y, X), IsWeakHomotopyEquiv g) := by sorry",
+    "missing": "IsWeakHomotopyEquiv, ContinuousMap",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "60": {
+    "status": "[ТЕОРЕМА]",
+    "lean": "theorem post_60 : ¬ IsDedekindDomain (AdjoinSqrt5 : Subring (QuadraticField 5)) := by sorry",
+    "missing": "IsDedekindDomain, NumberField.RingOfIntegers",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "62": {
+    "status": "[ЛОЖЬ / ¬P]",
+    "lean": "theorem post_62 : ¬ (∀ (K : Type*) [Field K] [NumberField K], IsSimpleExtension ℤ (NumberField.RingOfIntegers K)) := by sorry",
+    "missing": "NumberField, RingOfIntegers",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "64": {
+    "status": "[ТЕОРЕМА]",
+    "lean": "theorem post_64 (S : Scheme) (A : AbelianScheme S) : IsProjectiveMorphism A.toScheme S := by sorry",
+    "missing": "AlgebraicGeometry.Scheme, AbelianScheme",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "65": {
+    "status": "[ЛОЖЬ / ¬P (решётка M_3)]",
+    "lean": "theorem post_65 : ¬ (∀ (L : Type*) [Lattice L], IsModularLattice L → IsDistribLattice L) := by sorry",
+    "missing": "Lattice, IsModularLattice, IsDistribLattice",
+    "tier": "CAT_1_LEAN_CORE"
+  },
+  "67": {
+    "status": "[ЛОЖЬ / Контрпример]",
+    "lean": "theorem post_67 : ¬ (∃ (X : Type*) [TopologicalSpace X], ¬ NormalSpace (X × X) ∧ ...) := by sorry",
+    "missing": "TopologicalSpace, NormalSpace",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "69": {
+    "status": "[ТЕОРЕМА]",
+    "lean": "theorem post_69 (G : Type*) [Group G] : ∃ (X : Type*) (_ : TopologicalSpace X) (_ : CompactSpace X) (_ : T2Space X) (x₀ : X), Nonempty (FundamentalGroup X x₀ ≃* G) := by sorry",
+    "missing": "FundamentalGroup, CompactSpace, T2Space",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "71": {
+    "status": "[ЛОЖЬ / ¬P]",
+    "lean": "theorem post_71 : ¬ (∀ (X Y : HyperkahlerManifold) (f g : HolomorphicMap X Y), SingularCohomologyMap 2 f = SingularCohomologyMap 2 g → f = g) := by sorry",
+    "missing": "HyperkahlerManifold, SingularCohomology",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "72": {
+    "status": "[ТЕОРЕМА]",
+    "lean": "theorem post_72 (k : Type*) [Field k] (G : LinearAlgebraicGroup k) : Finite (PicardGroup G) := by sorry",
+    "missing": "LinearAlgebraicGroup, PicardGroup",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "73": {
+    "status": "[ТЕОРЕМА / Лефшец]",
+    "lean": "theorem post_73 (X : ComplexProjectiveVariety) (Y : Hypersurface X) (hY : IsVeryAmple Y) : ∀ k < X.dim - 1, Function.Bijective (SingularHomologyInclusion k Y X) := by sorry",
+    "missing": "ComplexProjectiveVariety, IsVeryAmple, SingularHomology",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "75": {
+    "status": "[ТЕОРЕМА / Серр]",
+    "lean": "theorem post_75 : ∃ (p : ℕ) (_ : Fact p.Prime) (X : SmoothProjectiveVariety (AlgebraicClosure (ZMod p))), hodgeNumber X 1 0 ≠ hodgeNumber X 0 1 := by sorry",
+    "missing": "SmoothProjectiveVariety, HodgeCohomology",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "76": {
+    "status": "[ТЕОРЕМА / Артин-Шрайер]",
+    "lean": "theorem post_76 (p : ℕ) [Fact p.Prime] (n : ℕ) : ∃ Y : Curve (AlgebraicClosure (ZMod p)), IsUnramifiedGaloisCover Y (AffineLine (AlgebraicClosure (ZMod p))) (SL (Fin n) (ZMod p)) := by sorry",
+    "missing": "EtaleFundamentalGroup, AffineLine, Matrix.SpecialLinearGroup",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "77": {
+    "status": "[ТЕОРЕМА]",
+    "lean": "theorem post_77 (q : ℕ) [Fact (IsPrimePow q)] : ¬ IsFinite (EtaleFundamentalGroup (AffineLine (GaloisField q 1))) := by sorry",
+    "missing": "EtaleFundamentalGroup, GaloisField",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "78": {
+    "status": "[ЛОЖЬ / ¬P (октонионы S^7)]",
+    "lean": "theorem post_78 : ¬ (∀ (H : HSpaceStructure (Sphere 7)), Nonempty (LieGroupStructure (Sphere 7))) := by sorry",
+    "missing": "HSpaceStructure, LieGroup, Sphere",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "79": {
+    "status": "[ТЕОРЕМА / Глубина и комплекс Кошуля]",
+    "lean": "theorem post_79 (R : Type*) [CommRing R] [IsNoetherianRing R] (M : Type*) [AddCommGroup M] [Module R M] (x : Fin n → R) : Depth (Ideal.span (Set.range x)) M = n - MaxNonzeroKoszulHomology x M := by sorry",
+    "missing": "IsNoetherianRing, Module, KoszulComplex",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "83": {
+    "status": "[ЛОЖЬ / ¬P]",
+    "lean": "theorem post_83 : ¬ (∀ (X Y : CWComplex) (f : C(X, Y)), IsTrivialOnHomologyAndHomotopy f → IsNullHomotopic f) := by sorry",
+    "missing": "CWComplex, IsNullHomotopic, SingularHomology",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "85": {
+    "status": "[ЛОЖЬ / ¬P (линзовые пространства)]",
+    "lean": "theorem post_85 : ¬ (∀ (M N : CompactManifold), Nonempty (M ≃ₕ N) → Nonempty (M ≃ₜ N)) := by sorry",
+    "missing": "CompactManifold, HomotopyEquiv, Homeomorph",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "86": {
+    "status": "[ЛОЖЬ / ¬P (поверхности Дольгарчёва)]",
+    "lean": "theorem post_86 : ¬ (∀ (M N : SmoothManifold 4), Nonempty (M ≃ₜ N) → Nonempty (ComplexStructure M) → Nonempty (ComplexStructure N) → Nonempty (Diffeomorph M N)) := by sorry",
+    "missing": "SmoothManifoldWithCorners, ComplexStructure, Diffeomorph",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "87": {
+    "status": "[ТЕОРЕМА]",
+    "lean": "theorem post_87 (R : Setoid Circle) (hM : IsTopologicalManifold1 (Quotient R)) : Nonempty (Quotient R ≃ₜ Circle) := by sorry",
+    "missing": "Circle, Quotient, Homeomorph",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "91": {
+    "status": "[ЛОЖЬ / ¬P (аффинная схема без замкнутых точек)]",
+    "lean": "theorem post_91 : ¬ (∀ (X : AlgebraicGeometry.Scheme), Nonempty X → ∃ x : X, IsClosed ({x} : Set X)) := by sorry",
+    "missing": "AlgebraicGeometry.Scheme, IsClosed",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "95": {
+    "status": "[ЛОЖЬ / ¬P (поле ℂ или F_p)]",
+    "lean": "theorem post_95 : ¬ (∀ (K : Type*) [Field K], Nonempty (LinearOrderedField K)) := by sorry",
+    "missing": "Field, LinearOrderedField",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "97": {
+    "status": "[ТЕОРЕМА]",
+    "lean": "theorem post_97 (H : Hypergraph V) (h_even : ∀ v : V, Even (H.degree v) ∧ Finite (H.incidentEdges v)) : CanDecomposeIntoSimpleCycles H := by sorry",
+    "missing": "Hypergraph, SimpleCycle",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "98": {
+    "status": "[ЛОЖЬ / ¬P]",
+    "lean": "theorem post_98 : ¬ (∀ (D : ProbabilityMeasure ℝ) (n : ℕ), IsGaussianSampleMean D n → IsGaussianMeasure D) := by sorry",
+    "missing": "ProbabilityMeasure, GaussianReal",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "99": {
+    "status": "[ТЕОРЕМА / Двойственность]",
+    "lean": "theorem post_99 (C : Type*) [Category C] [HasTerminal Cᵒᵖ] [HasBinaryProducts Cᵒᵖ] : HasInitial C ∧ HasBinaryCoproducts C := by sorry",
+    "missing": "CategoryTheory.Category, Opposite, HasInitial, HasBinaryCoproducts",
+    "tier": "CAT_1_LEAN_CORE"
+  },
+  "100": {
+    "status": "[ЛОЖЬ / ¬P (теорема Мура)]",
+    "lean": "theorem post_100 : ¬ (∃ (G : SimplicialGroup), ¬ IsKanComplex G.toSimplicialSet) := by sorry",
+    "missing": "SimplicialGroup, SimplicialSet, IsKanComplex",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "101": {
+    "status": "[ТЕОРЕМА / Определение комплекса Кана]",
+    "lean": "theorem post_101 (X : SimplicialSet) : IsKanComplex X ↔ ∀ (n : ℕ) (k : Fin (n + 2)) (horn : Horn n k → X), ∃ filler : Simplex n → X, ExtendsHorn filler horn := by sorry",
+    "missing": "SimplicialSet, IsKanComplex, Horn",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "102": {
+    "status": "[ЛОЖЬ / ¬P (кольца ℤ → ℚ)]",
+    "lean": "theorem post_102 : ¬ (∀ (C : Type*) [Category C] {X Y : C} (f : X ⟶ Y), (Mono f ∧ Epi f) ↔ IsIso f) := by sorry",
+    "missing": "CategoryTheory.Category, Mono, Epi, IsIso",
+    "tier": "CAT_1_LEAN_CORE"
+  },
+  "103": {
+    "status": "[ЛОЖЬ / ¬P (Set не малая, но локально малая)]",
+    "lean": "theorem post_103 : ¬ (∀ (C : Type u) [Category.{v} C], Small.{w} C ↔ LocallySmall.{w} C) := by sorry",
+    "missing": "CategoryTheory.Category, Small, LocallySmall",
+    "tier": "CAT_1_LEAN_CORE"
+  },
+  "104": {
+    "status": "[ЛОЖЬ / ¬P (комплекс 0 → ℤ → ℤ/2 → 0)]",
+    "lean": "theorem post_104 : ¬ (∀ (K : HomologicalComplex AddCommGrpCat (ComplexShape.up ℤ)), K.Acyclic → IsNullHomotopic (𝟙 K)) := by sorry",
+    "missing": "HomologicalComplex, AddCommGrpCat, Acyclic",
+    "tier": "CAT_1_LEAN_CORE"
+  },
+  "106": {
+    "status": "[ЛОЖЬ / ¬P (делимые абелевы группы ℚ → ℚ/ℤ)]",
+    "lean": "theorem post_106 : ¬ (∀ (C : Type*) [Category C] [ConcreteCategory C] {X Y : C} (f : X ⟶ Y), Mono f → Function.Injective (forget C |>.map f)) := by sorry",
+    "missing": "ConcreteCategory, Mono, forget",
+    "tier": "CAT_1_LEAN_CORE"
+  },
+  "111": {
+    "status": "[ТЕОРЕМА / Какутани]",
+    "lean": "theorem post_111 : ContractibleSpace (Metric.sphere (0 : lp (fun _ : ℕ => ℝ) 2) 1) := by sorry",
+    "missing": "lp, Metric.sphere, ContractibleSpace",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "116": {
+    "status": "[ЛОЖЬ / ¬P (не CW-комплексы)]",
+    "lean": "theorem post_116 : ¬ (∀ (X Y : Type*) [TopologicalSpace X] [TopologicalSpace Y], (∀ n, Nonempty (HomotopyGroup n X ≃* HomotopyGroup n Y) ∧ Nonempty (SingularHomology n X ≃+ SingularHomology n Y)) → Nonempty (X ≃ₕ Y)) := by sorry",
+    "missing": "HomotopyGroup, SingularHomology, HomotopyEquiv",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "118": {
+    "status": "[ТЕОРЕМА / Кодаира]",
+    "lean": "theorem post_118 (X : CompactComplexManifold) : IsAlgebraic X ↔ ∃ N, Nonempty (HolomorphicEmbedding X (ComplexProjectiveSpace N)) := by sorry",
+    "missing": "CompactComplexManifold, ComplexProjectiveSpace",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "121": {
+    "status": "[ЛОЖЬ / ¬P (теорема Нётер)]",
+    "lean": "theorem post_121 (L : LagrangianFieldTheory) (hSym : IsInvariantUnderPoincare L) : IsConserved (NoetherCurrent L) := by sorry",
+    "missing": "LagrangianFieldTheory, PoincareGroup",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "123": {
+    "status": "[ТЕОРЕМА]",
+    "lean": "theorem post_123 (K : SimplicialComplex) (n : ℕ) : IsAddSubgroup (SimplicialCycles K n) ∧ IsAddSubgroup (SimplicialBoundaries K n) := by sorry",
+    "missing": "SimplicialComplex, AddSubgroup",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "124": {
+    "status": "[ТЕОРЕМА / Условная независимость]",
+    "lean": "theorem post_124 : ∃ (Ω : Type*) (_ : MeasureSpace Ω) (P : Measure Ω) (_ : IsProbabilityMeasure P) (X₁ X₂ Y : Set Ω), IndepSet X₁ X₂ P ∧ ¬ CondIndepSet X₁ X₂ Y P := by sorry",
+    "missing": "IsProbabilityMeasure, IndepSet, CondIndep",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "126": {
+    "status": "[ТЕОРЕМА / Серпинский]",
+    "lean": "theorem post_126 (X : Type*) [TopologicalSpace X] [CompactSpace X] [ConnectedSpace X] [T2Space X] (h_nt : Nontrivial X) : ∃ A B : Set X, IsClosed A ∧ IsConnected A ∧ A ≠ Set.univ ∧ IsClosed B ∧ IsConnected B ∧ B ≠ Set.univ ∧ A ∪ B = Set.univ := by sorry",
+    "missing": "CompactSpace, ConnectedSpace, T2Space",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "131": {
+    "status": "[ЛОЖЬ / ¬P (проективные модули над дедекиндовыми кольцами)]",
+    "lean": "theorem post_131 : ¬ (∀ (R : Type*) [CommRing R] [IsNoetherianRing R] (M N P : Type*) [AddCommGroup M] [Module R M] [Module.Finite R M] [AddCommGroup N] [Module R N] [Module.Finite R N] [AddCommGroup P] [Module R P] [Module.Finite R P], Nonempty ((M × P) ≃ₗ[R] (N × P)) → Nonempty (M ≃ₗ[R] N)) := by sorry",
+    "missing": "IsNoetherianRing, Module.Finite, LinearEquiv",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "135": {
+    "status": "[ЛОЖЬ / ¬P (экзотические ℝ^4 Дональдсона)]",
+    "lean": "theorem post_135 : ¬ (∀ n : ℕ, Subsingleton (SmoothStructure (Fin n → ℝ))) := by sorry",
+    "missing": "SmoothManifoldWithCorners, Diffeomorph",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "137": {
+    "status": "[ЛОЖЬ / ¬P]",
+    "lean": "theorem post_137 : ¬ (∀ (V : Type*) [Fintype V] (G : SimpleGraph V), G.IsPlanar → UniqueUpToPerm (G.Coloring (Fin 5))) := by sorry",
+    "missing": "SimpleGraph, SimpleGraph.Coloring",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "140": {
+    "status": "[ТЕОРЕМА / Пойа и марковские цепи]",
+    "lean": "theorem post_140 (S : Type*) [Countable S] (W : RandomWalk S) (h_rec : IsRecurrent W) : ∀ x y : S, ∃ n : ℕ, TransitionProb W n x y > 0 := by sorry",
+    "missing": "Countable, RandomWalk, MeasureTheory",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "143": {
+    "status": "[ТЕОРЕМА / Эквивалентность Мориты]",
+    "lean": "theorem post_143 (R S : Type*) [Ring R] [Ring S] (hEq : Nonempty (ModuleCat R ≌ ModuleCat S)) : MoritaEquivalent R S := by sorry",
+    "missing": "ModuleCat, CategoryTheory.Equivalence",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "144": {
+    "status": "[ЛОЖЬ / ¬P (сфера Пуанкаре при n=3)]",
+    "lean": "theorem post_144 : ¬ (∀ (n : ℕ) (M : HomologySphere n), Nonempty (M ≃ₜ Metric.sphere (0 : EuclideanSpace ℝ (Fin (n + 1))) 1)) := by sorry",
+    "missing": "HomologySphere, Homeomorph",
+    "tier": "CAT_3_BEYOND_MATHLIB"
+  },
+  "145": {
+    "status": "[ЛОЖЬ / ¬P (теорема Икина-Нагаты)]",
+    "lean": "theorem post_145 : ¬ (∀ (R K : Type*) [CommRing R] [CommRing K] [Algebra R K], Module.Finite R K → IsNoetherianRing K → IsNoetherianRing R) := by sorry",
+    "missing": "IsNoetherianRing, Module.Finite, Algebra",
+    "tier": "CAT_2_IN_MATHLIB"
+  },
+  "148": {
+    "status": "[ЛОЖЬ / ¬P (n=105, коэффициент -2)]",
+    "lean": "theorem post_148 : ¬ (∀ (n k : ℕ), (Polynomial.cyclotomic n ℤ).coeff k ∈ ({-1, 0, 1} : Set ℤ)) := by sorry",
+    "missing": "Polynomial.cyclotomic, Polynomial.coeff",
+    "tier": "CAT_2_IN_MATHLIB"
+  }
+}
