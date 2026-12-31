@@ -12,7 +12,10 @@
     "out_md": "data/processed/INVENTORY_FIT.md",
     "out_json": "data/processed/inventory_fit.json",
     "media_dir": "data/media",
-    "media_manifest": "data/processed/media_manifest.json"
+    "media_manifest": "data/processed/media_manifest.json",
+    "post_types": "data/processed/post_types.json",
+    "symbolic_md": "data/processed/SYMBOLIC_ROADMAP.md",
+    "symbolic_json": "data/processed/symbolic_roadmap.json"
   },
   "model": {
     "repo_id": "Xenova/paraphrase-multilingual-MiniLM-L12-v2",
@@ -73,5 +76,20 @@
     "msg_item": "  [OK] Post #{idx} -> {file} ({bytes} B, {mime})",
     "msg_err": "  [ERR] Post #{idx} ({url}): {err}",
     "msg_done": "Done! Saved {ok}/{total} media files to {dir}"
+  },
+  "symbolic": {
+    "ood_token": "OUT_OF_GAMES",
+    "preview_len": 120,
+    "title": "# Символьная верификация инвентаря Lean 4 (Required ⊆ ActiveInventory)",
+    "lbl_completed": "**Пройденные игры:**",
+    "lbl_target": "**Текущая планка:**",
+    "lbl_summary": "**Сводка:** 🟢 Доступно сейчас: {ok} | 🔒 Откроется в других играх: {lock} | ⛔ Требует Mathlib: {ood}",
+    "sec_ok": "## 🟢 Полностью выкупается вашим текущим инвентарем",
+    "sec_lock": "## 🔒 Доступно в границах 14 игр (требует прокачки уровней)",
+    "sec_ood": "## ⛔ Частично покрыто играми, но упирается в Mathlib",
+    "fmt_post": "- **Пост #{index}** ({date}): {preview}",
+    "fmt_req": "  - Требуемые типы: `{req}`",
+    "fmt_missing": "  - Не открыто в инвентаре: {missing}",
+    "msg_done": "Done! Symbolic roadmap saved to {path} (OK: {ok}, LOCK: {lock}, OOD: {ood})"
   }
 }

@@ -1,0 +1,3650 @@
+[
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Function.fixedPoints",
+    "display": "fixedPoints",
+    "doc": "For a mapping `f : A → A`, `fixedPoints f : Set A` is the set of fixed points of `f `.\nLook up definition with `unfold fixedPoints`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Subset",
+    "display": "⊆",
+    "doc": "For `A B : Set T`, `A ⊆ B` means that `A` is contained in `B`.\n\nWith `rw [subset_iff]`, you can rewrite `A ⊆ B` as `∀ x, x ∈ A → x ∈ B`.\n\nIf `A ⊆ B` is the proof goal, you can also directly use `intro a ha`\nto select an element `a` with `ha : a ∈ A` (and then show `a ∈ B`).\n\nIf `h : A ⊆ B` is an assumption and an element `a` with `ha : a ∈ A` is given,\nyou can use `have hb := h ha` to obtain the statement `hb : a ∈ B`.\n\nYou write `⊆` as `\\subset`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "SDiff",
+    "display": "·\\·",
+    "doc": "For two subsets `(A B : Set T)`, `A\\B` is the difference between `A` and `B`,\nconsisting of all elements of `A` that are not in `B`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Fin",
+    "display": "Fin",
+    "doc": "For `n : ℕ`, `Fin n` is the set $\\{0, \\dots, n-1\\}$.\n\n(`Fin n` is to be distinguished from `Icc 0 (n-1)`:\n`Fin n` is a set, or more precisely a type, i.e. `Fin n : Type`,\nwhereas `Icc 0 (n-1) : Finset ℕ` is a finite subset of `ℕ`.)"
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "toNat",
+    "display": "toNat",
+    "doc": "If `n : ℤ` is an integer greater than or equal to 0, then `n.toNat : ℕ` is the same number, interpreted as a natural number.\n(If `n : ℤ` is a negative integer, then `n.toNat : ℕ` is also defined, but its value has no mathematical meaning.)\n\n## Friends and relatives\n\nA natural number `n : ℕ` can always be interpreted as an integer.\nTo do this, you either write it explicitly as `(n : ℤ)` or as `↑n`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "absValue",
+    "display": "|·|",
+    "doc": "For `x : ℝ`, `|x|` is the absolute value of `x`.\n(Here, `|` is the usual vertical bar on the keyboard.)"
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Or",
+    "display": "∨",
+    "doc": "`A ∨ B` (“or”) is the statement that at least one of the statements `A`, `B` is true.\n\n## `A ∨ B` as proof goal\n\nYou can use the tactics `left` or `right` to decide\nwhich statement you want to prove.\n\n## `A ∨ B` as an assumption\n\nSince you do not know which of the statements `A` or `B` you can assume,\nyou may have to show the proof goal twice:\nonce under the assumption `A` and once under the assumption `B`.\nTo do this, use the tactic\n```\nobtain h | h := h\n```"
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "MvPolynomial",
+    "display": "MvPolynomial",
+    "doc": "`P : MvPolynomial (Fin n) R` means that `P` is a polynomial in `n` indeterminates\n`X 0`, …, `X (n-1)` with coefficients in `R`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Even",
+    "display": "Even",
+    "doc": "`Even n` is the statement that `n : ℕ` is even:\n```\n∃ r : ℕ, n = r + r\n```\nYou can easily check this with `unfold Even`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Prop",
+    "display": "Prop",
+    "doc": "`(A : Prop)` is any statement, without further specification as to whether it is true, false, or\nunprovable.\n\nSee also `(True : Prop)` and `(False : Prop)` for the unconditionally true and false\nstatements, respectively."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Set.empty",
+    "display": "∅",
+    "doc": "`∅ : Set T` is the empty subset.\nIn the Formaloverse `∅ : Set ℕ` is something different than `∅ : Set ℝ`\n– one is a subset of ℕ, the other is a subset of ℝ!\n\nWith `rw [eq_empty_iff_forall_notMem]` you translate the equation `S = ∅` into the\nstatement `∀ (x : T), x ∉ s`.\n\n`∅` is written as `\\emptyset`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Nat.Prime",
+    "display": "Prime",
+    "doc": "For `n : ℕ`, `Prime n` means that `n` is a prime number.\nTo work with this definition, it is often helpful to rewrite it using the lemma\n`prime_def`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Arrow",
+    "display": "→",
+    "doc": "For `A B : Prop`, `A → B` is the implication “`A` implies `B`.”\nFor other `X Y : Type`, `X → Y` is a mapping that maps values from `X` to `Y`.\n\n## Implication as proof goal\n\nIf your proof goal is an implication `A → B`, with `intro h` you can assume `h : A`,\nand then you must prove `B`.\n\n## Implication as assumption\n\nTo use an implication among your assumptions, use the tactic `apply`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Matrix.trace",
+    "display": "trace",
+    "doc": "For a matrix `A`, `trace A` is the trace of `A`. The expression is also equivalent to `∑ i, A i i` in Leanic."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Exists",
+    "display": "∃",
+    "doc": "Existential quantifier: If `P : A → Prop` is a predicate, then\n`∃ a : A, P a` is the statement that an element `a` in `A` (more precisely: of type `A`)\nexists for which the statement `P a` is true.\nA pure existence statement (\"there is an element of type `A`)\ncan be formulated, for example, as `∃ a : A, true` or as `Nonempty A`.\n\n## `∃` as a proof goal\n\nTo prove a statement of the form `∃ a : A, …`,\nyou construct a suitable element `a` and then use the `use` tactic (`use a`).\n\n## `∃` as an assumption\n\nYou can decompose an assumption of the form `h : ∃ a : A, P a` into its components using\n`choose a ha using h` or `obtain ⟨a, ha⟩ := h` into `a : A` and `ha : P a`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Forall",
+    "display": "∀",
+    "doc": "Universal quantifier: If `P : A → Prop` is a predicate, then\n`∀ a : A, P a` is the statement that the statement `P a` is true for all `a` in `A`\n(more precisely: for all `a` of type `A`).\n## `∀` as a proof goal\nTo prove a statement of the form `∀ a : A, …`, first use `intro a` to select any element `a`.\n## `∀` as an assumption\nIf `h : ∀ a : A, P a` is an assumption and `a₀ : A` is a concrete element, then `h a₀` is a notation for `P a₀`.\n\nYou can also use `specialize h a₀` to restrict the given assumption\nover all possible `a` to an assumption `h : P a₀` over this concrete `a₀`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Dvd.dvd",
+    "display": "· ∣ ·",
+    "doc": "`a ∣ b` bedeutet `∃ k, b = a * k`.\n\n**Warnung**: Die Symbole `∣` (`\\\\dvd`) und `|` (ASCII vertikaler Strich) sind zwei unterschiedliche\nZeichen! Das erste wird ausschließlich für „teilt“ verwendet, das andere kommt zum Beispiel in der\nSyntax `obtain h₁ | h₂ := h` vor."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "And",
+    "display": "∧",
+    "doc": "`A ∧ B` (“and”) is the statement that both `A` and `B` are true.\n\n## `A ∧ B` as a proof goal\n\nThe tactic `constructor` allows you to prove the two sub-statements `A` and `B` individually.\n\n## `A ∧ B` as an assumption\n\nWith `obtain ⟨h₁, h₂⟩ := h`, you break down an assumption of the form `h : A ∧ B`\ninto its components `h₁ : A` and `h₂ : B`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Function.Bijective",
+    "display": "Bijective",
+    "doc": "A mapping ist bijectiv, if it is injektiv and surjektiv."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Nonempty",
+    "display": "Nonempty",
+    "doc": "[Doc.Definition] Nonempty\n`Nonempty`\nfor `T`, `T : Type`, `Nonempty T` means T is non-empty\nfor `A`, `A : Set T`, `Nonempty A` means `∃ x, x ∈ A`; check this with `unfold Nonempty`\nAs goal:\ngiven `t`, `t : T`, use `use t`\ngiven `a`, `a : T` such that `a ∈ A`, `ha : a ∈ A`, use `use a`\nAs assumption:\ngiven `h : Nonempty T`, use `obtain ⟨t⟩ := h` to obtain `t`, `t : T`\ngiven `h : Nonempty A`, use `obtain ⟨a, ha⟩ := h` to obtain `a`, `a : T`, `a ∈ A`, `ha : a ∈ A`"
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Set.union",
+    "display": "∪",
+    "doc": "For two subsets `A` and `B` of `S` (i.e. `A B : Set S`), `A ∪ B` is their union.\n`∪` is written as `\\\\union`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Sum",
+    "display": "∑",
+    "doc": "For a finite index set `I : Finset T`, `∑ i ∈ I, f i` is Leanic notation for the sum\n$\\sum_{i\\in I} f(i)$.  You write the summation sign as `\\sum`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Prod",
+    "display": "∏",
+    "doc": "For a finite index set `I : Finset T`, `∏ i ∈ I, f i` is the Leanic notation for the product\n$\\prod_{i\\in I} f(i)$.  You write the product symbol as `\\prod`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Function.RightInverse",
+    "display": "RightInverse",
+    "doc": "`Function.RightInverse f g` is defined as `LeftInverse g f`.\nIn other words: `∀ x, g (f x) = x`.\n\nYou have to write `Function.RightInverse`  instead of `RightInverse`,\nas `RightInverse` is ambigous in Leanic."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Set.image",
+    "display": "image",
+    "doc": "For a mapping `f : A → B`, `image f : Set A → Set B`\nis one of the induced mappings on the power sets –\nit maps a subset of `A` to the image `f '' A` of this subset under `f`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Iff",
+    "display": "↔",
+    "doc": "`A ↔ B` means that statements `A` and `B` are logically equivalent (“if and only if”).\n\n## `↔` as proof target\n\nTo show `A ↔ B`, you can, for example, call `constructor`\nand then prove `A → B` and `B → A` separately.\n\n## `↔` as an assumption\n\nYou can break down an assumption of the form `h : A ↔ B` using `obtain ⟨h₁, h₂⟩ := h` into its two components\n`h₁ : A → B` and `h₂ : B → A`.\nHowever, you can also refer directly to these components with `h.mp` and `h.mpr`.\n(The abbreviation `mp` stands for “modus ponens”.)"
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Function.LeftInverse",
+    "display": "LeftInverse",
+    "doc": "`LeftInverse g f` means `g ∘ f = id`, or more exactly:\n`∀ x, g (f x) = x`, as can be seen with `unfold`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Function.IsFixedPt",
+    "display": "IsFixedPt",
+    "doc": "For a self-mapping `f : A → A` and an element `a : A`, `IsFixedPt f a` is the expression `f a = a`.\nLook up definition with `unfold IsFixedPt`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Set.fpreimage",
+    "display": "f ⁻¹'",
+    "doc": "For a mapping `f : A → B` and a subset `T` of `B`,\n```\nf ⁻¹' T = { a | f a ∈ T}\n```\nis its preimage under `f`.\nYou write this as `f \\-1'`.\nNote the space between `f` and `\\-1'`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Set.Finite",
+    "display": "Set.Finite",
+    "doc": "For a subset `A : Set T`, `Set.Finite A` means that `A` has only a finite number of elements.\nIf `h : Set.Finite A` is given as an assumption, then `h.toFinset : Finset T` is the same subset `A`,\nbut now explicitly understood as a finite subset."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "StrictMono",
+    "display": "StrictMono",
+    "doc": "A mapping `f` is strictly monotonous, if:\n\n```\n∀ ⦃a b⦄, a < b → f a < f b\n```"
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Set.ofPred",
+    "display": "{·|·}",
+    "doc": "For a predicate `P : T → Prop`, `{ a : T | P a } : Set P` is the subset\nconsisting of all elements that satisfy the predicate.  For example,\n```\n{ n : ℕ | Even n }\n```\nis the set of even natural numbers.\nYou can simplify the statement `a ∈ { a : T | P a }`, using `simp`, to `P a` ."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Set.fimage",
+    "display": "f ''",
+    "doc": "For a mapping `f : A → B` and a subset `S` of `A`,\n```\nf '' S = {f a | a ∈ S} = {b | ∃ a ∈ S, f a = b}\n```\nis its image under `f`.  Note the space between `f` and `''`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Function.HasRightInverse",
+    "display": "Has…Inverse",
+    "doc": "`HasRightInverse f` means, that `f` has a right inverse.\n\n`HasLeftInverse f` means, that `f` has left inverse."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Set.range",
+    "display": "range",
+    "doc": "For a mapping `f : A → B`, `range f` is the full image set of `f`:\n```\nrange f = {f a | a : A}\n        = {  b | ∃ a, f a = b}\n```\nIs a diffierent notation for `f '' univ`.\n`mem_range` is useful to work with it:\n```\nx ∈ range f ↔ ∃ a, f a = b\n```"
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Finset.erase",
+    "display": "erase",
+    "doc": "For a finite subset `A : Finset T` and an element `a : T`,\n`erase A a` is another way of writing `A \\ {a}`.\nIf `a` is not in `A` at all, then obviously `erase A a = A`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Odd",
+    "display": "Odd",
+    "doc": "`Odd n` is the statement that `n : ℕ` is odd:\n```\n∃ k : ℕ, n = 2 * k + 1\n```\nYou can easily check this with `unfold Odd`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Eq",
+    "display": "=",
+    "doc": "Useful tactics for equality are: `rfl`, `rw`, `trans`"
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Set.inter",
+    "display": "∩",
+    "doc": "For two subsets `A` and `B` of `S` (i.e. `A B : Set S`), `A ∩ B` is their intersection.\n`∩` is written as `\\\\inter`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Not",
+    "display": "¬",
+    "doc": "`¬ A` is the logical negation of `A`.\nIt is implemented internally as `A → False`.  You can see this with `unfold Not`.\n\nUseful tactics are: `push Not`, `by_contra`, `contrapose`.\nYou can also apply an assumption of the form `h : ¬ A` using `apply` to the proof target `False`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Matrix.E",
+    "display": "E",
+    "doc": "`E i j` ist die `n × n`-Matrix (mit Werten in `ℝ`) mit einer `1` an\nStelle $(i, j)$ und Null überall sonst.\n\nDies ist eine spezialisierte Form der generellen `single i j (a : R)`,\nwelche auch nicht-quadratisch sein kann und einen beliebigen Wert `a` aus einem beliebigen\nRing annehmen kann. Wir benutzen hier `E` einfach als Abkürzung."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Set.preimage",
+    "display": "preimage",
+    "doc": "For a mapping `f : A → B`, `preimage f : Set B → Set A`\nis one of the induced mappings on the power sets –\nit maps a subset of `B` to the preimage `f ⁻¹' A` of this subset under `f`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "True",
+    "display": "True",
+    "doc": "The statement `True : Prop` is always true.\n\n## `True` as a proof target\n\nThe tactics `tauto` and `decide` conclude every proof with `True` as the proof target.\n\n## `True` as an assumption\n\nAs an assumption, `True` is not helpful at all."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Set",
+    "display": "Set",
+    "doc": "`A : Set T` means that `A` is a subset of `T`\n(or, more precisely, that `A` is a set consisting of elements of type `T`)."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Finset.card",
+    "display": "card",
+    "doc": "For a finite subset `A : Finset T`, `card A : ℕ` is the cardinality of `A`,\ni.e., the number of elements in `A`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Finset.Icc",
+    "display": "Icc",
+    "doc": "`Icc a b` is the closed interval $[a,b]$."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Function.Surjective",
+    "display": "Surjective",
+    "doc": "A mapping `f` is surjectiv, if:\n\n```\n∀ b, ∃ a, f a = b\n```"
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Symbol.function",
+    "display": "fun x ↦ _",
+    "doc": "The notation `fun x ↦ _` is used to define “anonymous functions.”\nFor example, `fun (x : ℤ) ↦  -x` defines the negation `ℤ → ℤ` without giving it a name.\nYou write the arrow `↦` as `\\maps` or `\\mapsto`.\nAlternatively, instead of `↦` you can use `=>`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Set.univ",
+    "display": "univ",
+    "doc": "`univ : Set T` is the “subset” consisting of *all* elements of type `T`.\n\nWith `rw [eq_univ_iff_forall]`, you convert an equation of the form `S = univ` into the\nstatement `∀ (x : T), x ∈ S`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Nat.succ",
+    "display": "succ",
+    "doc": "`succ : ℕ → ℕ` is the mapping `n ↦ n + 1`.\nIt therefore maps a natural number to its successor."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "False",
+    "display": "False",
+    "doc": "The statement `False : Prop` is always false.\n\n## `False` as proof target\n\nIf `False` is your proof target, you can try to find a contradiction in your assumptions, for example.\nOnce the contradiction is sufficiently evident, `contradiction` concludes such a proof.\n\nIf `False` is your proof goal and you have an assumption or lemma of the form `h : ¬ A` available,\nyou can use `apply h` to change the proof goal to `A`\n(because `¬ A` means `A → False`).\n\n## `False`  as an assumption\n\nIf you have `False` as an assumption, you can immediately end the proof with `contradiction`\n– because, as is well known, any other statement follows from a false statement."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "ExistsUnique",
+    "display": "∃!",
+    "doc": "Existential quantifier: If `P : A → Prop` is a predicate, then\n`∃! a : A, P a` is the statement that *exactly one* element `a` in `A` (more precisely: of type `A`)\nexists for which the statement `P a` is true.\nThe statement therefore has two parts: first, such an `a` exists, and second, `a` is unique.\n## `∃!` as a proof goal\n\nTo prove a statement of the form `∃! a : A, …`, first construct a suitable element `a` and\nthen use the `use` tactic (`use a`), usually immediately followed by `simp`.\nThe proof goal should then have the following form:\n\n`P a ∧ ∀ a' : A, P a' → a' = a`\n\nOn the left is `P a`: you still have to show that `a` has the required property.\nOn the right is the uniqueness statement: every element with this property is equal to `a`.\n\n## `∃!` as an assumption\n\nYou can prove an assumption of the form `h : ∃! a : A, P a` with\n\n```\n  obtain ⟨a, h_exists, h_unique⟩ := h\n  simp at h_unique\n```\ninto its components\n```\n   a : A\n   h_exists : P a\n   h_unique : ∀ (y : A), P y → y = a\n```\n."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Ne",
+    "display": "≠",
+    "doc": "Inequality `x ≠ y` is defined as `¬ x = y`.  You can see this with `unfold Ne`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Mem",
+    "display": "∈",
+    "doc": "For a subset `A : Set T` and an element `a` from `T` (more precisely: of type `T`), `a ∈ A` means that\n`a` is in `A`.\nFor subsets of the form `A = { a : T | P a }`, you can simplify the statement\n`a ∈ A` with `simp` to `P a`."
+  },
+  {
+    "game": "hhu-adam/robo",
+    "world": "",
+    "level": 0,
+    "name": "Function.Injective",
+    "display": "Injective",
+    "doc": "A mapping `f` is injectiv, if:\n\n```\n∀ a b, f a = f b → a = b\n```"
+  },
+  {
+    "game": "leanprover-community/nng4",
+    "world": "",
+    "level": 0,
+    "name": "Forall",
+    "display": "∀",
+    "doc": "`∀ (c : ℕ), a * d = a * c → d = c` means \"for all numbers `c`, we have …\".\n\nYou can treat this as `a * d = a * ? → d = ?` where `?` is a hole which will be filled in\nfrom context."
+  },
+  {
+    "game": "leanprover-community/nng4",
+    "world": "",
+    "level": 0,
+    "name": "Exists",
+    "display": "∃",
+    "doc": "`∃ c, b = a + c` means \"there exists a number `c` such that `b = a + c` is true.\"\n\nIn the goal, you can use the tactic `use x` to provide which `c` satisfies the\nexpression. In an assumption `h : ∃ c, b = a + c`, you can use `cases h with c hc`\nto get a `c` and a proof `hc : b = a + c`."
+  },
+  {
+    "game": "leanprover-community/nng4",
+    "world": "",
+    "level": 0,
+    "name": "Add",
+    "display": "+",
+    "doc": "`Add a b`, with notation `a + b`, is\nthe usual sum of natural numbers. Internally it is defined\nvia the following two hypotheses:\n\n* `add_zero a : a + 0 = a`\n\n* `add_succ a b : a + succ b = succ (a + b)`\n\nOther theorems about naturals, such as `zero_add a : 0 + a = a`, are proved\nby induction using these two basic theorems."
+  },
+  {
+    "game": "leanprover-community/nng4",
+    "world": "",
+    "level": 0,
+    "name": "Mul",
+    "display": "*",
+    "doc": "`Mul a b`, with notation `a * b`, is the usual\n  product of natural numbers. Internally it is\n  via two axioms:\n\n  * `mul_zero a : a * 0 = 0`\n\n  * `mul_succ a b : a * succ b = a * b + a`\n\nOther theorems about naturals, such as `zero_mul`,\nare proved by induction from these two basic theorems."
+  },
+  {
+    "game": "leanprover-community/nng4",
+    "world": "",
+    "level": 0,
+    "name": "Pow",
+    "display": "^",
+    "doc": "`Pow a b`, with notation `a ^ b`, is the usual\nexponentiation of natural numbers. Internally it is\ndefined via two axioms:\n\n* `pow_zero a : a ^ 0 = 1`\n* `pow_succ a b : a ^ succ b = a ^ b * a`\n\nNote in particular that `0 ^ 0 = 1`."
+  },
+  {
+    "game": "leanprover-community/nng4",
+    "world": "",
+    "level": 0,
+    "name": "LE",
+    "display": "≤",
+    "doc": "`a ≤ b` is *notation* for `∃ c, b = a + c`.\n\nBecause this game doesn't have negative numbers, this definition\nis mathematically valid.\n\nThis means that if you have a goal of the form `a ≤ b` you can\nmake progress with the `use` tactic, and if you have a hypothesis\n`h : a ≤ b`, you can make progress with `cases h with c hc`."
+  },
+  {
+    "game": "leanprover-community/nng4",
+    "world": "",
+    "level": 0,
+    "name": "Ne",
+    "display": "≠",
+    "doc": "`a ≠ b` is *notation* for `(a = b) → False`.\n\nThe reason this is mathematically\nvalid is that if `P` is a true-false statement then `P → False`\nis the logical opposite of `P`. Indeed `True → False` is false,\nand `False → False` is true!\n\nThe upshot of this is that you can treat `a ≠ b` in exactly\nthe same way as you treat any implication `P → Q`. For example,\nif your *goal* is of the form `a ≠ b` then you can make progress\nwith `intro h`, and if you have a hypothesis `h` of the\nform `a ≠ b` then you can `apply h at h1` if `h1` is a proof\nof `a = b`."
+  },
+  {
+    "game": "leanprover-community/nng4",
+    "world": "",
+    "level": 0,
+    "name": "MyNat",
+    "display": "ℕ",
+    "doc": "`ℕ` is the natural numbers, just called \\\"numbers\\\" in this game. It's\ndefined via two rules:\n\n* `0 : ℕ` (zero is a number)\n* `succ (n : ℕ) : ℕ` (the successor of a number is a number)\n\n## Game Implementation\n\n*The game uses its own copy of the natural numbers, called `MyNat` with notation `ℕ`.\nIt is distinct from the Lean natural numbers `Nat`, which should hopefully\nnever leak into the natural number game.*"
+  },
+  {
+    "game": "leanprover-community/nng4",
+    "world": "",
+    "level": 0,
+    "name": "Eq",
+    "display": "=",
+    "doc": "Equality states that two things are the same. `X = X` is proven by `rfl` and other\nequalities need to be brought into that form first."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "HasIntegral",
+    "display": "HasIntegral",
+    "doc": "`(f : ℝ → ℝ) (a b : ℝ) (I : ℝ) := SeqLim (fun N ↦ RiemannSum f a b N) I`\n\nA function `f : ℝ → ℝ` has integral `I` from `a` to `b` if the sequence of Riemann sums converges to `I`."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "UnifContOn",
+    "display": "UnifContOn",
+    "doc": "`(f : ℝ → ℝ) (S : Set ℝ) :=\n  ∀ ε > 0, ∃ δ > 0, ∀ x ∈ S, ∀ y ∈ S, |y - x| < δ → |f y - f x| < ε`\n\nFor any `ε > 0`, there exists a `δ > 0` such that for all `x, y ∈ S`, if `|x - y| < δ`, then `|f x - f y| < ε`."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "SeqBddBy",
+    "display": "SeqBddBy",
+    "doc": "`(a : ℕ → ℝ) (M : ℝ) := ∀ n, a n ≤ M`\n\nA sequence `a : ℕ → ℝ` is *bounded by* (`SeqBddBy` holds) `M : ℝ` if, for all `n`, `a n ≤ M`, for all `n`."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "Real_of_CauSeq",
+    "display": "Real_of_CauSeq",
+    "doc": "`{a : ℕ → ℚ} (ha : IsCauchy a) : ℝ`\n\nA sequence `a : ℕ → ℚ` that is Cauchy converges to a real number; this *is* that real number."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "IsUB",
+    "display": "IsUB",
+    "doc": "`(S : Set ℝ) (M : ℝ) : Prop := ∀ s ∈ S, s ≤ M`\n\nThe point `M` is an upper bound of the set `S` if every element `s` in `S` satisfies `s ≤ M`."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "SeriesLim",
+    "display": "SeriesLim",
+    "doc": "`(a : ℕ → ℝ) (L : ℝ) : Prop := SeqLim (Series a) L`\n\nIf a sequence `a : N → ℝ` converges to `L`,\nwe say that `SeriesLim a L` holds."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "FunContAt",
+    "display": "FunContAt",
+    "doc": "`∀ ε > 0, ∃ δ > 0, ∀ x, |x - c| < δ → |f x - f c| < ε`\n\n\nThe function `f` is continuous at `x = c`."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "SeqConv",
+    "display": "SeqConv",
+    "doc": "`(a : ℕ → ℝ) := ∃ L, SeqLim a L`\n\nA sequence `a : N → ℝ` converges (`SeqConv a` holds) if there exists some\n`L : ℝ` so that `a → L`, that is, `SeqLim a L` holds."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "Rearrangement",
+    "display": "Rearrangement",
+    "doc": "A `Rearrangement` `σ : ℕ → ℕ` is a function that is `Injective` and `Surjective`."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "AbsSeriesConv",
+    "display": "AbsSeriesConv",
+    "doc": "`(a : ℕ → ℝ) := SeriesConv (fun n ↦ |a n|)`\n\nWe say that a sequence `a : ℕ → ℝ` converges absolutely if `∑ |a n|` converges."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "Monotone",
+    "display": "Monotone",
+    "doc": "`(a : X → Y) {i j} (hij : i ≤ j) : a i ≤ a j`\n\nA sequence `a : X → Y` is said to be `Monotone` if `a n ≤ a m` whenever `n ≤ m`."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "Injective",
+    "display": "Injective",
+    "doc": "A function `f` is called `Injective` if: for all `i, j`, `f i = f j → i = j`."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "FunDeriv",
+    "display": "FunDeriv",
+    "doc": "`(f : ℝ → ℝ) (g : ℝ → ℝ) := ∀ x, FunDerivAt f (g x) x`.\n\nThe derivative of `f` is `g` everywhere."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "Finset.lefts",
+    "display": "Finset.lefts",
+    "doc": "`(s : Finset (α ⊕ β)) : Finset α`\n\nThe `lefts` of a finite set `s` of elements from the disjoint union `α ⊕ β` is the finite set of all elements from `α` that appear in `s`."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "FunCont",
+    "display": "FunCont",
+    "doc": "`∀ x, FunContAt f x`\n\nThe function `f` is continuous on all of `ℝ`."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "IsClosed",
+    "display": "IsClosed",
+    "doc": "`(S : Set ℝ) : Prop := IsOpen Sᶜ`\n\nA set is closed if its complement is open."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "Surjective",
+    "display": "Surjective",
+    "doc": "A function `f : X → Y` called `Surjective` if: for all `y : Y`, `∃ x : X` so that `f x = y`."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "UnBddPeaks",
+    "display": "UnBddPeaks",
+    "doc": "`(a : ℕ → X) := ∀ k, ∃ n > k, IsAPeak a n`\n\nWe say that a sequence `a : ℕ → X` (where `X` is `ℚ` or `ℝ`)\nsatisfies `UnBddPeaks a`, if its set of peaks is unbounded."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "FunLimAt",
+    "display": "FunLimAt",
+    "doc": "`∀ ε > 0, ∃ δ > 0, ∀ x ≠ c, |x - c| < δ → |f x - L| < ε`\n\n  A function `f` has limit `L` at `x = c`."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "IsCauchy",
+    "display": "IsCauchy",
+    "doc": "`(a : ℕ → X) : Prop := ∀ (ε : X), 0 < ε → ∃ N : ℕ, ∀ n ≥ N, ∀ m ≥ n, |a m - a n| < ε`\n\nFor a sequence `a : ℕ → X` (where `X` could be `ℚ` or `ℝ`) is said to satisfy `IsCauchy` (that is, the sequence \\\"is Cauchy\\\") if: for every `ε > 0`, there exists `N : ℕ` such that for all `n ≥ N` and `m ≥ n`, we have `|a m - a n| < ε`."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "SeriesConv",
+    "display": "SeriesConv",
+    "doc": "`(a : ℕ → ℝ) : Prop := SeqConv (Series a)`\n\nThe Series of a sequence `a : N → ℝ` converges if the sequence of its partial sums converges."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "Series",
+    "display": "Series",
+    "doc": "`(a : ℕ → ℝ) : ℕ → ℝ := fun n ↦ ∑ k ∈ range n, a k`\n\nGiven a sequence `a : ℕ → ℝ`, the `Series a` is the sequence of its partial sums."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "if",
+    "display": "if then else",
+    "doc": "If you have a proposition `P`, you can say `if P then x else y`."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "range",
+    "display": "range",
+    "doc": "`range N`\n\nFor a natural number `N`, `range N` represents the numbers from\n`0` to `N-1` (there are `N` of them).\n\nUsage: `∑ k ∈ range N, k = N * (N + 1) / 2`."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "FunDerivAt",
+    "display": "FunDerivAt",
+    "doc": "`FunLimAt (fun h ↦ (f (c + h) - f c) / h) L 0`\n\nThe derivative of `f` at `x = c` is `L`."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "SeqBdd",
+    "display": "SeqBdd",
+    "doc": "`(a : ℕ → X) := ∃ M > 0, ∀ n, |a n| ≤ M`\n\n  A sequence `a : N → X` (where `X` could be `ℚ` or `ℝ`) is bounded (`SeqBdd` holds) if there exists some positive\n`M : X` so that `|a n| ≤ M`, for all `n`."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "IntegrableOn",
+    "display": "IntegrableOn",
+    "doc": "`(f : ℝ → ℝ) (a b : ℝ) := ∃ I, HasIntegral f a b I`\n\nA function `f : ℝ → ℝ` is `IntegrableOn` the interval `a` to `b` if there exists some `I` so that the integral $\\\\int_a^b f(x)dx$ converges and equals `I`."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "SeqLim",
+    "display": "SeqLim",
+    "doc": "`(a : ℕ → ℝ) (L : ℝ) := ∀ ε > 0, ∃ N : ℕ, ∀ n ≥ N, |a n - L| < ε`\n\nFor a sequence `a : ℕ → ℝ` and a real number `L : ℝ`, we say that `SeqLim a L` holds if: for every `ε > 0`, there exists `N : ℕ` such that for all `n ≥ N`, we have `|a n - L| < ε`."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "IsAPeak",
+    "display": "IsAPeak",
+    "doc": "`(a : ℕ → X) (n : ℕ) := ∀ m > n, a m ≤ a n`\n\nFor a sequence `a : ℕ → X` (where `X` is `ℚ` or `ℝ`) and `n : ℕ`, we say that `IsAPeak a n` if: `∀ m > n, a m ≤ a n`."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "IsOpen",
+    "display": "IsOpen",
+    "doc": "`(S : Set ℝ) : Prop := ∀ x ∈ S, ∃ r > 0, Ball x r ⊆ S`\n\nA set is open if for every point `x` in the set, there exists a radius `r > 0` such that the ball of radius `r` centered at `x` is entirely contained within the set."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "IsLUB",
+    "display": "IsLUB",
+    "doc": "`(S : Set ℝ) (L : ℝ) : Prop := IsUB S L ∧ ∀ M, IsUB S M → L ≤ M`\n\nThe point `L` is a least upper bound (supremum) of the set `S` if `L` is an upper bound of `S`, and for any other upper bound `M` of `S`, we have `L ≤ M`."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "IsCompact",
+    "display": "IsCompact",
+    "doc": "`IsCompact (S : Set ℝ) : Prop :=\n  ∀ (ι : Type) (xs : ι → ℝ) (δs : ι → ℝ), (∀ i, 0 < δs i) → (S ⊆ ⋃ i, Ball (xs i) (δs i)) →\n    ∃ (V : Finset ι), S ⊆ ⋃ i ∈ V, Ball (xs i) (δs i)`\n\nA set `S` is compact if for every cover of `S` by balls, there exists a finite subcover."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "Subseq",
+    "display": "Subseq",
+    "doc": "`(σ : ℕ → ℕ) := ∀ i j, i < j → σ i < σ j`\n\nA sequence `σ : ℕ → ℕ` is a *subsequence* if `∀ i j, i < j → σ (i) < σ (j)`."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "Antitone",
+    "display": "Antitone",
+    "doc": "`(a : X → Y) {i j} (hij : i ≤ j) : a j ≤ a i`\n\nA sequence `a : X → Y` is said to be `Antitone` if `a m ≤ a n` whenever `n ≤ m` (note that `n` and `m` were reversed)."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "UnifConv",
+    "display": "UnifConv",
+    "doc": "`(f : ℕ → ℝ → ℝ) (F : ℝ → ℝ) :=\n∀ ε > 0, ∃ N, ∀ n ≥ N, ∀ x, |f n x - F x| < ε`\n\nThe sequence `f : ℕ → ℝ → ℝ` of functions converges uniformly to `F : ℝ → ℝ`."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "RiemannSum",
+    "display": "RiemannSum",
+    "doc": "`(f : ℝ → ℝ) (a b : ℝ) (N : ℕ) :=\n  (b - a) / N * ∑ i ∈ range N, f (a + (i + 1) * (b - a) / N)`\n\n\nThe Riemann sum of `f` from `a` to `b` with `N` subintervals."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "Type",
+    "display": "Type",
+    "doc": "A `Type` is an arbitrary mathematical object."
+  },
+  {
+    "game": "alexkontorovich/realanalysisgame",
+    "world": "",
+    "level": 0,
+    "name": "Ball",
+    "display": "Ball",
+    "doc": "`Ball (x : ℝ) (r : ℝ) : Set ℝ := Ioo (x - r) (x + r)`\n\nA ball of radius `r` centered at `x` is the open interval `(x - r, x + r)`."
+  },
+  {
+    "game": "djvelleman/stg4",
+    "world": "",
+    "level": 0,
+    "name": "Not",
+    "display": "¬",
+    "doc": "`¬P` means \"it is not the case that `P`\".  To enter the symbol `¬`,\ntype `\\not`.\n\n### If your goal is `¬P`\n\nYou may be able to use the `push Not` tactic to reexpress the goal as an equivalent\npositive statement.  If not, then a good strategy is to use proof by contradiction.  The\ntactic `by_contra h` will introduce the assumption `h : P`, and set the goal to be `False`.\n\n### If you have an assumption `h : ¬P`\n\nYou may be able to use the tactic `push Not at h` to reexpress this assumption as an equivalent\npositive statement.  Lean treats `¬P` as meaning `P → False`, so if you also have `hP : P`,\nthen `h hP` will be a proof of `False`.  That means that if you are doing a proof by\ncontradiction, so your goal is `False`, then `exact h hP` will close the goal."
+  },
+  {
+    "game": "djvelleman/stg4",
+    "world": "",
+    "level": 0,
+    "name": "Set.sInter",
+    "display": "⋂₀",
+    "doc": "`⋂₀ F` is the intersection of the family of sets `F`.  To enter the symbol `⋂₀`, type `\\I0`."
+  },
+  {
+    "game": "djvelleman/stg4",
+    "world": "",
+    "level": 0,
+    "name": "Forall",
+    "display": "∀",
+    "doc": "If `P x` represents a statement about an unspecified object `x`, then `∀ x, P x` means\n\"for all `x`, `P x` is true\".  To enter the symbol `∀`, type `\\forall`.\n\n### If your goal is `∀ x, P x`\n\nThe tactic `intro t` will introduce a new object `t` into the proof, and set the goal to be `P t`.\nBe sure to use a variable `t` that is not already being used to stand for some object.\n\n### If you have an assumption `h : ∀ x, P x`\n\nIf `a` stands for some object, then `h a` is a proof of `P a`.  Note that `a` must be the\nright *type* of object.  For example, if `x` stands for an object in the universe `U`, then\n`a` must have type `U`; if `x` stands for a set of objects from the universe `U`, then `a` must\nhave type `Set U`."
+  },
+  {
+    "game": "djvelleman/stg4",
+    "world": "",
+    "level": 0,
+    "name": "Exists",
+    "display": "∃",
+    "doc": "If `P x` represents a statement about `x`, then `∃ x, P x` means \"there is at least one\n`x` such that `P x` is true\".  To enter the symbol `∃`, type `\\exists`.\n\n### If your goal is `∃ x, P x`\n\nIf you have `h : P a`, for some object `a`, then `Exists.intro a h` is a proof of `∃ x, P x`,\nso `exact Exists.intro a h` will close the goal.\nIf you think `P a` is true, but you don't yet have a proof of it, then `apply Exists.intro a`\nwill set `P a` as your goal.  The tactic `use a` does the same thing, but it also tries to\nprove `P a`; if it doesn't succeed, then it leaves `P a` as a goal for you to prove.\n\n### If you have an assumption `h : ∃ x, P x`\n\nThe tactic `obtain ⟨w, hw⟩ := h` will\nintroduce a new object `w` and a new assumption `hw : P w` into the proof.  To enter the\nangle brackets `⟨ ⟩`, type either `\\<` and `\\>` or `\\langle` and `\\rangle`."
+  },
+  {
+    "game": "djvelleman/stg4",
+    "world": "",
+    "level": 0,
+    "name": "Set.Subset",
+    "display": "⊆",
+    "doc": "`A ⊆ B` means that `A` is a subset of `B`.  To enter the symbol `⊆`,\ntype `\\sub`."
+  },
+  {
+    "game": "djvelleman/stg4",
+    "world": "",
+    "level": 0,
+    "name": "Set",
+    "display": "{ }",
+    "doc": "If `a` denotes some object, then `{a}` denotes the set whose only element is `a`; such a set\nis called a *singleton* set.  Similarly, if `a` and `b` denote objects, then `{a, b}` denotes\nthe set whose elements are `a` and `b`, and nothing else.  (Similar notation can be used to\ndenote a set containing any finite list of objects.  All of the objects in the list must\nhave the same type; if the objects have type `U`, then the set has type `Set U`.)\n\nThere is another way to define sets.  If `P x` is a statement about an\nunspecified object `x`, then `{x | P x}` denotes the set of all values of `x` that make `P x`\ncome out true.  This is often called *set-builder notation*."
+  },
+  {
+    "game": "djvelleman/stg4",
+    "world": "",
+    "level": 0,
+    "name": "Implies",
+    "display": "→",
+    "doc": "`P → Q` means \"if `P` then `Q`\".  You can enter the symbol `→` by typing `\\imp`.\n\n### If your goal is `P → Q`\n\nThe tactic `intro h` will introduce the new assumption `h : P` into the proof, and set the goal\nto be `Q`.  Be sure to use an identifier `h` that is not already being used to stand for\nsome assumption.\n\n### If you have an assumption `h : P → Q`\n\nIf you also have `hP : P`, then `h hP` is a proof of `Q`."
+  },
+  {
+    "game": "djvelleman/stg4",
+    "world": "",
+    "level": 0,
+    "name": "Set.Mem",
+    "display": "∈",
+    "doc": "`x ∈ A` means that `x` is an element of `A`.  To enter the symbol `∈`, type\n`\\mem` or `\\in`.  `x ∉ A` means that `x` is not an element of `A`.  To enter the\nsymbol `∉`, type `\\notin` or `\\inn`."
+  },
+  {
+    "game": "djvelleman/stg4",
+    "world": "",
+    "level": 0,
+    "name": "Set.sUnion",
+    "display": "⋃₀",
+    "doc": "`⋃₀ F` is the union of the family of sets `F`.  To enter the symbol `⋃₀`, type `\\U0`."
+  },
+  {
+    "game": "djvelleman/stg4",
+    "world": "",
+    "level": 0,
+    "name": "And",
+    "display": "∧",
+    "doc": "`P ∧ Q` means \"`P` and `Q`\".  To enter the symbol `∧`, type `\\and`.\n\n### If your goal is `P ∧ Q`\n\nIf you have `hP : P` and `hQ : Q`, then `And.intro hP hQ` is a proof of `P ∧ Q`,\nso `exact And.intro hP hQ` will close the goal.\nIf you don't yet have proofs of `P` and `Q`, then `apply And.intro` will set `P` and `Q`\nas separate goals.  In this situation, the tactic `constructor` has the same effect as\n`apply And.intro`.\n\n### If you have an assumption `h : P ∧ Q`\n\nLean will recognize `h.left` as a proof of `P` and `h.right` as a proof of `Q`."
+  },
+  {
+    "game": "djvelleman/stg4",
+    "world": "",
+    "level": 0,
+    "name": "Set.union",
+    "display": "∪",
+    "doc": "If `A` and `B` are sets, then `A ∪ B` is the union of `A` and `B`.\nTo enter the symbol `∪`, type `\\union`."
+  },
+  {
+    "game": "djvelleman/stg4",
+    "world": "",
+    "level": 0,
+    "name": "Or",
+    "display": "∨",
+    "doc": "`P ∨ Q` means \"`P` or `Q` or both\".  To enter the symbol `∨`, type `\\or`.\n\n### If your goal is `P ∨ Q`\n\nIf you have `hP : P`, then `Or.inl hP` is a proof of `P ∨ Q`, so `exact Or.inl hP`\nwill close the goal.  Similarly, if you have `hQ : Q`, then `Or.inr hQ` is a proof\nof `P ∨ Q`.  If you don't have a proof of either `P` or `Q`, but you think you know\nwhich one is true, then you can use `apply Or.inl` to set the goal to be `P`, or\n`apply Or.inr` to set the goal to be `Q`.  Alternatively, the tactic `left` will have\nthe same effect as `apply Or.inl`, and `right` will have the same effect as\n`apply Or.inr`.\n\n### If you have an assumption `h : P ∨ Q`\n\nA good strategy would be to use proof by cases.  The tactic `rcases h with hP | hQ`\nwill break the proof into two cases.  In case 1, the assumption `h` is replaced by\n`hP : P `, and in case 2 it is replaced by `hQ : Q`.  In both cases, you must prove\nthe goal."
+  },
+  {
+    "game": "djvelleman/stg4",
+    "world": "",
+    "level": 0,
+    "name": "Iff",
+    "display": "↔",
+    "doc": "`P ↔ Q` means \"`P` if and only if `Q`\".  You can enter the symbol `↔` by typing `\\iff`.\n\n### If your goal is `P ↔ Q`\n\nIf `P` and `Q` are definitionally equivalent, then `rfl` will close the goal.\nIf you have `h1 : P → Q` and `h2 : Q → P`, then `Iff.intro h1 h2` is a proof of `P ↔ Q`,\nso `exact Iff.intro h1 h2` will close the goal.\nIf you don't yet have proofs of `P → Q` and `Q → P`, then `apply Iff.intro` will set `P → Q`\nand `Q → P` as your goals.  In this situation, the tactic `constructor` has the same effect as\n`apply Iff.intro`.\n\n### If you have an assumption `h : P ↔ Q`\n\nLean will recognize `h.mp` as a proof of `P → Q` and `h.mpr` as a proof of `Q → P`.  You may\nalso find it helpful to use `h` in the `rewrite` tactic."
+  },
+  {
+    "game": "djvelleman/stg4",
+    "world": "",
+    "level": 0,
+    "name": "Set.compl",
+    "display": "ᶜ",
+    "doc": "If `A` is a of objects from the universe `U`, then `Aᶜ` is the complement of `A`; that is,\n`Aᶜ` is the set of objects from `U` that are not elements of `A`.  You can enter the symbol `ᶜ`\nby typing `\\compl` or `\\^c`."
+  },
+  {
+    "game": "djvelleman/stg4",
+    "world": "",
+    "level": 0,
+    "name": "Set.inter",
+    "display": "∩",
+    "doc": "If `A` and `B` are sets, then `A ∩ B` is the intersection of `A` and `B`.\nTo enter the symbol `∩`, type `\\inter` or `\\cap`."
+  },
+  {
+    "game": "trequetrum/lean4game-logic",
+    "world": "",
+    "level": 0,
+    "name": "GameLogic.iff_def",
+    "display": "↔",
+    "doc": "# Biconditional\n## Introduction\nAn “If and only if” can be introduced with the `iff_intro` theorem. Biconditionals and conjunctions can both be constructed using the angle bracket notation as well.\n### Examples\n```\n-- Assumptions\nh₁ : P → Q\nh₂ : Q → P\n-- Each new term is evidence for P ↔ Q\n-- Explicit Constructer, no annotations needed\nhave h₁ := iff_intro h₁ h₂\nhave h₂ := iff_intro (mp := h₁) (mpr := h₂)\n-- Implicit Constructuer, annotations based on context\n-- Type these angle brackets with “\\<” and “\\>”\nhave h₆ : P ↔ Q := ⟨h₁, h₂⟩\nhave h₇ := (⟨h₁, h₂⟩ : P ↔ Q)\n```\n## Elimination\nAn “If and only if” like `h : P ↔ Q` can be reduced in two ways:\n1. Aquire evidence for `P → Q` using `iff_mp h` or `h.mp`\n2. Aquire evidence for `Q → P` using `iff_mpr h` or `h.mpr`\n## Rewrite\nBiconditionals let you use the `rewrite` tactic to change goals or assumptions."
+  },
+  {
+    "game": "trequetrum/lean4game-logic",
+    "world": "",
+    "level": 0,
+    "name": "GameLogic.FunIntro",
+    "display": "→ intro",
+    "doc": "# `fun _ => _`\nYou can create evidence for an implication by defining the appropriate function.\n- `have h₁ : P → P := fun p : P => p`\n- `have h₂ : P ∧ Q → P := fun h : P ∧ Q => h.left`\n\nGenerally, you don't need to repeat the types when they're obvious from the context.\n- `have h₁ : P → P := fun p => p`\n- `have h₂ : P ∧ Q → P := fun h => h.left`\n\n# Unicode:\n- `fun` can be written as `λ`\n- `=>` can be written as `↦`\n----\n- `have h₁ : P → P := λp ↦ p`\n- `have h₂ : P ∧ Q → P := λh ↦ h.left`"
+  },
+  {
+    "game": "trequetrum/lean4game-logic",
+    "world": "",
+    "level": 0,
+    "name": "GameLogic.or_def",
+    "display": "∨",
+    "doc": "# Disjunction\n## Introduction\nAn “Or” like `h : P ∨ Q` can be introduced in two ways:\n1. If you have `p : P`, you can use `or_inl p`\n2. If you have `q : Q`, you can use `or_inr q`\n\nIn either case, remember that the other type in your disjunction must be inferable in context or supplied as part of the expression. For example: `(or_inl p : P ∨ Q)`\n## Elimination\nAn “Or” like `h : P ∨ Q` can be be eliminated if both P and Q imply the same proposition. In this example, P or Q implies R:\n```\n-- Assumptions\npvq: P ∨ Q\npr : P → R\nqr : Q → R\n-- Goal: R\nexact or_elim pvq pr qr\n```"
+  },
+  {
+    "game": "trequetrum/lean4game-logic",
+    "world": "",
+    "level": 0,
+    "name": "GameLogic.Precedence",
+    "display": "Precedence",
+    "doc": "# Remembering Algebra\nIn math class, you may have learned an acronym like BEDMAS or PEMDAS to remember the precedence of operators in your math expressions:\n1. Brackets (or Parentheses)\n2. Exponents\n3. Division or Multiplication\n4. Addition or Subtraction\n\nThese rules exist for the logical operators as well.\n# Brackets\nBrackets group or disambiguate expressions. You can think of precedence rules as deciding where brackets belong. If an operator is an infix operator, then it has an associativity as well.\n- right-associative: `P ∧ Q ∧ R` ≡ `P ∧ (Q ∧ R)`\n- left-associative: `1 + 2 + 3` ≡ `(1 + 2) + 3`\n- non-associative: `P ↔ Q ↔ R` is an error\n# High to low Precedence\nFunction application doesn't have an operator, it's just `function <space> argument`. It has max precedence and is left associative (meaning `and_intro p q` ≡ `(and_intro p) q`).\n### Propositional Operators\n| $Operator$ | $~~~Precedence$ | |\n| :---: | :---: | --- |\n| ¬ | max | |\n| ∧ | 35 | right-associative |\n| ∨ | 30 | right-associative |\n| → | 25 | right-associative |\n| ↔ | 20 | non-associative |\n| ∃ | __ | |\n| ∀ | __ | |\n### Expression Operators\n| $Operator$ | $~~~Precedence$ | |\n| :---: | :---: | --- |\n| ≫ | 85 | left-associative |\n| |> | min + 1 | right-associative |\n| <| | min | left-associative |\n### Example:\n```\n¬P ∨ Q ∧ P → Q ↔ Q ∨ R ∨ ¬S\n-- ¬ binds the tightest:\n(¬P) ∨ Q ∧ P → Q ↔ Q ∨ R ∨ (¬S)\n-- Next is ∧\n(¬P) ∨ (Q ∧ P) → Q ↔ Q ∨ R ∨ (¬S)\n-- Next is ∨, associated right\n(¬P) ∨ (Q ∧ P) → Q ↔ Q ∨ (R ∨ (¬S))\n-- The rest of ∨\n((¬P) ∨ (Q ∧ P)) → Q ↔ (Q ∨ (R ∨ (¬S)))\n-- Next is →\n(((¬P) ∨ (Q ∧ P)) → Q) ↔ (Q ∨ (R ∨ (¬S)))\n-- No more steps as this is fully disambiguated\n```\nHere's a version where you can see it aligned\n```\n   ¬P  ∨  Q ∧ P   → Q  ↔  Q ∨  R ∨  ¬S\n  (¬P) ∨  Q ∧ P   → Q  ↔  Q ∨  R ∨ (¬S)\n  (¬P) ∨ (Q ∧ P)  → Q  ↔  Q ∨  R ∨ (¬S)\n  (¬P) ∨ (Q ∧ P)  → Q  ↔  Q ∨ (R ∨ (¬S))\n ((¬P) ∨ (Q ∧ P)) → Q  ↔ (Q ∨ (R ∨ (¬S)))\n(((¬P) ∨ (Q ∧ P)) → Q) ↔ (Q ∨ (R ∨ (¬S)))\n```"
+  },
+  {
+    "game": "trequetrum/lean4game-logic",
+    "world": "",
+    "level": 0,
+    "name": "GameLogic.false_def",
+    "display": "False",
+    "doc": "# False\nThis is a proposition for which there can never be any evidence. If your assumptions lead you to evidence for `False`, then your assumptions are inconsitent and you can use `false_elim` to deduce any proposition you like."
+  },
+  {
+    "game": "trequetrum/lean4game-logic",
+    "world": "",
+    "level": 0,
+    "name": "GameLogic.and_def",
+    "display": "∧",
+    "doc": "# Conjunction\n## Introduction\nAn “And” can be introduced with the `and_intro` theorem. Conjunctions and biconditionals can both be constructed using the angle bracket notation as well.\n### Examples\n```\n-- Assumptions\np : P\nq : Q\n-- Each new term is evidence for P ∧ Q\n-- Explicit Constructer, no annotations needed\nhave h₁ := and_intro p q\nhave h₂ := and_intro (left := p) (right := q)\n-- Implicit Constructuer, annotations based on context\n-- Type these angle brackets with “\\<” and “\\>”\nhave h₆ : P ∧ Q := ⟨p,q⟩\nhave h₇ := (⟨p,q⟩ : P ∧ Q)\n```\n## Elimination\nAn “And” like `h : P ∧ Q` can be reduced in two ways:\n1. Aquire evidence for `P` using `and_left h` or `h.left`\n2. Aquire evidence for `Q` using `and_right` or `h.right`"
+  },
+  {
+    "game": "trequetrum/lean4game-logic",
+    "world": "",
+    "level": 0,
+    "name": "GameLogic.AsciiTable",
+    "display": "Unicode Table",
+    "doc": "### **Logic Constants & Operators**\n| $Name~~~$ | $Ascii~~~$ | $Unicode$ | $Unicode Cmd$ |\n| --- | :---: | :---: | --- |\n| True | `True` |  |  |\n| False | `False` |  |  |\n| Not | `Not` | ¬ | `\\n` `\\not` `\\neg` `\\lnot` |\n| And | `/` | ∧ | `\\and` `\\an` `\\wedge` |\n| Or | `\\/` | ∨ | `\\v` `\\or` `\\vee` |\n| Implies | `->` | → | `\\r` `\\imp` `\\->` `\\to` `\\r-` `\\rightarrow` |\n| Iff | `<->` | ↔ | `\\iff` `\\lr-` `\\lr` `\\<->` `\\leftrightarrow` |\n| For All | `foral` | ∀ | `\\all` `\\forall` |\n| Exists | `exists` | ∃ | `\\ex` `\\exists` |\n\n### **Anonymous Function**\nExample:\nAn anonymous function that swaps a conjunction\n```\n-- Ascii\nfun h : P ∧ Q => and_intro (and_right h) (and_left h)\n-- Unicode\nλh : P ∧ Q ↦ ⟨h.right, h.left⟩\n```\n| $Ascii~~~$ | $Unicode~~~$ | $Unicode Cmd$ |\n| --- | :---: | --- |\n| `fun` | λ | `\\fun` `\\la` `\\lambda` `\\lamda` `\\lam` `\\Gl` |\n| `=>` | ↦ | `\\map` `\\mapsto` |\n\n### **Other Unicode**\n| $Name$ | $Unicode~~~$ | $Unicode Cmd$ |\n| --- | :---: | --- |\n| Angle brackets | ⟨ ⟩ | `\\<` `\\>` `\\langle` `\\rangle` |\n| Subscript Numbers | ₁ ₂ ₃ ... | `\\1` `\\2` `\\3` ... |\n| Left Arrow | ← | `\\l` `\\leftarrow` `\\gets` `\\<-` |\n| Turnstyle | ⊢ | `\\│-` `\\entails` `\\vdash` `\\goal` |"
+  },
+  {
+    "game": "trequetrum/lean4game-logic",
+    "world": "",
+    "level": 0,
+    "name": "GameLogic.FunElim",
+    "display": "→ elim",
+    "doc": "# Function Application/Implication Elimination\n`P → Q` is propostion given to functions from evidence of `P` to evidence of `Q`.\n# Juxtaposition\nJuxtaposition just means “to place next to each other,” which is what we'll do to give a parameter to a function.\n### Example\n```\n-- Assumptions\ne₁ : P\ne₂ : Q\nGoal:\nP ∧ Q\n```\n----\n```\nexact (and_intro e₁ e₂)\n```\n### Example\n```\n-- Assumptions\na : A\nh₁ : A → B\n-- Goal\nB\n```\n---\n```\nexact (h₁ a)\n```\nTakes `h₁` and applies `a` to it."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "ReintroductionToProofs.Prod.components",
+    "display": "components",
+    "doc": "For types `X`, `A`, and `B`, `Prod.components : (X → A × B) → (X → A) × (X → B)` decomposes a function into a product type into its component functions."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Bool.not",
+    "display": "not",
+    "doc": "The negation function `Bool.not : Bool → Bool` sends the boolean `false` to `true` and `true` to `false`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Or.inr",
+    "display": "inr",
+    "doc": "For propositions `P` and `Q`, `Or.inr` is a proof that `Q → (P ∨ Q)`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Bool",
+    "display": "Bool",
+    "doc": "The type `Bool` is the type of booleans. It contains two elements, denoted `false` and `true`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Bool.false",
+    "display": "false",
+    "doc": "There is an element of type `Bool` called `Bool.false`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Function.surjective",
+    "display": "surjective",
+    "doc": "A function `f : A → B` is *surjective* if `∀ y : B, ∃ x : A, f x = y`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Function.invertible",
+    "display": "invertible",
+    "doc": "A function `f : A → B` is *invertible* if `∃ g : B → A, (∀ a : A, g (f a) = a) ∧ (∀ b : B, f (g b) = b)`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Function.curry",
+    "display": "curry",
+    "doc": "For any types `A`, `B`, and `C`, `Function.curry : (A × B → C) → (A → B → C)` is the function that sends `f : A × B → C` to the function that sends `a : A` and `b : B` to `f ⟨a, b⟩ : C`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Nat.pred",
+    "display": "pred",
+    "doc": "The function `Nat.pred : ℕ → ℕ` is defined by recursion to send `0` to `0` and `succ n` to `n`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Classical.choose",
+    "display": "choose",
+    "doc": "Given a proof `h : ∃ a : A, P a` for some `P : A → Prop`, the axiom of choice selects an element\n`h.choose : A`. The theorem `h.choose_spec` then proves the proposition `P (h.choose)`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "neg",
+    "display": "¬",
+    "doc": "`¬ P`, read as &ldquo; not `P`&rdquo; is an abbreviation for `P → False`. Use `\\neg` to type `¬`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Function.swap",
+    "display": "swap",
+    "doc": "For any types `A`, `B`, and `C` and function `f : A → B → C`, `Function.swap f : B → A → C` is the function that carries `b : B` and `a : A` to `f a b : C`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Nat.zero",
+    "display": "zero",
+    "doc": "An introduction rule for the type of natural numbers defines an element which may be written in Lean `0 : ℕ` or `zero : ℕ `."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Equiv",
+    "display": "≃",
+    "doc": "For types `A` and `B`, `A ≃ B` is the type of equivalences between `A` and `B`. Its elements have the form `⟨f, g, α, β⟩ : A ≃ B` where `f : A → B`, `g : B → A`, `α : ∀ a : A, g (f a) = a`, and `β : ∀ b : B, f (g b) = b`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Prod.fst",
+    "display": "fst",
+    "doc": "For any types `A` and `B`, `Prod.fst : A × B → A` is the function that sends `p : A × B` to its first coordinate `p.1 : A`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Function.bijective",
+    "display": "bijective",
+    "doc": "A function is *bijective* if it is both injective and surjective."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Bool.and",
+    "display": "and",
+    "doc": "The function `and : Bool → Bool → Bool` captures the logical operation of conjunction."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Or.inl",
+    "display": "inl",
+    "doc": "For propositions `P` and `Q`, `Or.inl` is a proof that `P → (P ∨ Q)`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "«∃»",
+    "display": "∃",
+    "doc": "For a family of propositions `P : A → Prop`, `∃ x : A, P x` is the proposition that asserts that there is some element `a : A` so that `P a` is true. An element of `∃ x : A, P x` may be thought of as a *dependent pair* `⟨a, p_a⟩` where the first component specifies an element `a : A` while the second component specifies a proof `p_a : P a` of the corresponding proposition `P a`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "ReintroductionToProofs.Sum.lift",
+    "display": "lift",
+    "doc": "For types `A`, `B`, and `C`, `Sum.lift : (A → C) → (B → C) → (A ⊕ B → C)` combines a pair of functions of types `A → C` and `B → C` to define a single function of type `A ⊕ B → C`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Empty",
+    "display": "Empty",
+    "doc": "The empty type `Empty` has no introduction rules. It is an inductive type, meaning that it is in some sense *freely generated* by the elements provided by its introduction rules. In this case, this means that the elimination rule provides a canonical function `Empty.elim : Empty → A` valued in any type `A`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Prop",
+    "display": "Prop",
+    "doc": "The type `Prop` is the type of propositions."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "«∀»",
+    "display": "∀",
+    "doc": "For a family of propositions `P : A → Prop`, `∀ x : A, P x` is the proposition that asserts that `P a` is true for\nevery element `a : A`. Elements `h : ∀ x : A, P x` can be thought of as *dependent functions* that carry an arbitrary element `a : A` to a proof `h a` of the proposition `P a`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Bool.true",
+    "display": "true",
+    "doc": "There is an element of type `Bool` called `Bool.true`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Function.injective",
+    "display": "injective",
+    "doc": "A function `f : A → B` is *injective* if `∀ x y : A, f x = f y → x = y`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Function.uncurry",
+    "display": "uncurry",
+    "doc": "For any types `A`, `B`, and `C`, `Function.uncurry : (A → B → C) → (A × B → C)` is the function that sends `f : A → B → C` to the function that sends `p : A × B` to `f p.1 p.2 : C`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "True",
+    "display": "True",
+    "doc": "The proposition `True` has a canonical element `⟨⟩ : True`, which may be typed using `\\<>`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "circ",
+    "display": "∘",
+    "doc": "Given functions `f : A → B` and `g : B → C`, the *composite function* `g ∘ f : A → C` is defined to send `x : A` to the element `g (f x)`. *Composition* itself defines a function `Function.comp : (B → C) → (A → B) → (A → C)` between function types."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Bool.or",
+    "display": "or",
+    "doc": "The function `or : Bool → Bool → Bool` captures the logical operation of disjunction."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Prod.snd",
+    "display": "snd",
+    "doc": "For any types `A` and `B`, `Prod.snd : A × B → B` is the function that sends `p : A × B` to its second coordinate `p.2 : B`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Empty.elim",
+    "display": "Empty.elim",
+    "doc": "For any type `A`, there is a function `Empty.elim : Empty → A` expressing the elimination rule of the empty type."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Unit",
+    "display": "Unit",
+    "doc": "The unit type `Unit` has a single canonical element, written `()`. The notation `⟨⟩`, typed `\\<>`, denotes the same element."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Sum.swap",
+    "display": "swap",
+    "doc": "For types `A` and `B`, the function `Sum.swap : A ⊕ B → B ⊕ A` is defined to send elements of the form `Sum.inl a` to `Sum.inr a` and elements of the form `Sum.inr b` to `Sum.inl b`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Nat",
+    "display": "ℕ",
+    "doc": "The type of natural numbers is denoted `ℕ`. It is an inductive type freely generated by `0: ℕ` and the function `succ : ℕ → ℕ` taking each natural number to its successor."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "iff",
+    "display": "↔",
+    "doc": "`P ↔ Q`, read as &ldquo;`P` if and only if `Q`&rdquo; is an abbreviation for `(P → Q) ∧ (Q → P)`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Sum.inl",
+    "display": "inl",
+    "doc": "For types `A` and `B`, the function `Sum.inl : A → A ⊕ B` can be used to include elements of type `A` as elements of the coproduct type `A ⊕ B`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Nat.add",
+    "display": "+",
+    "doc": "The binary addition function `ℕ → ℕ → ℕ` is called `Nat.add m n`, with notation `m + n`. This is the usual sum of natural numbers, defined via the following two hypotheses:\n\n`add_zero m : m + 0 = m`\n\n`add_succ m n : m + succ n = succ (m + n)`\n\nOther theorems about naturals, such as `add_assoc a b c : (a + b) + c = a + (b + c)`, are proved by induction using these two basic theorems.\""
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "ReintroductionToProofs.Sum.components",
+    "display": "components",
+    "doc": "For types `A`, `B`, and `C`, `Sum.components : (A ⊕ B → C) → (A → C) × (B → C)` decomposes a function out of a coproduct type into its component functions."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Nat.succ",
+    "display": "succ",
+    "doc": "An introduction rule for the type of natural numbers defines the *successor function* `succ : ℕ → ℕ`, which sends each natural number `n` to `n + 1`. Note,\nhowever, that formally speaking, addition is defined in terms of the successor and not the other way around."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Type.Type",
+    "display": "Type",
+    "doc": "The type `Type` is the type of types at the smallest universe level."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "id",
+    "display": "id",
+    "doc": "For a type `A`, `id : A → A` is the function defined by sending `a : A` to `a : A`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "False",
+    "display": "False",
+    "doc": "The proposition `False` has no elements."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "ReintroductionToProofs.Prod.lift",
+    "display": "lift",
+    "doc": "For types `X`, `A`, and `B`, `Prod.lift : (X → A) × (X → B) → (X → A × B)` combines a pair of functions of types `X → A` and `X → B` to define a single function of type `X → A × B`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Sum.inr",
+    "display": "inr",
+    "doc": "For types `A` and `B`, the function `Sum.inr : B → A ⊕ B` can be used to include elements of type `B` as elements of the coproduct type `A ⊕ B`."
+  },
+  {
+    "game": "emilyriehl/reintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Prod.swap",
+    "display": "swap",
+    "doc": "For types `A` and `B`, the function `Prod.swap : A × B → B × A` can be thought of as the function that sends a pair `⟨a, b⟩` to the pair `⟨b, a⟩`."
+  },
+  {
+    "game": "jadabouhawili/knightsandknaves-lean4game",
+    "world": "",
+    "level": 0,
+    "name": "Not",
+    "display": "¬",
+    "doc": "## Implication defintion\n`¬P` is equivalent to `P → False`\n\nGiven\n```\nhnP : ¬P\n```\n`unfold Not at hnP` will result in:\n```\nhnP : P → False\n```\n\n## Truth table\n$\n\\begin{array}{|c|c|}\n\\hline\nP & ¬P \\\\\\\\\n\\hline\nT & F \\\\\\\\\n\\hline\nF & T \\\\\\\\\n\\hline\n\\end{array}\n$\n\nNotice that this definition is an implication and that the truth table with `¬P` and the truth table with `P → False` are identical.\n\n## `¬P` as the goal\nWhat this means is that to prove `¬P`, we assume `P` and derive a contradiction, i.e. constructing an object of type `False`.\nIn other words, having `¬P` as a goal, you have to start the proof with `intro` because you are proving an implication."
+  },
+  {
+    "game": "jadabouhawili/knightsandknaves-lean4game",
+    "world": "",
+    "level": 0,
+    "name": "logic_and",
+    "display": "and",
+    "doc": "`∧` read as 'and'\nTruth table:\n\n# Truth table\n\nThe only way to introduce the symbol `∧` i.e prove a statement involving `∧` is to use the\n`And.intro` introduction rule which requires a proof of `P` and a proof of `Q`.\n\nWe can conclude from this that `P ∧ Q` is true in only one case: when `P` is true and `Q` is true. It is false otherwise\n\nIn truth table form, this looks like:\n\n$$\n\\\\begin{array}{|c|c|c|}\n\\\\hline\nx=2 & y=6 & x=2 ∧ y=6 \\\\\\\\\\\\\\\\\n\\\\hline\nT & T & T \\\\\\\\\\\\\\\\\n\\\\hline\nT & F & F \\\\\\\\\\\\\\\\\n\\\\hline\nF & T & F \\\\\\\\\\\\\\\\\n\\\\hline\nF & F & F \\\\\\\\\\\\\\\\\n\\\\hline\n\\\\end{array}\n$$\n\nRestart the level and use these two alternative techniques to solve it:\n- Moreover, instead of `And.intro hP hQ` you can use the notation `\\\\<hP,hQ\\\\>` which means the same thing."
+  },
+  {
+    "game": "jadabouhawili/knightsandknaves-lean4game",
+    "world": "",
+    "level": 0,
+    "name": "exactlyOneIsKnave",
+    "display": "exactlyOneIsKnave",
+    "doc": "(missing)"
+  },
+  {
+    "game": "jadabouhawili/knightsandknaves-lean4game",
+    "world": "",
+    "level": 0,
+    "name": "Islander.isKnave",
+    "display": "isKnave",
+    "doc": "For an Islander `A`,\n```\nisKnave A : Prop\n```\nor\n```\nA.isKnave : Prop\n```\nis the proposition that `A` is a knave."
+  },
+  {
+    "game": "jadabouhawili/knightsandknaves-lean4game",
+    "world": "",
+    "level": 0,
+    "name": "DSLKnightsKnaves",
+    "display": "DSL Knights and Knaves",
+    "doc": "The setting is an island.\nEvery islander will make a statement. There are two types of islanders, 'knights' that always tell the truth, and 'knaves' that always lie.\n\nWe give english statements and their corresponding translation to lean.\n\nGiven an islander `A`\n\n`A` is a knight\n```\nA.isKnight\n```\n\n`A` is a knave\n```\nA.isKnave\n```\n\n`A` is either a knight or a knave\n```\nisKnight_or_isKnave (A : Islander)\n: A.isKnight or A.isKnave\n```\n\nKnights always tell the truth.\n```\nknight_said\n: (A said P) → A.isKnight → P\nsaid_knight\n: (A said P) →  P → A.isKnight\n```\n\nKnaves always lie.\n```\nknave_said\n: (A said P) →  A.isKnave → ¬P\nsaid_knave\n: (A said P) →  ¬P → A.isKnave\n```\n\nSince knights always tell the truth and knaves always lie, no islander can be both a knight and a knave. `A` is not a knight and a knave at the same time. This is represented as:\n```\nnot_isKnight_and_isKnave (A : Islander)\n: ¬ (A.isKnight ∧ A.isKnave)\n```\n\nThe objective is to conclude who is a knight and who is a knave, based on the statements of several inhabitants. This will be done using logical reasoning."
+  },
+  {
+    "game": "jadabouhawili/knightsandknaves-lean4game",
+    "world": "",
+    "level": 0,
+    "name": "PropositionalKnightsKnaves",
+    "display": "Propositional Knights and Knaves",
+    "doc": "# Representation\n\nSay we have an islander `A` who could be a knight or a knave.\n\n`A` is represented as\n```\nA : Prop\n```\nwhere having the proposition `A` being true means the islander `A` is a knight and having the proposition `A` being false means the islander `A` is a knave.\n\nNow, we intrepret having a proof of `A` as `A` being a knight, and having a proof of `¬A` as `A` being a knave.\n\n## Rules of the Game\n\nFrom this, every islander being a knight or a knave is represented as follows:\n```\nA or ¬A\n```\n\nKnights always tell the truth, so if `A` makes some statement `P` we have that `A` being a knight implies that the statement `P` is true\n```\nA → P\n```\nMoreover, the statement `P` being true means that `A` is telling the truth, i.e. is a knight\n```\nP → A\n```\nwhich can be combined as\n```\nA ↔ P\n```\n\nSimilarly for `A` being a knave which implies that the statement `P` is false\n```\n¬A → ¬P\n```\nMoreover, the statement `P` being false means that `A` is lying, i.e. is a knave\n```\n¬P → ¬A\n```\nwhich are combined as\n```\n¬A ↔ ¬P\n```\n\nNo islander can be a knight and a knave at the same time because\n```\nA ∧ ¬A\n```\nis false.\n\nThis representation captures the rules of the knights and knaves puzzle which are:\n- Every islander is either a knight or a knave\n- No islander is both a knight and a knave at the same time\n- Knights always tell the truth, knaves always lie."
+  },
+  {
+    "game": "jadabouhawili/knightsandknaves-lean4game",
+    "world": "",
+    "level": 0,
+    "name": "Nat",
+    "display": "ℕ",
+    "doc": "*(lean docstring)*\\\nThe natural numbers, starting at zero.\n\nThis type is special-cased by both the kernel and the compiler, and overridden with an efficient\nimplementation. Both use a fast arbitrary-precision arithmetic library (usually\n[GMP](https://gmplib.org/)); at runtime, `Nat` values that are sufficiently small are unboxed."
+  },
+  {
+    "game": "jadabouhawili/knightsandknaves-lean4game",
+    "world": "",
+    "level": 0,
+    "name": "Islander.isKnight",
+    "display": "isKnight",
+    "doc": "For an Islander `A`,\n```\nisKnight A : Prop\n```\nor\n```\nA.isKnight : Prop\n```\nis the proposition that `A` is a knight."
+  },
+  {
+    "game": "jadabouhawili/knightsandknaves-lean4game",
+    "world": "",
+    "level": 0,
+    "name": "logic_or",
+    "display": "or",
+    "doc": "`∨`\n\n# Truth Table\n$\n\\begin{array}{|c|c|c|}\n\\hline\nP & Q & \\text{P or Q} \\\\\\\\\n\\hline\nT & T & T \\\\\\\\\n\\hline\nT & F & T \\\\\\\\\n\\hline\nF & T & T \\\\\\\\\n\\hline\nF & F & F \\\\\\\\\n\\hline\n\\end{array}\n$\n\nFrom the truth table, we can see that if one of `P`,`Q` is true then `P ∨ Q` is true.\n\nTherefore, if we have `P or Q` as our goal, it is enough to prove `P` or to prove `Q`.\n\nHaving `P or Q` as the goal, you can tell Lean that you want to prove the left side by simply typing `left` or the right side by simply typing `right`.\n\n`left` and `right` tactics are used instead of the `Or.inl` and `Or.inr` introduction rules stated here [#Or](https://leanprover-community.github.io/mathlib4_docs/Init/Prelude.html#Or)"
+  },
+  {
+    "game": "jadabouhawili/knightsandknaves-lean4game",
+    "world": "",
+    "level": 0,
+    "name": "Iff",
+    "display": "↔",
+    "doc": "## Truth Table\n`P ↔ Q`  is defined as `(P → Q) ∧ (Q → P)`.\n\nIts truth table looks like the folowing:\n$\n\\begin{array}{|c c|c c|c|}\n\\hline\nP & Q & P → Q & Q → P & P ↔ Q \\\\\\\\\n\\hline\nT & T & T & T & T \\\\\\\\\n\\hline\nT & F & F & T & F \\\\\\\\\n\\hline\nF & T & T & F & F \\\\\\\\\n\\hline\nF & F & T & T & T \\\\\\\\\n\\hline\n\\end{array}\n$\n\nSo, `P ↔ Q` is true when `P,Q` are true or `P,Q` are false, i.e. when `P` and `Q` have the same truth value. Therefore, `P` and `Q` are equivalent from a truth value perspective regardless what the statement of `P` and of `Q` is.\n\n## Extracting Each Implication\n```\nh : P ↔ Q\nh.mp : P → Q\nh.mpr : Q → P\n```\n`h.mp` is the forward direction and `h.mpr` is the backward direction.\n\n## `P ↔ Q` is `P = Q`\nSince `P`, `Q` have the same truth value, they can be used interchangeably.\nYou can think of `P ↔ Q` as `P = Q` and use `rw` in the same way you would if there was an actual `=` in the expression.\n\nFor example:\n```\nh : P ↔ Q\nhP : P\n```\nDoing `rw [h] at hP` results in:\n```\nh : P ↔ Q\nhP : Q\n```"
+  },
+  {
+    "game": "jadabouhawili/knightsandknaves-lean4game",
+    "world": "",
+    "level": 0,
+    "name": "Prop",
+    "display": "Prop",
+    "doc": "You can think of a proposition as a statement that is either true or false (obviously, it can't be both at the same time).\n\nMoreover, these statements are denoted by a symbol like `P`,`Q`,`R`.\n\nFor an object of type `P` where `P` is of type Prop, i.e. `h : P` where `P : Prop`, `h` would be a proof or a witness that `P` is true.\n\n# Constructing new propositions from old ones\nThe atomic propositions in the compound proposition `p ∧ q` are : `p`, `q`. Of course, `p ∧ q` can be used to construct more complicated propositions.\n\n## Connecting Propositions With A Logical Connective\nThis truth value depends on the truth value of the propositions it was built out of and the rules of the logical connective. This is clearly illustrated in a truth table.\n\n# Truth table\nThe truth table of a logical connective illustrates the rule for that logical connective, i.e. the truth value of the compound statement depending on the truth value of the propositions it connects."
+  },
+  {
+    "game": "jadabouhawili/knightsandknaves-lean4game",
+    "world": "",
+    "level": 0,
+    "name": "False",
+    "display": "False",
+    "doc": "Proving `False` means deriving a contradiction.\n\nA contradiction is when `P` and `¬P` are both true. We say that `P` and `¬P` contradict each other.\n\n# Principle of explosion, from `False` anything follows.\nThis principle asserts that if you have contradictory assumptions then you can prove anything.\n```\nhP: P\nhnP: ¬P\n```\nSince `hnP : ¬P` is `P → False`, we can obtain `hnP hP : False`.\n\nMoreover, we know that `False.elim : False → Q` for any `Q : Prop` and so `False.elim (hnP hP) : Q`. (using `contradiction` would close the goal as well, without having to use `False.elim`)\n\n\n\nProving `False` is what's usually called deriving a contradiction, and note that to prove `False` you would first need to have a proof `P`, and a proof of `¬P`, i.e. `P → False`.\n\nMoreover, having a proof of `P` and a proof of `¬P` means you have contradictory theorems. If so, then `contradiction` will close any goal without having to prove `False` first.\n\nIf you were able to prove `False`, then the `contradiction` tactic will prove the goal regardless what the goal is because 'from `False`, anything follows'."
+  },
+  {
+    "game": "jadabouhawili/knightsandknaves-lean4game",
+    "world": "",
+    "level": 0,
+    "name": "imp",
+    "display": "→",
+    "doc": "Logical implication `P → Q` is made up of two components:\n- The premise, which in this case is `P`\n- The conclusion, which in this case is `Q`\n\n`P → Q` is read as 'If P is true, then Q is true.\n\n# Truth table\n$\n\\begin{array}{|c|c|c|}\n\\hline\nP & Q & P → Q \\\\\\\\\n\\hline\nT & T & T \\\\\\\\\n\\hline\nT & F & F \\\\\\\\\n\\hline\nF & T & T \\\\\\\\\n\\hline\nF & F & T \\\\\\\\\n\\hline\n\\end{array}\n$\n\nA statement `P → Q` is false when `P` is true and `Q` false, it's true otherwise.\n\n# Implication as a function\nWhat logical implication does is that it takes evidence or proof for `P` and transforms it returning a proof of `Q`.\nThe truth of `P` IMPLIES the truth of `Q`. A proof of `P` IMPLIES a proof of `Q`.\n\nIn other words, it acts like a function. If you give `P → Q` a proof of `P`, you get a proof of `Q`.\n\n`P → Q` acts like a function. It takes a proof of `P` and returns a proof of `Q`.\n\nGiven `hPQ : P → Q` `hP : P`, `hPQ hP` is a proof of Q"
+  },
+  {
+    "game": "zrtmrh/linearalgebragame",
+    "world": "",
+    "level": 0,
+    "name": "linear_independent_v",
+    "display": "linear_independent_v",
+    "doc": "`linear_independent_v` means that a set of vectors is linearly independent. To say a set `S : Set V`\nis linearly independent, we write `linear_independent_v K V S`. This is defined that any finite set of scalar\nmultiples of vectors in `S` that sum to `0` must all be `0`. It is written in Lean as\n\n```\ndef linear_independent_v (S : Set V) : Prop :=\n∀ (s : Finset V) (f : V → K),\n(↑s ⊆ S) → (Finset.sum s (fun v ↦ f v • v) = 0) → (∀ v ∈ s, f v = 0)\n```\n\nNote that we use `Finset` here, which means that even though `S` can be infinite, `s` must be finite."
+  },
+  {
+    "game": "zrtmrh/linearalgebragame",
+    "world": "",
+    "level": 0,
+    "name": "orthogonal",
+    "display": "orthogonal",
+    "doc": "`orthogonal` is how we say vectors are orthogonal. The syntax is `orthogonal v w`. This means that the\ninner product of `v` and `w` is `0`. In Lean, we define it by saying\n\n```\ndef orthogonal (u v : V) : Prop := ⟪u, v⟫ = (0 : ℂ)\n```"
+  },
+  {
+    "game": "zrtmrh/linearalgebragame",
+    "world": "",
+    "level": 0,
+    "name": "range_v",
+    "display": "range_v",
+    "doc": "`range_v K V W T` is the set of all possible outputs of T."
+  },
+  {
+    "game": "zrtmrh/linearalgebragame",
+    "world": "",
+    "level": 0,
+    "name": "null_space_v",
+    "display": "null_space_v",
+    "doc": "`null_space_v T` is the set of vectors that T maps to zero."
+  },
+  {
+    "game": "zrtmrh/linearalgebragame",
+    "world": "",
+    "level": 0,
+    "name": "injective_v",
+    "display": "injective_v",
+    "doc": "`injective_v K V W T` means T is one-to-one."
+  },
+  {
+    "game": "zrtmrh/linearalgebragame",
+    "world": "",
+    "level": 0,
+    "name": "VectorSpace",
+    "display": "Vector Space",
+    "doc": "A vector space is a space over a field K with an abelian group V. In this game, `VectorSpace K V`\nis an educational alias for Mathlib's `Module K V` over a field. It has four main properties:\n- Distributivity over vector addition,\n- Distributivity over scalar addition,\n- Associativity of scalar multiplication,\n- Identity scalar acting as identity.\n\nThese properties can be found in the theorems tab as \"smul_add\", \"add_smul\", \"mul_smul\", and \"one_smul\",\nas well as the educational versions \"smul_add_explicit\", \"add_smul_explicit\", etc."
+  },
+  {
+    "game": "zrtmrh/linearalgebragame",
+    "world": "",
+    "level": 0,
+    "name": "InnerProductSpace_v",
+    "display": "Inner Product Space",
+    "doc": "`InnerProductSpace_v` is how we define inner products. An `InnerProductSpace_v` is another class, similar\nto how a `VectorSpace` is a class, and it defines a function `inner` that takes two elements of `V`\nand gives an element of `ℂ`. `inner` can also be written as `⟪v, w⟫`. An InnerProductSpace must be a\nvector space with field `K = ℂ`, and the inner product must satisfy five axioms: First, any vector's inner product\nwith itself must be a nonnegative real number. Secondly, a vector's inner product with itself must\nequal zero if and only if the vector is itself 0. The third and fourth axioms are that you can distribute\nvector addition and commute vector multiplication through the first element of the product. Lastly, the\ninner product has conjugate symmetry, that is that `⟪u, v⟫ = conj ⟪v, u⟫. The Lean code defining this is\n\n```\nclass InnerProductSpace_v (V : Type) [AddCommGroup V] [VectorSpace ℂ V] where\n  inner : V → V → ℂ\n\n  -- 1. Positivity: ⟨v,v⟩ is real and non-negative\n  inner_self_im_zero : ∀ (v : V), (inner v v).im = 0\n  inner_self_nonneg : ∀ (v : V), 0 ≤ (inner v v).re\n\n  -- 2. Definiteness: ⟨v,v⟩ = 0 iff v = 0\n  inner_self_eq_zero : ∀ (v : V), inner v v = 0 ↔ v = 0\n\n  -- 3. Additivity in first slot: ⟨u + v, w⟩ = ⟨u, w⟩ + ⟨v, w⟩\n  inner_add_left : ∀ (u v w : V), inner (u + v) w = inner u w + inner v w\n\n  -- 4. Homogeneity in first slot: ⟨a • v, w⟩ = a * ⟨v, w⟩\n  inner_smul_left : ∀ (a : ℂ) (v w : V), inner (a • v) w = a * inner v w\n\n  -- 5. Conjugate symmetry: ⟨v, w⟩ = conj(⟨w, v⟩)\n  inner_conj_symm : ∀ (v w : V), inner v w = conj (inner w v)\n```"
+  },
+  {
+    "game": "zrtmrh/linearalgebragame",
+    "world": "",
+    "level": 0,
+    "name": "surjective_v",
+    "display": "surjective_v",
+    "doc": "`surjective_v K V W T` means T is onto."
+  },
+  {
+    "game": "zrtmrh/linearalgebragame",
+    "world": "",
+    "level": 0,
+    "name": "isSubspace",
+    "display": "isSubspace",
+    "doc": "A subspace is a subset of a vector space that acts similarly to a vector space itself. It has three\nmain properties:\n- Nonempty: a subspace cannot be empty\n- Closure under addition: adding any two elements of a subspace should remain in that subspace\n- Closure under scalar multiplication: scaling any vector in a subspace should remanin in that subspace\n\nSubspaces are formalized by having the `isSubspace` proposition, which simply combines the three\nproperties into one proposition."
+  },
+  {
+    "game": "zrtmrh/linearalgebragame",
+    "world": "",
+    "level": 0,
+    "name": "is_linear_combination",
+    "display": "is_linear_combination",
+    "doc": "`is_linear_combination` is how we define a vector `x` to be a linear combination of some set `S ⊆ V`.\nTo say this, we write `is_linear_combination K V S x`. It is defined by the existance of some set `s ⊆ S`,\nand a function `f : V → K`, such that `x` is the sum over `s` of `f(v) • v`."
+  },
+  {
+    "game": "zrtmrh/linearalgebragame",
+    "world": "",
+    "level": 0,
+    "name": "Finset.sum",
+    "display": "Finset.sum",
+    "doc": "`Finset.sum` is how we define summing over a set. It uses Mathlib's `Finset` Type, which means that we\ncan only sum over arbitrary finite sets. The syntax is as follows: With a additive group or field `K`, some Type `T`,\nsome `s : Finset T`, and some `f : T → K`, `Finset.sum s (fun x => f x)` sums `f x` over all `x ∈ s`."
+  },
+  {
+    "game": "zrtmrh/linearalgebragame",
+    "world": "",
+    "level": 0,
+    "name": "norm_v",
+    "display": "Norm",
+    "doc": "`norm_v` is how we define vector norms. It can also be written as `‖v‖`. We define the norm of a vector\n`v` as the square root of it's inner product with itself. The lean code defining this is\n\n```\ndef norm_v (v : V) : ℝ := Real.sqrt ⟪v, v⟫.re\n```"
+  },
+  {
+    "game": "zrtmrh/linearalgebragame",
+    "world": "",
+    "level": 0,
+    "name": "is_linear_map_v",
+    "display": "is_linear_map_v",
+    "doc": "`is_linear_map_v K V W T` means T preserves addition and scalar multiplication."
+  },
+  {
+    "game": "zrtmrh/linearalgebragame",
+    "world": "",
+    "level": 0,
+    "name": "isomorphism_v",
+    "display": "isomorphism_v",
+    "doc": "`isomorphism_v K V W T` means T is a bijective linear map."
+  },
+  {
+    "game": "zrtmrh/linearalgebragame",
+    "world": "",
+    "level": 0,
+    "name": "span",
+    "display": "span",
+    "doc": "The span of a set of vectors `S`, denoted `span K V S` is the set of all vectors that are a linear\ncombination of `S`. It is represented in Lean as\n\n``` { x : V | is_linear_combination K V S x } ```"
+  },
+  {
+    "game": "k88-b/numbertheorygame",
+    "world": "",
+    "level": 0,
+    "name": "Dvd.dvd",
+    "display": "a ∣ b",
+    "doc": "**Divisibility ($a \\mid b$)**\n\nWe say that an integer $a$ **divides** an integer $b$ (written as $a \\mid b$) if $b$ is a multiple of $a$.\nFormally, this means there exists some integer $k$ such that:\n$$b = a \\cdot k$$\n\n**Intuition:**\nThinking of $a \\mid b$ as \"$b$ can be built entirely out of copies of $a$\" often makes it easier to reason about than the formal existential statement.\n\n**Examples:**\n* $3 \\mid 12$ is true because $12 = 3 \\cdot 4$ (here our witness is $k = 4$).\n* $5 \\mid -15$ is true because $-15 = 5 \\cdot (-3)$ (here $k = -3$).\n* $7 \\mid 0$ is true because $0 = 7 \\cdot 0$ (here $k = 0$).\n* $4 \\mid 14$ is **false**, because there is no integer $k$ that makes $14 = 4 \\cdot k$.\n\n**How it works in Lean:**\nWhen you see $a \\mid b$ in your goal, Lean translates this under the hood to an \"exists\" statement: `∃ k, b = a * k`.\nTo prove it, you must provide the exact value of $k$ using the `use` tactic (for example, `use 4`).\n\n*(To type the divides symbol `∣`, type `\\mid` or `\\|` and press Space!)*"
+  },
+  {
+    "game": "k88-b/numbertheorygame",
+    "world": "",
+    "level": 0,
+    "name": "IsGCD",
+    "display": "IsGCD(a, b) d",
+    "doc": "**The Greatest Common Divisor, Bézout-style**\n\nIn this game, we say $d$ **is a greatest common divisor** of $a$ and $b$ — written `IsGCD(a, b) d` — if **two** conditions hold together:\n\n1. $d$ is a **common divisor**: $d \\mid a$ and $d \\mid b$.\n2. $d$ can be written as a **Bézout combination**: there exist integers $x, y$ such that $a \\cdot x + b \\cdot y = d$.\n\n$$\\text{IsGCD}(a, b) d \\iff (d \\mid a \\land d \\mid b) \\land \\exists x, y \\in \\mathbb{Z},\\ a x + b y = d$$\n\n**Intuition:**\nWorking with \"largest\" directly is awkward in Lean: comparing sizes doesn't play well with negative numbers, and proving something is *the* biggest usually means comparing it to every other common divisor one at a time. The Bézout condition sidesteps all of that. It turns out (and you will prove it in the very next level!) that *any* $d$ satisfying condition 2, together with condition 1, is automatically bigger than every other common divisor — for free, with a short proof. So instead of taking \"greatest\" as the definition, we derive it as a theorem.\n\nThis definition alone does not force $d \\geq 0$ or force $d$ to be unique. In this game we will always keep a specific, non-negative witness in mind.\n\n**Examples:**\n* `IsGCD(2, 3) 1`, since $1 \\mid 2$, $1 \\mid 3$, and $2 \\cdot (-1) + 3 \\cdot 1 = 1$.\n* `IsGCD(12, 18) 6`, since $6 \\mid 12$, $6 \\mid 18$, and $12 \\cdot (-1) + 18 \\cdot 1 = 6$.\n* `IsGCD(2, 3) (-1)` is *also* technically true, up to sign — in this game we always keep the non-negative witness in mind.\n\n**How it works in Lean:**\nWhen you see `IsGCD(a, b) d` in your goal, `unfold IsGCD` reveals the raw conjunction: `(d ∣ a ∧ d ∣ b) ∧ ∃ x y, a * x + b * y = d`. Use `constructor` to split the outer `∧`, and `use` to supply the Bézout witnesses.\n\nThe notation `IsGCD(a, b) d` is just syntactic sugar to make the goals easier to read. When writing your own code (for example, when defining a new hypothesis with `have`), you need to use the standard Lean syntax without parentheses or commas: `IsGCD a b d`, as in `have h : IsGCD a b d`.\n\nTo work with this definition, use: `unfold IsGCD`"
+  },
+  {
+    "game": "k88-b/numbertheorygame",
+    "world": "",
+    "level": 0,
+    "name": "ModEq",
+    "display": "a ≡ b (mod m)",
+    "doc": "**Modular Congruence ($a \\equiv b \\pmod m$)**\n\nWe say that $a$ is **congruent** to $b$ modulo $m$ if their difference $(a - b)$ is a multiple of $m$.\nFormally, it means $m$ divides $(a - b)$:\n$$m \\mid (a - b)$$\n\n**Intuition:**\nThis is a mathematical way of saying that $a$ and $b$ leave the *same remainder* when divided by $m$. Think of a clock: 15:00 and 3:00 point to the same place because $15 \\equiv 3 \\pmod{12}$.\n\n**Examples:**\n* $17 \\equiv 5 \\pmod{12}$ because $12 \\mid (17 - 5)$, which simplifies to $12 \\mid 12$.\n* $23 \\equiv 2 \\pmod 7$ because $7 \\mid (23 - 2)$, which is $7 \\mid 21$.\n* $10 \\equiv 0 \\pmod 5$ because $5 \\mid (10 - 0)$, which is $5 \\mid 10$.\n\n**How it works in Lean:**\nWe created a custom notation $a \\equiv b \\pmod m$ to represent a function called `ModEq`. When you see this notation in your goal or hypotheses, you can use the `unfold ModEq` tactic. This will strip away the formatting and reveal the underlying divisibility statement: `m ∣ a - b`.\n\nTo work with this definition, use: `unfold ModEq`\n\n*(To type the congruence symbol `≡`, type `\\==` and press Space)*"
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "ReintroductionToProofs.Prod.components",
+    "display": "components",
+    "doc": "For types `X`, `A`, and `B`, `Prod.components : (X → A × B) → (X → A) × (X → B)` decomposes a function into a product type into its component functions."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Bool.not",
+    "display": "not",
+    "doc": "The negation function `Bool.not : Bool → Bool` sends the boolean `false` to `true` and `true` to `false`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Or.inr",
+    "display": "inr",
+    "doc": "For propositions `P` and `Q`, `Or.inr` is a proof that `Q ⇒ (P ∨ Q)`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Bool",
+    "display": "Bool",
+    "doc": "The type `Bool` is the type of booleans. It contains two elements, denoted `false` and `true`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Bool.false",
+    "display": "false",
+    "doc": "There is an element of type `Bool` called `Bool.false`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Function.surjective",
+    "display": "surjective",
+    "doc": "A function `f : A → B` is *surjective* if `∀ y : B, ∃ x : A, f x = y`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "ReintroductionToProofs.Equiv",
+    "display": "≃",
+    "doc": "For types `A` and `B`, `A ≃ B` is the type of equivalences between `A` and `B`. Its elements have the form `⟨f, g, α, β⟩ : A ≃ B` where `f : A → B`, `g : B → A`, `α : ∀ a : A, g (f a) = a`, and `β : ∀ b : B, f (g b) = b`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Function.invertible",
+    "display": "invertible",
+    "doc": "A function `f : A → B` is *invertible* if `∃ g : B → A, (∀ a : A, g (f a) = a) ∧ (∀ b : B, f (g b) = b)`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Function.curry",
+    "display": "curry",
+    "doc": "For any types `A`, `B`, and `C`, `Function.curry : (A × B → C) → (A → B → C)` is the function that sends `f : A × B → C` to the function that sends `a : A` and `b : B` to `f ⟨a, b⟩ : C`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Nat.pred",
+    "display": "pred",
+    "doc": "The function `Nat.pred : ℕ → ℕ` is defined by recursion to send `0` to `0` and `succ n` to `n`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Classical.choose",
+    "display": "choose",
+    "doc": "Given a proof `h : ∃ a : A, P a` for some `P : A → Prop`, the axiom of choice selects an element\n`h.choose : A`. The theorem `h.choose_spec` then proves the proposition `P (h.choose)`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "neg",
+    "display": "¬",
+    "doc": "`¬ P`, read as &ldquo; not `P`&rdquo; is an abbreviation for `P ⇒ False`. Use `\\\\not` to type `¬`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Nat.zero",
+    "display": "zero",
+    "doc": "An introduction rule for the type of natural numbers defines an element which may be written in Lean `0 : ℕ` or `zero : ℕ `."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Function.swap",
+    "display": "swap",
+    "doc": "For any types `A`, `B`, and `C` and function `f : A → B → C`, `Function.swap f : B → A → C` is the function that carries `b : B` and `a : A` to `f a b : C`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Prod.fst",
+    "display": "fst",
+    "doc": "For any types `A` and `B`, `Prod.fst : A × B → A` is the function that sends `p : A × B` to its first coordinate `p.1 : A`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Function.bijective",
+    "display": "bijective",
+    "doc": "A function is *bijective* if it is both injective and surjective."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Bool.and",
+    "display": "&&",
+    "doc": "The function `Bool.and : Bool → Bool → Bool`, written `x && y`, captures the logical operation of conjunction."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Or.inl",
+    "display": "inl",
+    "doc": "For propositions `P` and `Q`, `Or.inl` is a proof that `P ⇒ (P ∨ Q)`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "«∃»",
+    "display": "∃",
+    "doc": "For a family of propositions `P : A → Prop`, `∃ x : A, P x` is the proposition that asserts that there is some element `a : A` so that `P a` is true. An element of `∃ x : A, P x` may be thought of as a *dependent pair* `⟨a, p_a⟩` where the first component specifies an element `a : A` while the second component specifies a proof `p_a : P a` of the corresponding proposition `P a`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "ReintroductionToProofs.Sum.lift",
+    "display": "lift",
+    "doc": "For types `A`, `B`, and `C`, `Sum.lift : (A → C) → (B → C) → (A ⊕ B → C)` combines a pair of functions of types `A → C` and `B → C` to define a single function of type `A ⊕ B → C`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Empty",
+    "display": "Empty",
+    "doc": "The empty type `Empty` has no introduction rules. It is an inductive type, meaning that it is in some sense *freely generated* by the elements provided by its introduction rules. In this case, this means that the elimination rule provides a canonical function `Empty.elim : Empty → A` valued in any type `A`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "«∀»",
+    "display": "∀",
+    "doc": "For a family of propositions `P : A → Prop`, `∀ x : A, P x` is the proposition that asserts that `P a` is true for\nevery element `a : A`. Elements `h : ∀ x : A, P x` can be thought of as *dependent functions* that carry an arbitrary element `a : A` to a proof `h a` of the proposition `P a`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Bool.true",
+    "display": "true",
+    "doc": "There is an element of type `Bool` called `Bool.true`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Function.injective",
+    "display": "injective",
+    "doc": "A function `f : A → B` is *injective* if `∀ x y : A, f x = f y ⇒ x = y`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Function.uncurry",
+    "display": "uncurry",
+    "doc": "For any types `A`, `B`, and `C`, `Function.uncurry : (A → B → C) → (A × B → C)` is the function that sends `f : A → B → C` to the function that sends `p : A × B` to `f p.1 p.2 : C`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "True",
+    "display": "True",
+    "doc": "The proposition `True` has a canonical element `⟨⟩ : True`, which may be typed using `\\<>`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "circ",
+    "display": "∘",
+    "doc": "Given functions `f : A → B` and `g : B → C`, the *composite function* `g ∘ f : A → C` is defined to send `x : A` to the element `g (f x)`. *Composition* itself defines a function `Function.comp : (B → C) → (A → B) → (A → C)` between function types."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Bool.or",
+    "display": "||",
+    "doc": "The function `Bool.or : Bool → Bool → Bool`, written `x || y`, captures the logical operation of disjunction."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Prod.snd",
+    "display": "snd",
+    "doc": "For any types `A` and `B`, `Prod.snd : A × B → B` is the function that sends `p : A × B` to its second coordinate `p.2 : B`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Empty.elim",
+    "display": "Empty.elim",
+    "doc": "For any type `A`, there is a function `Empty.elim : Empty → A` expressing the elimination rule of the empty type."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Unit",
+    "display": "Unit",
+    "doc": "The unit type `Unit` has a single canonical element, written `()`. The notation `⟨⟩`, typed `\\<>`, denotes the same element."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Sum.swap",
+    "display": "swap",
+    "doc": "For types `A` and `B`, the function `Sum.swap : A ⊕ B → B ⊕ A` is defined to send elements of the form `Sum.inl a` to `Sum.inr a` and elements of the form `Sum.inr b` to `Sum.inl b`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Nat",
+    "display": "ℕ",
+    "doc": "The type of natural numbers is denoted `ℕ`. It is an inductive type freely generated by `0: ℕ` and the function `succ : ℕ → ℕ` taking each natural number to its successor."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "iff",
+    "display": "⇔",
+    "doc": "`P ⇔ Q`, read as &ldquo;`P` if and only if `Q`&rdquo; is an abbreviation for `(P ⇒ Q) ∧ (Q ⇒ P)`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Sum.inl",
+    "display": "inl",
+    "doc": "For types `A` and `B`, the function `Sum.inl : A → A ⊕ B` can be used to include elements of type `A` as elements of the coproduct type `A ⊕ B`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Nat.add",
+    "display": "+",
+    "doc": "The binary addition function `ℕ → ℕ → ℕ` is called `Nat.add m n`, with notation `m + n`. This is the usual sum of natural numbers, defined via the following two hypotheses:\n\n`add_zero m : m + 0 = m`\n\n`add_succ m n : m + succ n = succ (m + n)`\n\nOther theorems about naturals, such as `add_assoc a b c : (a + b) + c = a + (b + c)`, are proved by induction using these two basic theorems.\""
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "ReintroductionToProofs.Sum.components",
+    "display": "components",
+    "doc": "For types `A`, `B`, and `C`, `Sum.components : (A ⊕ B → C) → (A → C) × (B → C)` decomposes a function out of a coproduct type into its component functions."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Nat.succ",
+    "display": "succ",
+    "doc": "An introduction rule for the type of natural numbers defines the *successor function* `succ : ℕ → ℕ`, which sends each natural number `n` to `n + 1`. Note,\nhowever, that formally speaking, addition is defined in terms of the successor and not the other way around."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Type.Type",
+    "display": "Type",
+    "doc": "The type `Type` is the type of types at the smallest universe level."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "id",
+    "display": "id",
+    "doc": "For a type `A`, `id : A → A` is the function defined by sending `a : A` to `a : A`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "False",
+    "display": "False",
+    "doc": "The proposition `False` has no elements."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "ReintroductionToProofs.Prod.lift",
+    "display": "lift",
+    "doc": "For types `X`, `A`, and `B`, `Prod.lift : (X → A) × (X → B) → (X → A × B)` combines a pair of functions of types `X → A` and `X → B` to define a single function of type `X → A × B`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Sum.inr",
+    "display": "inr",
+    "doc": "For types `A` and `B`, the function `Sum.inr : B → A ⊕ B` can be used to include elements of type `B` as elements of the coproduct type `A ⊕ B`."
+  },
+  {
+    "game": "emilyriehl/verbosereintroductiontoproofs",
+    "world": "",
+    "level": 0,
+    "name": "Prod.swap",
+    "display": "swap",
+    "doc": "For types `A` and `B`, the function `Prod.swap : A × B → B × A` can be thought of as the function that sends a pair `⟨a, b⟩` to the pair `⟨b, a⟩`."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Cslib.LTS",
+    "display": "LTS",
+    "doc": "`Cslib.LTS State Label` is a labelled transition system: a relation\n`Tr : State → Label → State → Prop`. Unlike an automaton it may offer several transitions for\nthe same label, or none, which is what makes it the right model for a program whose steps can\nbe blocked or can choose."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Cslib.LTS.MTr",
+    "display": "MTr",
+    "doc": "`lts.MTr s₁ μs s₂` says there is a finite execution from `s₁` to `s₂` performing exactly the\nsequence of labels `μs`. It is built from two rules: an empty execution stays put, and one\ntransition followed by an execution is an execution."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "implTraces",
+    "display": "implTraces",
+    "doc": "`implTraces l` is the set of operation sequences the stack implementation can perform from\nstack `l`."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Cslib.Automata.DA",
+    "display": "DA",
+    "doc": "`Cslib.Automata.DA State Symbol` is a deterministic automaton: a transition function\n`tr : State → Symbol → State` together with a distinguished `start : State`.\n\nIt is CSlib's model of a machine whose next state is *determined* by the current state and the\nsymbol it reads — the operational picture of a program with no choices in it."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "scaleNonNeg",
+    "display": "scaleNonNeg",
+    "doc": "`scaleNonNeg xs` keeps the non-negative entries of `xs` and doubles them. Its contract has to\nbe assembled from the contracts of `List.filter` and `List.map`, which is the point of it."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "countOnes",
+    "display": "countOnes",
+    "doc": "`countOnes xs` counts the `true`s in `xs`, the way an ordinary program with a counter\nvariable would. The parity automaton is an *abstraction* of it: it keeps only the parity of\nthis count, which is all the answer depends on."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Cslib.LTS.Bisimilarity",
+    "display": "Bisimilarity",
+    "doc": "`Cslib.LTS.Bisimilarity lts₁ lts₂ s₁ s₂` says *some* bisimulation relates `s₁` and `s₂`. It is\nthe largest bisimulation, so exhibiting any one of them establishes it."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "room",
+    "display": "room",
+    "doc": "`room` is a transition system over a room's occupancy, with a capacity of ten. It exists to\nshow that `LTS.mtrInv_of_trInv` applies unchanged to a system it was not written for."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Cslib.LTS.TrInv",
+    "display": "TrInv",
+    "doc": "`lts.TrInv p` says `p` is preserved by *one* transition: whenever `p` holds before a step, it\nholds after it. This is the only thing you ever have to check by hand."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "total",
+    "display": "total",
+    "doc": "`total xs` is the sum of a list of natural numbers, defined by recursion from the front."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Op",
+    "display": "Op",
+    "doc": "The operations a bank account accepts: `Op.deposit n` and `Op.withdraw n`."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "List.orderedInsertM",
+    "display": "orderedInsertM",
+    "doc": "`List.orderedInsertM r a xs` is the step insertion sort repeats: walk along `xs` from the front,\ncomparing `a` with each element using the monadic comparison `r`, and put `a` in front of the\nfirst element it does not exceed. It stops comparing as soon as it has found the place."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Cslib.Algorithms.Lean.TimeM",
+    "display": "TimeM",
+    "doc": "`Cslib.Algorithms.Lean.TimeM T α` is the cost-tracking monad: a value `ret : α` paired with an\naccumulated cost `time : T`. Binding two computations adds their costs.\n\nThe costs are *annotations in a declared cost model*, not measured runtime."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "chooseEarly",
+    "display": "chooseEarly",
+    "doc": "`chooseEarly` commits to a continuation as part of the `a`. It offers an observer the same\nwords as `chooseLate` and is nevertheless not interchangeable with it."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "tokens",
+    "display": "tokens",
+    "doc": "`tokens` is a transition system over a pair of bucket contents. Nothing in its transition\nrelation mentions the total, so conservation of the total is something to be proved — and it\nis the strengthening that makes the bound on one bucket inductive."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Direct",
+    "display": "Direct",
+    "doc": "States of the specification, which produces its output immediately."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "matchEL",
+    "display": "matchEL",
+    "doc": "`matchEL` relates each state of `chooseEarly` to the state of `chooseLate` with the same\nremaining behavior. It is a simulation in that direction, and no relation is one in the other."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Cslib.FLTS.mtr",
+    "display": "mtr",
+    "doc": "`da.mtr s xs` runs the automaton `da` from state `s` over the whole word `xs`, returning the\nstate it ends in. It is CSlib's *extended* transition function, defined as\n`xs.foldl da.tr s`, so `da.mtr s [] = s` and reading `b :: xs` takes one transition and\ncontinues."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "lookupChecked",
+    "display": "lookupChecked",
+    "doc": "`lookupChecked xs i` reads the `i`-th element of `xs` and returns `none` when the index is out\nof range, so that a caller cannot mistake a failure for data."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "oddOnes",
+    "display": "oddOnes",
+    "doc": "`oddOnes xs` is an ordinary recursive Lean function returning `true` exactly when the word\n`xs` contains an odd number of `true`s. It is the *specification* against which the parity\nautomaton is checked."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "divmod",
+    "display": "divmod",
+    "doc": "`divmod a b` is the pair `(a / b, a % b)`. It exists so that one contract can talk about the\nquotient and the remainder together, which is the only way either of them is characterised."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "chooseLate",
+    "display": "chooseLate",
+    "doc": "`chooseLate` keeps both continuations open until after the `a`."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Cslib.LTS.MTrInv",
+    "display": "MTrInv",
+    "doc": "`lts.MTrInv p` says `p` is preserved by *entire executions* of any length. `TrInv` implies it,\nwhich is the point of `Cslib.LTS.mtrInv_of_trInv`."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Light",
+    "display": "Light",
+    "doc": "The four states of World 1's traffic-light controller: `green`, `yellow`, `red`, and the\nfailure state `broken`."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "cmpCost",
+    "display": "cmpCost",
+    "doc": "`cmpCost a b` compares two numbers and charges one tick. It fixes World 4's cost model: a\ncomparison costs `1`, everything else is free."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "List.Perm",
+    "display": "Perm",
+    "doc": "`xs.Perm ys` says `xs` is a permutation of `ys`: same elements, same multiplicities, possibly\ndifferent order. A sorting function must return a permutation of its input — otherwise\nreturning `[]` would be \"sorted\"."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Cslib.LTS.IsSWBisimulation",
+    "display": "IsSWBisimulation",
+    "doc": "`Cslib.LTS.IsSWBisimulation` is CSlib's convenient form of weak bisimulation: the challenge is\na single transition and the answer is a saturated one. `IsSWBisimulation.isWeakBisimulation`\nturns it into `WeakBisimilarity`."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "lookupRaw",
+    "display": "lookupRaw",
+    "doc": "`lookupRaw xs i` reads the `i`-th element of `xs`, returning `0` when the index is out of\nrange — the behavior of a language without bounds checks, modelled as a total Lean function\nwith a documented default."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "delayed",
+    "display": "delayed",
+    "doc": "`delayed` performs `d0 -τ→ d1 -out→ d2`: internal preparation, then the visible output."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "IsMaxSpec",
+    "display": "IsMaxSpec",
+    "doc": "`IsMaxSpec f` says that `f a b` is one of `a` and `b`, **and** is at least as large as both.\nUnlike `IsUpperBound` it pins its implementation down completely: every function satisfying\nit is `max`."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Cslib.Automata.Acceptor.Accepts",
+    "display": "Accepts",
+    "doc": "`Cslib.Automata.Acceptor.Accepts a xs` is the recognition condition. For a `DA.FinAcc` it\nunfolds to `a.mtr a.start xs ∈ a.accept`: run the machine over the word and ask whether it\nfinished in an accepting state. The set of accepted words is the machine's *language*."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "List.Pairwise",
+    "display": "Pairwise",
+    "doc": "`List.Pairwise r xs` says `r a b` holds for every pair of elements with `a` occurring before\n`b` in `xs`. With `r = (· ≤ ·)` it is exactly \"`xs` is sorted\"."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "parityDA",
+    "display": "parityDA",
+    "doc": "The parity automaton of World 1. It reads bits as `Bool`s, `true` for `1` and `false` for\n`0`. Its state is `true` exactly when it has read an odd number of `1`s, so `false` means even.\nReading `b` from state `s` moves it to `xor s b`, and it starts in `false`."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "account",
+    "display": "account",
+    "doc": "The bank-account transition system of World 3. States are balances (`ℤ`), labels are\noperations: `Op.deposit n` always steps, `Op.withdraw n` steps only when the balance covers\n`n`."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Gate",
+    "display": "Gate",
+    "doc": "The two operations of World 3's room: `enter` and `leave`. A `Gate` label records which\nhappened."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "specTraces",
+    "display": "specTraces",
+    "doc": "`specTraces n` is the set of operation sequences the counter specification permits from\ncount `n`."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Cslib.LTS.IsSimulation",
+    "display": "IsSimulation",
+    "doc": "`Cslib.LTS.IsSimulation lts₁ lts₂ r` says `r` is a simulation: whenever `r s₁ s₂` and `s₁`\ntakes a `μ`-step to `s₁'`, the state `s₂` can answer with a `μ`-step to some `s₂'` with\n`r s₁' s₂'` again.\n\nThe direction matters. A simulation says the *second* system can match the first, so it bounds\nthe first system's behavior by the second's."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "List.insertionSortM",
+    "display": "insertionSortM",
+    "doc": "`List.insertionSortM r xs` is CSlib's insertion sort over an arbitrary monad, with `r` the\n(monadic) comparison. Instantiating it at `Id` recovers Mathlib's `List.insertionSort`;\ninstantiating it at `TimeM ℕ` gives a version that counts comparisons."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "stackImpl",
+    "display": "stackImpl",
+    "doc": "The *implementation* of World 5: a stack held as a list. From `l` it can always `push`, and it\ncan `pop` exactly when `l` is non-empty. Note its state type differs from the specification's."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "counterSpec",
+    "display": "counterSpec",
+    "doc": "The *specification* of World 5: an abstract counter. From `n` it can always `push` to `n + 1`,\nand it can `pop` to `n - 1` exactly when `n` is positive."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "clamp",
+    "display": "clamp",
+    "doc": "`clamp lo hi x` forces `x` into the range from `lo` to `hi`, both included: it returns `lo`\nif `x` is below the range, `hi` if above, and `x` otherwise. Its contract only makes sense when `lo ≤ hi`."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "IsUpperBound",
+    "display": "IsUpperBound",
+    "doc": "`IsUpperBound f` says that `f a b` is at least `a` and at least `b`, for all `a` and `b`. It\nis a *proposed* specification of a maximum function — and one of World 2's lessons is that it\nis too weak to pin one down."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "TAct",
+    "display": "TAct",
+    "doc": "Labels with an internal action: `tau`, which is `τ`, and the observable `out`."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Cslib.LTS.STr",
+    "display": "STr",
+    "doc": "`Cslib.LTS.STr lts s μ s'` is the *saturated* transition relation: a `μ`-step with any amount\nof internal work allowed before and after, and `τ` itself answerable by standing still."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Delayed",
+    "display": "Delayed",
+    "doc": "States of the implementation that does one invisible step before producing its output."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "matchDN",
+    "display": "matchDN",
+    "doc": "`matchDN` relates both `d0` and `d1` to `n0`, because the step between them is invisible. It\nis a weak bisimulation, not a bisimulation."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "totalTR",
+    "display": "totalTR",
+    "doc": "`totalTR xs acc` is the same sum computed the way a loop computes it: carry a running\naccumulator and return it at the end. Proving it agrees with `total` is World 3's exercise in\ngeneralising an induction hypothesis."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "timedSort",
+    "display": "timedSort",
+    "doc": "`timedSort xs` is `List.insertionSortM cmpCost xs`: insertion sort instrumented with the cost\nmodel. `(timedSort xs).ret` is the sorted list, `(timedSort xs).time` the comparison count."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Cslib.Automata.DA.FinAcc",
+    "display": "DA.FinAcc",
+    "doc": "`Cslib.Automata.DA.FinAcc State Symbol` is a `DA` together with a set `accept` of accepting\nstates — the textbook deterministic finite automaton. It turns a machine that *computes* a\nfinal state into one that *recognises* a set of words."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Cslib.HasTau",
+    "display": "HasTau",
+    "doc": "`Cslib.HasTau Label` marks one label `τ` as internal — a step the system really takes that an\nobserver cannot detect. Weak bisimilarity is bisimilarity that ignores such steps."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "isort",
+    "display": "isort",
+    "doc": "`isort` is insertion sort written directly: sort the tail, then insert the head into the\nresult."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Act",
+    "display": "Act",
+    "doc": "The observable actions of World 5's choice systems: `a`, then one of `b` and `c`."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Cslib.LTS.traces",
+    "display": "traces",
+    "doc": "`Cslib.LTS.traces s` is the set of label sequences the system can actually perform starting\nfrom `s`. It is the *observation model*: two states with the same traces are\nindistinguishable to someone who only watches the labels."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Early",
+    "display": "Early",
+    "doc": "States of the system that chooses *during* its `a`-step: two different `a`-transitions leave\n`e0`, one already committed to `b` and one to `c`."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "parityAcc",
+    "display": "parityAcc",
+    "doc": "The parity automaton read as an acceptor: `parityDA` with `accept = {true}`. The words it\naccepts are exactly those containing an odd number of `true`s."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Move",
+    "display": "Move",
+    "doc": "A `Move` takes one token from one bucket and puts it in the other: `toA` or `toB`."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "direct",
+    "display": "direct",
+    "doc": "`direct` performs `n0 -out→ n1`: the output, with no preparation."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Int",
+    "display": "ℤ",
+    "doc": "`Int` (also written `ℤ`) is the type of integers: whole numbers, positive, negative or zero.\nUnlike `ℕ`, subtraction never truncates, which is why World 2's bounds and World 3's balances\nlive here."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Max.max",
+    "display": "max",
+    "doc": "`max a b` is the larger of `a` and `b`. World 2 asks what it takes to characterise it: being\nan upper bound of both is necessary, but — as you will show — not sufficient."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "StackOp",
+    "display": "StackOp",
+    "doc": "The operations observable at the interface of a stack: `StackOp.push` and `StackOp.pop`."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Late",
+    "display": "Late",
+    "doc": "States of the system that chooses *after* its `a`-step: from `l1` both `b` and `c` are still\navailable."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "lightDA",
+    "display": "lightDA",
+    "doc": "The traffic-light controller. Each tick advances `green → yellow → red → green`, and nothing\nleads into `broken` — which is why, started in `green`, it never gets there."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Cslib.LTS.IsBisimulation",
+    "display": "IsBisimulation",
+    "doc": "`Cslib.LTS.IsBisimulation lts₁ lts₂ r` requires one relation to answer challenges from **both**\nsystems: every step of either side is matched by a step of the other on the same label,\nlanding in related states. It is strictly stronger than a simulation each way by two unrelated\nrelations."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "Cslib.LTS.TraceEq",
+    "display": "TraceEq",
+    "doc": "`Cslib.LTS.TraceEq lts₁ lts₂ s₁ s₂` says the two states offer an observer exactly the same\nwords. Bisimilarity implies it; it does not imply bisimilarity, because a trace set forgets\n*when* a choice was made."
+  },
+  {
+    "game": "githubavailable/programverificationgame",
+    "world": "",
+    "level": 0,
+    "name": "ins",
+    "display": "ins",
+    "doc": "`ins a xs` inserts `a` into `xs` in front of the first element it does not exceed. If `xs` is\nsorted then so is the result, which is the data-structure invariant of World 3."
+  },
+  {
+    "game": "mmasdeu/geometry",
+    "world": "",
+    "level": 0,
+    "name": "UnicodeTable",
+    "display": "Unicode Table",
+    "doc": "### **Logic Constants & Operators**\n| **Name** | **ASCII**| **Unicode** | **Unicode Cmd**|\n| --- | :---: | :---: | --- |\n| True | `True` |  |  |\n| False | `False` |  |  |\n| Not | `Not` | ¬ | `\\n` `\\not` `\\neg` `\\lnot` |\n| And | `/` | ∧ | `\\and` `\\an` `\\wedge` |\n| Or | `\\/` | ∨ | `\\v` `\\or` `\\vee` |\n| Implies | `->` | → | `\\r` `\\imp` `\\->` `\\to` `\\r-` `\\rightarrow` |\n| Iff | `<->` | ↔ | `\\iff` `\\lr-` `\\lr` `\\<->` `\\leftrightarrow` |\n| For All | `forall` | ∀ | `\\all` `\\forall` |\n| Exists | `exists` | ∃ | `\\ex` `\\exists` |\n\n\n### **Other Unicode**\n| **Name** | **Unicode** | **Unicode Cmd** |\n| --- | :---: | --- |\n| Membership | ∈ ∉  | `\\in` `\\notin` |\n| Angle brackets | ⟨ ⟩ | `\\<` `\\>` `\\langle` `\\rangle` |\n| Subscript Numbers | ₁ ₂ ₃ ... | `\\1` `\\2` `\\3` ... |\n| Left Arrow | ← | `\\l` `\\leftarrow` `\\gets` `\\<-` |\n| Turnstyle | ⊢ | `\\│-` `\\entails` `\\vdash` `\\goal` |"
+  },
+  {
+    "game": "mmasdeu/geometry",
+    "world": "",
+    "level": 0,
+    "name": "IncidencePlane.point_on_ray",
+    "display": "point_on_ray",
+    "doc": "Given `A` and `B`, it gives you a point `C` further along the ray from `A` through `B`."
+  },
+  {
+    "game": "mmasdeu/geometry",
+    "world": "",
+    "level": 0,
+    "name": "IncidencePlane.line_through",
+    "display": "line_through A B",
+    "doc": "The line through `A` and `B`. (It's only meant to be the right line when `A ≠ B`.)"
+  },
+  {
+    "game": "mmasdeu/geometry",
+    "world": "",
+    "level": 0,
+    "name": "IncidencePlane.same_side",
+    "display": "same_side ℓ A B",
+    "doc": "Two points `A` and `B` are on the `same_side` of `ℓ` if neither of them is on\n`ℓ`, and no point of `ℓ` lies between `A` and `B`.\n```\n A •        • B      same side of ℓ\n ────────────────  ℓ\n```"
+  },
+  {
+    "game": "mmasdeu/geometry",
+    "world": "",
+    "level": 0,
+    "name": "IncidencePlane.collinear",
+    "display": "collinear A B C",
+    "doc": "Three points `A`, `B`, `C` are `collinear` if one single line contains all of them:\n`collinear A B C ↔ ∃ ℓ, A ∈ ℓ ∧ B ∈ ℓ ∧ C ∈ ℓ`."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.surfaceFlux",
+    "display": "surfaceFlux",
+    "doc": "Integrate the field dotted with the parameter cross-product normal. The normal already includes the oriented area factor."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.partialY",
+    "display": "partialY",
+    "doc": "Hold the first real argument fixed and vary the second: deriv (fun t => f x t) y."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.PotentialAlong",
+    "display": "PotentialAlong",
+    "doc": "The potential differentiated along the path equals the work integrand."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "Real.pi",
+    "display": "pi",
+    "doc": "The real number π. Standard polar and azimuthal angular intervals have length 2π, measured in radians."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.onLine",
+    "display": "onLine",
+    "doc": "Line membership means there is a real parameter t for which q = p + t times v. Supply a witness with use."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.liftedPatch",
+    "display": "liftedPatch",
+    "doc": "The graph (u,v,u(1-u)v(1-v)) on the unit parameter square. Its height vanishes on all four boundary edges."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.WorkIntegrable",
+    "display": "WorkIntegrable",
+    "doc": "Integrability of the actual work integrand on the ordered or reversed interval."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.projection",
+    "display": "projection",
+    "doc": "Projection of v onto n: (dot v n / lengthSq n) times n. The geometric formula requires a nonzero direction n."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "Real.cos",
+    "display": "cos",
+    "doc": "The real cosine function, with angles in radians."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.surfaceIntegral",
+    "display": "surfaceIntegral",
+    "doc": "Integrate scalar density on a parametrized surface, multiplied by the Euclidean length of its parameter normal."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.squareOutwardFlux",
+    "display": "squareOutwardFlux",
+    "doc": "Outward planar flux, using the outward unit conormal of each unit-speed edge."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.RegularPath",
+    "display": "RegularPath",
+    "doc": "Curve regularity in the coordinate representation."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.PathLimit",
+    "display": "PathLimit",
+    "doc": "A scalar path limit excludes its zero parameter."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.speed",
+    "display": "speed",
+    "doc": "The Euclidean length of velocity, always nonnegative."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.LimitAtOrigin",
+    "display": "LimitAtOrigin",
+    "doc": "A readable name for the full multivariable limit at the origin."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.curvature",
+    "display": "curvature",
+    "doc": "For a regular curve, curvature is the length of velocity cross acceleration divided by speed cubed."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.planeDistance",
+    "display": "planeDistance",
+    "doc": "Absolute normal displacement divided by the Euclidean normal length. The plane normal must be nonzero."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "Continuous",
+    "display": "Continuous",
+    "doc": "Joint continuity of a function at every point of its domain. The sum, power, and coordinate continuity rules build proofs."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.onPlane",
+    "display": "onPlane",
+    "doc": "Point-normal plane equation: dot n (q-p) = 0. A nonzero normal gives a genuine plane."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.arcLength",
+    "display": "arcLength",
+    "doc": "Integrate Euclidean speed over the parameter interval. Geometric arc length uses increasing bounds."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.length",
+    "display": "length",
+    "doc": "Euclidean length, the nonnegative square root of lengthSq. This differs from the default Pi-type norm."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.velocity",
+    "display": "velocity",
+    "doc": "Differentiate the three component functions of a parametrized curve. Use velocity_components to display those derivatives."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "deriv",
+    "display": "deriv",
+    "doc": "The scalar derivative value deriv f t. The derivative rules in the inventory justify the calculations used here."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.Field",
+    "display": "Field",
+    "doc": "A vector field takes a spatial point and returns a spatial vector."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.work",
+    "display": "work",
+    "doc": "Integrate field-along-path dotted with velocity. This signed integral depends on path orientation."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.polarX",
+    "display": "polarX",
+    "doc": "The first polar coordinate function: r cos θ."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.cross",
+    "display": "cross",
+    "doc": "The right-handed cross product in coordinate order. Its direction changes when the two input vectors are exchanged."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.directional",
+    "display": "directional",
+    "doc": "Apply the total derivative to a direction vector. For a unit direction, this is rate of change per unit distance."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.cubeFlux",
+    "display": "cubeFlux",
+    "doc": "Six square parametrizations whose parameter cross products point outward."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.partialX",
+    "display": "partialX",
+    "doc": "Vary the first real argument and hold the second fixed: deriv (fun t => f t y) x."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.pathRatio",
+    "display": "pathRatio",
+    "doc": "The field xy/(x²+y²). Its value at the origin does not repair its different limiting values along two paths."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.curl",
+    "display": "curl",
+    "doc": "Right-handed curl: the three differences of cross-coordinate partial derivatives in cyclic coordinate order."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.squareCirculation",
+    "display": "squareCirculation",
+    "doc": "Counterclockwise circulation on the four edges of the unit square."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "Matrix.det",
+    "display": "det",
+    "doc": "The signed determinant of a square matrix. Change-of-variables area and volume use its absolute value."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "IntervalIntegrable",
+    "display": "IntervalIntegrable",
+    "doc": "A real function is integrable over the interval between its two endpoints. This analytic hypothesis justifies splitting and endpoint evaluation rules."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.jacobian",
+    "display": "jacobian",
+    "doc": "Derivative matrix: row i, column j is the j partial of output component i."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.PuncturedLimit",
+    "display": "PuncturedLimit",
+    "doc": "A readable name for the punctured multivariable limit at the origin."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.dot",
+    "display": "dot",
+    "doc": "Euclidean dot product: multiply the three matching coordinates and add. Use rw [dot] to display the formula."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.unitTangent",
+    "display": "unitTangent",
+    "doc": "Divide velocity by its Euclidean speed on a regular curve, where speed is nonzero."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.helix",
+    "display": "helix",
+    "doc": "The spatial curve t ↦ (cos t, sin t, t), combining circular motion with uniform vertical motion. Use rw [helix] to expand the whole curve inside velocity or another curve operation."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.divergence",
+    "display": "divergence",
+    "doc": "Sum the three matching-coordinate partials of a vector field; cross-coordinate partials do not enter divergence."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.patch",
+    "display": "patch",
+    "doc": "The horizontal parametrization (u,v,0). On the unit parameter square it gives an upward-oriented square patch."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "Real.sin",
+    "display": "sin",
+    "doc": "The real sine function, with angles in radians."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.rotation",
+    "display": "rotation",
+    "doc": "The planar rotational field (-y/2,x/2,0), whose vertical curl is one."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.polarY",
+    "display": "polarY",
+    "doc": "The second polar coordinate function: r sin θ."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "HasDerivAt",
+    "display": "HasDerivAt",
+    "doc": "HasDerivAt f a t means f is differentiable at t with derivative a. It states existence and the value together."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.ScalarField",
+    "display": "ScalarField",
+    "doc": "A scalar field assigns one real value to each spatial point."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.planarJacobian",
+    "display": "planarJacobian",
+    "doc": "The 2 by 2 matrix whose columns are the actual first and second parameter derivatives of a planar map."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.gradient",
+    "display": "gradient",
+    "doc": "The vector of a scalar field’s three coordinate partial derivatives, in x, y, z order."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.lengthSq",
+    "display": "lengthSq",
+    "doc": "Squared Euclidean length: dot v v. No square root is needed for unit-vector and orthogonality calculations."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.squarePotential",
+    "display": "squarePotential",
+    "doc": "The scalar field x²+y²+z², measuring squared Euclidean distance from the origin."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.radial",
+    "display": "radial",
+    "doc": "The radial field F(p)=p, pointing directly away from the origin."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.surfaceNormal",
+    "display": "surfaceNormal",
+    "doc": "Differentiate in the first parameter, differentiate in the second, then take their cross product in that order."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.scalarLineIntegral",
+    "display": "scalarLineIntegral",
+    "doc": "Integrate scalar density along a curve, multiplied by Euclidean speed. Increasing bounds give arc-length weighting."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.circle",
+    "display": "circle",
+    "doc": "The unit circle parametrization t ↦ (cos t, sin t, 0). Increasing t gives counterclockwise motion. Use rw [circle] to expand the curve even when it is passed without a parameter to another function."
+  },
+  {
+    "game": "andrewpringle/lean-server-vector-calculus-game",
+    "world": "",
+    "level": 0,
+    "name": "VectorCalculus.Vec",
+    "display": "Vec",
+    "doc": "A spatial real vector with coordinates 0, 1, and 2. Write ![x,y,z] and read its coordinates with v 0, v 1, v 2."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.H₁",
+    "display": "H₁",
+    "doc": "A beam splitter (`H`) acting on the photon only."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.tensor",
+    "display": "tensor",
+    "doc": "The product state `p ⊗ c`: `a[i][j] = p[i] · c[j]`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.perp",
+    "display": "perp",
+    "doc": "The direction perpendicular to a real state `m = (a, b)`: `(-b, a)`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.w0",
+    "display": "w0",
+    "doc": "Born weight of outcome `0` when measuring in the computational (`Z`) basis: `|α|²`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.overlapRe",
+    "display": "overlapRe",
+    "doc": "Real part of the inner product `⟨u|v⟩`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Bool.false",
+    "display": "false",
+    "doc": "The classical bit 0, represented by false."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.vadd",
+    "display": "vadd",
+    "doc": "Componentwise sum of two states: `vadd (α, β) (α', β') = (α + α', β + β')`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.JointProb",
+    "display": "JointProb",
+    "doc": "JointProb s a b n d means d times the outcome weight equals n times total weight. For a nonzero state and positive d, this is probability n/d."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.xBasis",
+    "display": "xBasis",
+    "doc": "The `X` basis `{|+⟩, |−⟩}`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.withDetector",
+    "display": "withDetector",
+    "doc": "The interferometer with the which-path detector in the middle."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.decode",
+    "display": "decode",
+    "doc": "Bob applies CNOT and then Hadamard on the first qubit. In this unnormalised model the result has an overall factor 2."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.minus",
+    "display": "minus",
+    "doc": "The state `|−⟩ ∝ |0⟩ − |1⟩`, stored unnormalized as `(1, -1)`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.cloneLinear",
+    "display": "cloneLinear",
+    "doc": "What linearity forces a `Z`-basis cloner to output on `q ⊗ |0⟩`: `α|00⟩ + β|11⟩`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.mixW1X",
+    "display": "mixW1X",
+    "doc": "Total weight of outcome `−` (`X` basis) over all branches of a mixture."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.sD0",
+    "display": "sD0",
+    "doc": "`D0` weight of the sloppy-detector interferometer: `‖u + v‖²`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.afterRecord",
+    "display": "afterRecord",
+    "doc": "The state right after the which-path detector has written its record."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.half",
+    "display": "half",
+    "doc": "The fraction `1/2`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.Two",
+    "display": "Two",
+    "doc": "A two-qubit state (photon ⊗ detector chip). The amplitude `aXY` belongs to\nphoton in `|X⟩` and chip in `|Y⟩`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.noDetector",
+    "display": "noDetector",
+    "doc": "The interferometer with no which-path detector."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.GInt.sub",
+    "display": "GInt.sub",
+    "doc": "Subtraction of Gaussian integers, `(a + b𝑖) - (c + d𝑖) = (a - c) + (b - d)𝑖`.\n`unfold GInt.sub` writes out every difference `z - w` in the goal this way."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.start",
+    "display": "start",
+    "doc": "Photon in `|0⟩`, chip in `|0⟩`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Bool.true",
+    "display": "true",
+    "doc": "The classical bit 1, represented by true."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.w1X",
+    "display": "w1X",
+    "doc": "Weight of outcome `−` when measuring in the `X` basis: apply `H`, then measure `1`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.bell",
+    "display": "bell",
+    "doc": "The Bell pair |00⟩ + |11⟩, stored without normalisation. This is afterRecord."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.otherBasis",
+    "display": "otherBasis",
+    "doc": "Exchange the computational and Hadamard bases."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.survive",
+    "display": "survive",
+    "doc": "The probability `(3/4)ⁿ` that Eve survives `n` checked bits."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.X₂",
+    "display": "X₂",
+    "doc": "A bit flip `X` on the chip only."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.basisState",
+    "display": "basisState",
+    "doc": "Select the state encoding a bit in the given basis."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.I",
+    "display": "I",
+    "doc": "The imaginary unit `I = 0 + 1𝑖`, with `I * I = -1`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.SameRay",
+    "display": "SameRay",
+    "doc": "Two two-qubit states lie on the same ray (are equal up to a scalar):\nall 2×2 cross products of their amplitudes agree."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.fsum",
+    "display": "fsum",
+    "doc": "The sum of a list of fractions."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.Mixture",
+    "display": "Mixture",
+    "doc": "A classical \"hidden coin\": an equal-weight list of states, one of which was\nsecretly prepared. Its weight for an outcome is the sum over the branches."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.Frac.Lt",
+    "display": "Frac.Lt",
+    "doc": "`Frac.Lt p q`: `p` is strictly smaller than `q` as rational numbers."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.perfectCopy",
+    "display": "perfectCopy",
+    "doc": "The output a perfect copy would need: `q ⊗ q`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.collapse1",
+    "display": "collapse1",
+    "doc": "Measuring in `Z` with outcome `1`: delete `α`, keep `β`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.w1",
+    "display": "w1",
+    "doc": "Born weight of outcome `1` when measuring in the computational (`Z`) basis: `|β|²`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.zStrategy",
+    "display": "zStrategy",
+    "doc": "The plain `Z`-basis strategy: guess `|0⟩` on outcome `0`, `|+⟩` on outcome `1`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.encode",
+    "display": "encode",
+    "doc": "Start from a shared Bell pair. Apply X on Alice for the flip bit, then Z for the phase bit."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.GInt",
+    "display": "GInt",
+    "doc": "A Gaussian integer `a + b𝑖`, with real part `a` and imaginary part `b` integers\n(fields `re` and `im`). Type `𝑖` as `\\\\Mii`. These are the amplitudes of the game. Two\nGaussian integers are equal when both their components are equal (that is what the\n`ext` tactic uses)."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.eveError",
+    "display": "eveError",
+    "doc": "Bob's error probability when Eve picks her basis at random."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.scaleTwo",
+    "display": "scaleTwo",
+    "doc": "Multiply every amplitude of a two-qubit state by the same scalar."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.Frac",
+    "display": "Frac",
+    "doc": "A fraction `num/den` (denominators are always positive in this game)."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.pD1",
+    "display": "pD1",
+    "doc": "Weight of a click at detector `D1` (photon in `|1⟩`), summed over both chip states."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.GInt.mul",
+    "display": "GInt.mul",
+    "doc": "Multiplication of Gaussian integers, `(a + b𝑖)(c + d𝑖) = (ac - bd) + (ad + bc)𝑖`.\n`unfold GInt.mul` writes out every product `z * w` in the goal this way."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Bool",
+    "display": "Bool",
+    "doc": "A classical bit: false or true. The operation ! flips it."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.ket1",
+    "display": "ket1",
+    "doc": "The basis state `|1⟩ = (0, 1)`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.conj",
+    "display": "conj",
+    "doc": "Complex conjugation `re + im·i ↦ re - im·i`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.normSqV",
+    "display": "normSqV",
+    "doc": "The squared length `|α|² + |β|²` of a state."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.GInt.add",
+    "display": "GInt.add",
+    "doc": "Addition of Gaussian integers, `(a + b𝑖) + (c + d𝑖) = (a + c) + (b + d)𝑖`.\n`unfold GInt.add` writes out every sum `z + w` in the goal this way."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.Basis",
+    "display": "Basis",
+    "doc": "The computational z basis or the Hadamard x basis."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.pD0",
+    "display": "pD0",
+    "doc": "Weight of a click at detector `D0` (photon in `|0⟩`), summed over both chip states."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.collapse0",
+    "display": "collapse0",
+    "doc": "Measuring in `Z` with outcome `0`: keep `α`, delete `β`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.normSqTwo",
+    "display": "normSqTwo",
+    "doc": "The sum of the four squared amplitude magnitudes."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.coin",
+    "display": "coin",
+    "doc": "The hidden coin: secretly `|0⟩` or secretly `|1⟩`, each half the time."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.pairKet",
+    "display": "pairKet",
+    "doc": "The product basis state |a b⟩, with Alice first and Bob second."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.record",
+    "display": "record",
+    "doc": "The which-path detector: flips the chip iff the photon is on the lower path (a CNOT)."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.jointWeight",
+    "display": "jointWeight",
+    "doc": "The squared amplitude magnitude of one joint computational outcome."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.Z",
+    "display": "Z",
+    "doc": "The Pauli `Z` gate (phase flip): `Z (α, β) = (α, -β)`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.scale",
+    "display": "scale",
+    "doc": "Multiply a whole state by a scalar `c` (used for global phases):\n`scale c (α, β) = (c·α, c·β)`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.bracket",
+    "display": "bracket",
+    "doc": "The bracket `⟨φ|ψ⟩ = conj(φ.α)·ψ.α + conj(φ.β)·ψ.β` (the bra is conjugated)."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.plusI",
+    "display": "plusI",
+    "doc": "The state `|+i⟩ ∝ |0⟩ + i|1⟩`, stored unnormalized as `(1, i)`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.errorGiven",
+    "display": "errorGiven",
+    "doc": "Bob's error probability when Alice sent `alice`, Eve measured in `eveBasis` and\nresent what she found, and `wrong` is the state that makes Bob's bit wrong:\n`Σ_e P(e | alice) · P(wrong | e)`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.mzi",
+    "display": "mzi",
+    "doc": "The Mach–Zehnder interferometer: beam splitter, free flight, beam splitter.\nBoth beam splitters act as `H`, so `mzi q = H (H q)`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.born",
+    "display": "born",
+    "doc": "`|⟨φ|ψ⟩|²`, the unnormalized Born weight of finding `φ` when `ψ` is measured."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.zBasis",
+    "display": "zBasis",
+    "doc": "The `Z` basis `{|0⟩, |1⟩}`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.Z₁",
+    "display": "Z₁",
+    "doc": "The Z gate on Alice: negate the amplitudes whose first bit is 1."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.plus",
+    "display": "plus",
+    "doc": "The state `|+⟩ ∝ |0⟩ + |1⟩`, stored unnormalized as `(1, 1)`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.X₁",
+    "display": "X₁",
+    "doc": "The X gate on Alice: exchange the first-bit-0 and first-bit-1 amplitudes."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.vsub",
+    "display": "vsub",
+    "doc": "Componentwise difference of two states: `vsub (α, β) (α', β') = (α - α', β - β')`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.success",
+    "display": "success",
+    "doc": "Success probability of the strategy \"measure in the basis `{m, m⊥}`, guess `|0⟩` on\noutcome `m`, guess `|+⟩` on outcome `m⊥`\", when Alice sends `|0⟩` or `|+⟩` half the time."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.normSq",
+    "display": "normSq",
+    "doc": "The squared absolute value `|z|² = re² + im²` of a Gaussian integer."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.detZero",
+    "display": "detZero",
+    "doc": "The \"determinant test\" `a00·a11 = a01·a10`. Every product state passes it."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.GInt.neg",
+    "display": "GInt.neg",
+    "doc": "Negation of Gaussian integers, `-(a + b𝑖) = -a + (-b)𝑖`.\n`unfold GInt.neg` writes out every negation `-z` in the goal this way."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.noConj",
+    "display": "noConj",
+    "doc": "The \"bracket\" without conjugation, `φ.α·ψ.α + φ.β·ψ.β`. A tempting mistake."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.Qubit",
+    "display": "Qubit",
+    "doc": "A qubit `α|0⟩ + β|1⟩`, stored as the pair of amplitudes `(α, β)`.\nTwo qubits are equal when both amplitudes are equal (that is what `ext` uses)."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.Frac.Eqv",
+    "display": "Frac.Eqv",
+    "doc": "`Frac.Eqv p q`: `p` and `q` are equal as rational numbers."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.H",
+    "display": "H",
+    "doc": "The unnormalized Hadamard gate: `H (α, β) = (α + β, α - β)`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.basisVectors",
+    "display": "basisVectors",
+    "doc": "The pair of vectors belonging to a basis."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.ket0",
+    "display": "ket0",
+    "doc": "The basis state `|0⟩ = (1, 0)`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.Prob",
+    "display": "Prob",
+    "doc": "`Prob φ ψ num den` says: the probability that `ψ` passes the test \"is it `φ`?\"\nis `num/den`, i.e. `|⟨φ|ψ⟩|² / (‖φ‖²·‖ψ‖²) = num/den`, written cross-multiplied."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.pr",
+    "display": "pr",
+    "doc": "The Born probability `P(φ | ψ)` as a fraction."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.X",
+    "display": "X",
+    "doc": "The Pauli `X` gate (bit flip): `X (α, β) = (β, α)`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.sD1",
+    "display": "sD1",
+    "doc": "`D1` weight of the sloppy-detector interferometer: `‖u − v‖²`."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.Z₂",
+    "display": "Z₂",
+    "doc": "A phase flip `Z` on the chip only."
+  },
+  {
+    "game": "tachyonicbytes/lean4quantum-game",
+    "world": "",
+    "level": 0,
+    "name": "Game.Quantum.w0X",
+    "display": "w0X",
+    "doc": "Weight of outcome `+` when measuring in the `X` basis: apply `H`, then measure `0`."
+  }
+]

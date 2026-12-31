@@ -1,0 +1,148 @@
+import re
+import sys
+import json
+from pathlib import Path
+from collections import deque
+
+def load_cfg():
+    cfg_file = sys.argv[1] if len(sys.argv) > 1 else "config.json"
+    return json.loads(Path(cfg_file).read_text(encoding="utf-8"))
+
+def get_prereq_worlds(game_info, target_world):
+    edges = game_info.get("worlds", {}).get("edges", [])
+    parents = {}
+    for edge in edges:
+        if isinstance(edge, list) and len(edge) >= 2:
+            parents.setdefault(edge[1], []).append(edge[0])
+        elif isinstance(edge, dict):
+            src = edge.get("from") or edge.get("source")
+            dst = edge.get("to") or edge.get("target")
+            if src and dst:
+                parents.setdefault(dst, []).append(src)
+    visited = set()
+    q = deque([target_world])
+    while q:
+        curr = q.popleft()
+        if curr in visited:
+            continue
+        visited.add(curr)
+        for p in parents.get(curr, []):
+            if p not in visited:
+                q.append(p)
+    visited.discard(target_world)
+    return visited
+
+def index_definitions(db, profile):
+    unlocked = set()
+    locations = {}
+
+    def is_open(game_id, w, lvl, allowed_worlds, current_world, max_lvl):
+        if allowed_worlds == "ALL":
+            return True
+        if current_world and w == current_world and lvl <= max_lvl:
+            return True
+        if allowed_worlds and w in allowed_worlds:
+            return True
+        return False
+
+    completed = set(profile.get("completed_games", []))
+    target = profile.get("target")
+    t_game, t_world, t_lvl = target if target else (None, None, None)
+    t_prereqs = get_prereq_worlds(db.get(t_game, {}), t_world) if t_game else set()
+
+    for gid, g in db.items():
+        for d in g.get("inventory", {}).get("definitions", []):
+            if d.get("hidden"):
+                continue
+            disp = d.get("displayName") or d.get("name")
+            if not disp:
+                continue
+            w = d.get("world") or ""
+            lvl = d.get("level") or 0
+            locations.setdefault(disp, []).append(f"{gid} ({w or gid}, lvl {lvl})")
+
+            if gid in completed:
+                unlocked.add(disp)
+            elif gid == t_game and is_open(gid, w, lvl, t_prereqs, t_world, t_lvl):
+                unlocked.add(disp)
+
+    return unlocked, locations
+
+def main():
+    cfg = load_cfg()
+    paths = cfg["paths"]
+    sym = cfg["symbolic"]
+    ood_tok = sym["ood_token"]
+
+    db = json.loads(Path(paths["games_db"]).read_text(encoding="utf-8"))
+    posts = json.loads(Path(paths["posts"]).read_text(encoding="utf-8"))
+    ptypes = json.loads(Path(paths["post_types"]).read_text(encoding="utf-8"))
+
+    unlocked, locations = index_definitions(db, cfg["profile"])
+    sig_re = cfg["nlp"]["clean_signature_re"]
+
+    ok_list, lock_list, ood_partial = [], [], []
+    full_records = []
+
+    for p in posts:
+        if not p["has_text"]:
+            continue
+        idx_str = str(p["index"])
+        req = ptypes.get(idx_str, [ood_tok])
+        clean_txt = re.sub(sig_re, "", p["text"].strip()).replace("\n", " ").strip()
+
+        has_ood = ood_tok in req
+        game_defs = [r for r in req if r != ood_tok]
+        missing = [r for r in game_defs if r not in unlocked]
+
+        rec = {
+            "index": p["index"],
+            "date": p["date"],
+            "text": clean_txt,
+            "required": req,
+            "missing_in_profile": missing,
+            "unlock_hints": {m: locations.get(m, [])[:2] for m in missing}
+        }
+        full_records.append(rec)
+
+        if not has_ood and not missing:
+            ok_list.append(rec)
+        elif not has_ood and missing:
+            lock_list.append(rec)
+        elif game_defs:
+            ood_partial.append(rec)
+
+    ood_total = sum(1 for r in full_records if ood_tok in r["required"])
+    prof = cfg["profile"]
+    plen = sym["preview_len"]
+
+    lines = [
+        sym["title"],
+        f"{sym['lbl_completed']} `{', '.join(prof['completed_games'])}`",
+        f"{sym['lbl_target']} `{prof['target'][0]}` -> `{prof['target'][1]}` -> `{prof['target'][2]}`",
+        sym["lbl_summary"].format(ok=len(ok_list), lock=len(lock_list), ood=ood_total) + "\n",
+        sym["sec_ok"]
+    ]
+    for r in ok_list:
+        lines.append(sym["fmt_post"].format(index=r["index"], date=r["date"], preview=r["text"][:plen]))
+        lines.append(sym["fmt_req"].format(req=", ".join(r["required"])))
+
+    lines.append("\n" + sym["sec_lock"])
+    for r in lock_list:
+        lines.append(sym["fmt_post"].format(index=r["index"], date=r["date"], preview=r["text"][:plen]))
+        lines.append(sym["fmt_req"].format(req=", ".join(r["required"])))
+        miss_fmt = "; ".join([f"`{m}` -> {', '.join(r['unlock_hints'][m])}" for m in r["missing_in_profile"]])
+        lines.append(sym["fmt_missing"].format(missing=miss_fmt))
+
+    lines.append("\n" + sym["sec_ood"])
+    for r in ood_partial:
+        lines.append(sym["fmt_post"].format(index=r["index"], date=r["date"], preview=r["text"][:plen]))
+        lines.append(sym["fmt_req"].format(req=", ".join(r["required"])))
+
+    out_md = Path(paths["symbolic_md"])
+    out_md.write_text("\n".join(lines), encoding="utf-8")
+    Path(paths["symbolic_json"]).write_text(json.dumps(full_records, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(sym["msg_done"].format(path=out_md, ok=len(ok_list), lock=len(lock_list), ood=ood_total))
+
+if __name__ == "__main__":
+    main()
