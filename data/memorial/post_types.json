@@ -6,13 +6,11 @@
     "OUT_OF_GAMES"
   ],
   "5": [
-    "LinearAlgebra",
     "Vector Space",
     "isomorphism_v",
     "OUT_OF_GAMES"
   ],
   "6": [
-    "LinearAlgebra",
     "Vector Space",
     "OUT_OF_GAMES"
   ],
@@ -22,19 +20,15 @@
     "OUT_OF_GAMES"
   ],
   "8": [
-    "GraphTheory",
     "OUT_OF_GAMES"
   ],
   "9": [
-    "PointSetTopology",
     "OUT_OF_GAMES"
   ],
   "10": [
-    "CommutativeAlgebra",
     "OUT_OF_GAMES"
   ],
   "11": [
-    "MeasureTheory",
     "SeqLim",
     "OUT_OF_GAMES"
   ],
@@ -43,7 +37,6 @@
     "OUT_OF_GAMES"
   ],
   "13": [
-    "MeasureTheory",
     "arcLength",
     "OUT_OF_GAMES"
   ],
@@ -113,7 +106,6 @@
     "OUT_OF_GAMES"
   ],
   "27": [
-    "CommutativeAlgebra",
     "OUT_OF_GAMES"
   ],
   "28": [
@@ -124,7 +116,6 @@
     "OUT_OF_GAMES"
   ],
   "30": [
-    "LinearAlgebra",
     "Vector Space",
     "Norm",
     "OUT_OF_GAMES"
@@ -134,14 +125,12 @@
     "OUT_OF_GAMES"
   ],
   "32": [
-    "MeasureTheory",
     "OUT_OF_GAMES"
   ],
   "33": [
     "OUT_OF_GAMES"
   ],
   "34": [
-    "GroupTheory",
     "OUT_OF_GAMES"
   ],
   "35": [
@@ -159,7 +148,6 @@
     "OUT_OF_GAMES"
   ],
   "39": [
-    "GroupTheory",
     "Fin",
     "Bijective",
     "OUT_OF_GAMES"
@@ -172,7 +160,6 @@
     "OUT_OF_GAMES"
   ],
   "42": [
-    "PointSetTopology",
     "OUT_OF_GAMES"
   ],
   "43": [
@@ -182,7 +169,6 @@
     "OUT_OF_GAMES"
   ],
   "45": [
-    "GroupTheory",
     "OUT_OF_GAMES"
   ],
   "46": [
@@ -210,7 +196,6 @@
     "OUT_OF_GAMES"
   ],
   "54": [
-    "LinearAlgebra",
     "Inner Product Space",
     "is_linear_map_v",
     "range_v",
@@ -221,7 +206,6 @@
     "OUT_OF_GAMES"
   ],
   "56": [
-    "GroupTheory",
     "OUT_OF_GAMES"
   ],
   "57": [
@@ -234,7 +218,6 @@
     "OUT_OF_GAMES"
   ],
   "60": [
-    "AlgebraicNumberTheory",
     "OUT_OF_GAMES"
   ],
   "61": [
@@ -243,11 +226,9 @@
     "OUT_OF_GAMES"
   ],
   "62": [
-    "AlgebraicNumberTheory",
     "OUT_OF_GAMES"
   ],
   "63": [
-    "GroupTheory",
     "Fin",
     "OUT_OF_GAMES"
   ],
@@ -255,7 +236,6 @@
     "OUT_OF_GAMES"
   ],
   "65": [
-    "Orderings",
     "OUT_OF_GAMES"
   ],
   "66": [
@@ -263,7 +243,6 @@
     "OUT_OF_GAMES"
   ],
   "67": [
-    "PointSetTopology",
     "OUT_OF_GAMES"
   ],
   "68": [
@@ -273,7 +252,6 @@
     "OUT_OF_GAMES"
   ],
   "70": [
-    "LinearAlgebra",
     "Inner Product Space",
     "is_linear_map_v",
     "Norm",
@@ -295,18 +273,15 @@
     "OUT_OF_GAMES"
   ],
   "76": [
-    "GaloisTheory",
     "OUT_OF_GAMES"
   ],
   "77": [
-    "GaloisTheory",
     "OUT_OF_GAMES"
   ],
   "78": [
     "OUT_OF_GAMES"
   ],
   "79": [
-    "CommutativeAlgebra",
     "OUT_OF_GAMES"
   ],
   "80": [
@@ -319,14 +294,12 @@
     "OUT_OF_GAMES"
   ],
   "82": [
-    "GaloisTheory",
     "OUT_OF_GAMES"
   ],
   "83": [
     "OUT_OF_GAMES"
   ],
   "84": [
-    "LinearAlgebra",
     "Vector Space",
     "isSubspace",
     "span",
@@ -349,7 +322,6 @@
     "OUT_OF_GAMES"
   ],
   "89": [
-    "LinearAlgebra",
     "Vector Space",
     "OUT_OF_GAMES"
   ],
@@ -361,7 +333,6 @@
     "OUT_OF_GAMES"
   ],
   "92": [
-    "MeasureTheory",
     "IsOpen",
     "⋃₀",
     "OUT_OF_GAMES"
@@ -376,7 +347,6 @@
     "OUT_OF_GAMES"
   ],
   "95": [
-    "Orderings",
     "OUT_OF_GAMES"
   ],
   "96": [
@@ -386,11 +356,9 @@
     "OUT_OF_GAMES"
   ],
   "97": [
-    "GraphTheory",
     "OUT_OF_GAMES"
   ],
   "98": [
-    "MeasureTheory",
     "OUT_OF_GAMES"
   ],
   "99": [
@@ -435,7 +403,6 @@
     "OUT_OF_GAMES"
   ],
   "110": [
-    "GroupTheory",
     "ℕ",
     "⊆",
     "OUT_OF_GAMES"
@@ -449,22 +416,18 @@
     "OUT_OF_GAMES"
   ],
   "113": [
-    "GroupTheory",
     "OUT_OF_GAMES"
   ],
   "114": [
-    "GroupTheory",
     "OUT_OF_GAMES"
   ],
   "115": [
-    "GroupTheory",
     "OUT_OF_GAMES"
   ],
   "116": [
     "OUT_OF_GAMES"
   ],
   "117": [
-    "GaloisTheory",
     "OUT_OF_GAMES"
   ],
   "118": [
@@ -477,7 +440,6 @@
     "OUT_OF_GAMES"
   ],
   "120": [
-    "MeasureTheory",
     "Series",
     "SeriesLim",
     "OUT_OF_GAMES"
@@ -494,7 +456,6 @@
     "OUT_OF_GAMES"
   ],
   "124": [
-    "MeasureTheory",
     "OUT_OF_GAMES"
   ],
   "125": [
@@ -502,7 +463,6 @@
     "OUT_OF_GAMES"
   ],
   "126": [
-    "PointSetTopology",
     "OUT_OF_GAMES"
   ],
   "127": [
@@ -511,12 +471,10 @@
     "OUT_OF_GAMES"
   ],
   "128": [
-    "GroupTheory",
     "Fin",
     "OUT_OF_GAMES"
   ],
   "129": [
-    "MeasureTheory",
     "⊆",
     "ᶜ",
     "∪",
@@ -524,17 +482,14 @@
     "OUT_OF_GAMES"
   ],
   "130": [
-    "LinearAlgebra",
     "Inner Product Space",
     "is_linear_map_v",
     "OUT_OF_GAMES"
   ],
   "131": [
-    "CommutativeAlgebra",
     "OUT_OF_GAMES"
   ],
   "132": [
-    "GroupTheory",
     "ℕ",
     "Fin",
     "OUT_OF_GAMES"
@@ -546,7 +501,6 @@
     "OUT_OF_GAMES"
   ],
   "134": [
-    "LinearAlgebra",
     "Inner Product Space",
     "is_linear_map_v",
     "OUT_OF_GAMES"
@@ -561,7 +515,6 @@
     "OUT_OF_GAMES"
   ],
   "137": [
-    "GraphTheory",
     "OUT_OF_GAMES"
   ],
   "138": [
@@ -580,11 +533,9 @@
     "OUT_OF_GAMES"
   ],
   "141": [
-    "GroupTheory",
     "OUT_OF_GAMES"
   ],
   "142": [
-    "GroupTheory",
     "OUT_OF_GAMES"
   ],
   "143": [
@@ -594,11 +545,9 @@
     "OUT_OF_GAMES"
   ],
   "145": [
-    "CommutativeAlgebra",
     "OUT_OF_GAMES"
   ],
   "146": [
-    "GroupTheory",
     "OUT_OF_GAMES"
   ],
   "147": [
@@ -607,15 +556,12 @@
     "OUT_OF_GAMES"
   ],
   "148": [
-    "CommutativeAlgebra",
     "OUT_OF_GAMES"
   ],
   "149": [
-    "FormalLanguages",
     "OUT_OF_GAMES"
   ],
   "150": [
-    "MeasureTheory",
     "IsOpen",
     "⊆",
     "OUT_OF_GAMES"
@@ -637,13 +583,11 @@
     "OUT_OF_GAMES"
   ],
   "154": [
-    "AlgebraicNumberTheory",
     "Prime",
     "a ≡ b (mod m)",
     "OUT_OF_GAMES"
   ],
   "155": [
-    "GroupTheory",
     "OUT_OF_GAMES"
   ]
 }

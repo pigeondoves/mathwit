@@ -72,19 +72,14 @@ def index_community(qdb, cmap):
     quest_hits = {}
     if not cmap.get("enabled"):
         return quest_hits
-    imp_domains = cmap.get("import_domains", {})
 
     for repo_id, rdata in qdb.items():
         for wname, lvls in rdata.get("worlds", {}).items():
             for lvl in lvls:
-                tag = f"{repo_id}:{wname}/{lvl.get('file')}"
-                for d in lvl.get("definitions", []):
-                    quest_hits.setdefault(d, []).append(tag)
-                for imp in lvl.get("imports", []):
-                    for dom_key, mapped_defs in imp_domains.items():
-                        if dom_key in imp:
-                            for md in mapped_defs:
-                                quest_hits.setdefault(md, []).append(tag)
+                tag = f"{repo_id} ({wname}, lvl {lvl.get('level', 0)})"
+                for bucket in ("definitions", "new_theorems", "statements"):
+                    for item in lvl.get(bucket, []):
+                        quest_hits.setdefault(item, []).append(tag)
     return quest_hits
 
 def main():
