@@ -17,6 +17,24 @@ def build_game_url(gid, stype, ah):
         return ah.get("official_url_tpl").format(game_id=gid)
     return ah.get("github_url_tpl").format(repo=gid)
 
+def format_level_label(w, lnum, fpath, stype, gid):
+    w_clean = (w or "").strip()
+    f_clean = Path(fpath).stem if (fpath or "").strip() else ""
+    if stype == "official":
+        if w_clean and lnum > 0:
+            return f"{w_clean} / Level {lnum}"
+        if w_clean:
+            return w_clean
+        if lnum > 0:
+            return f"Level {lnum}"
+    if w_clean and f_clean:
+        return f"{w_clean} ({f_clean}.lean)"
+    if w_clean:
+        return w_clean
+    if f_clean:
+        return f"{f_clean}.lean"
+    return gid.split("/").pop()
+
 def find_target_level(conn, gid, stype, tokens):
     if tokens:
         ph = ",".join("?" for _ in tokens)
@@ -29,10 +47,7 @@ def find_target_level(conn, gid, stype, tokens):
             LIMIT 1
         """, (gid,) + tuple(tokens) + tuple(tokens)).fetchone()
         if row:
-            w, lnum, fpath = row
-            if stype == "official" and lnum > 0:
-                return f"{w} / Level {lnum}" if w else f"Level {lnum}"
-            return f"{w} ({Path(fpath).name})" if w else Path(fpath).name
+            return format_level_label(list(row).pop(0), list(row).pop(1), list(row).pop(2), stype, gid)
 
     fallback = conn.execute("""
         SELECT world, level_num, file_path
@@ -42,11 +57,8 @@ def find_target_level(conn, gid, stype, tokens):
         LIMIT 1
     """, (gid,)).fetchone()
     if fallback:
-        w, lnum, fpath = fallback
-        if stype == "official" and lnum > 0:
-            return f"{w} / Level {lnum}"
-        return f"{w} ({Path(fpath).name})"
-    return gid
+        return format_level_label(list(fallback).pop(0), list(fallback).pop(1), list(fallback).pop(2), stype, gid)
+    return gid.split("/").pop()
 
 def main():
     cfg = load_cfg()
