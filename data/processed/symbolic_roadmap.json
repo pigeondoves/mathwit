@@ -189,26 +189,6 @@
     }
   },
   {
-    "index": 16,
-    "date": "31 мар 2018",
-    "text": "Друзья, есть ли хорошие введения в многообразия Шимуры, кроме файла Милна у него на страничке?   #арифметическая_геометрия",
-    "required": [
-      "OUT_OF_GAMES"
-    ],
-    "missing_in_profile": [],
-    "unlock_hints": {}
-  },
-  {
-    "index": 17,
-    "date": "31 мар 2018",
-    "text": "Друзья, вы не против того, чтобы здесь в группе спрашивали разумные советы, вроде бы \"как разобраться в X\"? сейчас предложу пару примеров   буду рад комментариям к этой записи",
-    "required": [
-      "OUT_OF_GAMES"
-    ],
-    "missing_in_profile": [],
-    "unlock_hints": {}
-  },
-  {
     "index": 18,
     "date": "31 мар 2018",
     "text": "Пусть n - натуральное число. Пусть X - n - элементное множество, а A(1), ... , A(n + 1) - подмножества множества X, состоящие из нечетного числа элементов. Тогда найдутся различные i и j такие, что пересечение A(i) и A(j) - есть множество, также состоящее из нечетного числа элементов. #линейная_геометрия",
@@ -223,29 +203,29 @@
       "≠"
     ],
     "missing_in_profile": [
-      "ℕ",
       "Fin",
+      "⊆",
+      "∩",
       "card",
-      "Odd",
-      "≠"
+      "Odd"
     ],
     "unlock_hints": {
-      "ℕ": [
-        "leanprover-community/nng4 (leanprover-community/nng4, lvl 0)",
-        "emilyriehl/reintroductiontoproofs (emilyriehl/reintroductiontoproofs, lvl 0)"
-      ],
       "Fin": [
         "hhu-adam/robo (hhu-adam/robo, lvl 0)"
+      ],
+      "⊆": [
+        "hhu-adam/robo (hhu-adam/robo, lvl 0)",
+        "djvelleman/stg4 (djvelleman/stg4, lvl 0)"
+      ],
+      "∩": [
+        "hhu-adam/robo (hhu-adam/robo, lvl 0)",
+        "djvelleman/stg4 (djvelleman/stg4, lvl 0)"
       ],
       "card": [
         "hhu-adam/robo (hhu-adam/robo, lvl 0)"
       ],
       "Odd": [
         "hhu-adam/robo (hhu-adam/robo, lvl 0)"
-      ],
-      "≠": [
-        "hhu-adam/robo (hhu-adam/robo, lvl 0)",
-        "leanprover-community/nng4 (leanprover-community/nng4, lvl 0)"
       ]
     }
   },
@@ -264,6 +244,7 @@
     ],
     "missing_in_profile": [
       "Set",
+      "⊆",
       "Monotone",
       "StrictMono",
       "Injective",
@@ -272,6 +253,10 @@
     "unlock_hints": {
       "Set": [
         "hhu-adam/robo (hhu-adam/robo, lvl 0)"
+      ],
+      "⊆": [
+        "hhu-adam/robo (hhu-adam/robo, lvl 0)",
+        "djvelleman/stg4 (djvelleman/stg4, lvl 0)"
       ],
       "Monotone": [
         "alexkontorovich/realanalysisgame (alexkontorovich/realanalysisgame, lvl 0)"
@@ -330,11 +315,16 @@
     ],
     "missing_in_profile": [
       "Set",
+      "⊆",
       "Set.Finite"
     ],
     "unlock_hints": {
       "Set": [
         "hhu-adam/robo (hhu-adam/robo, lvl 0)"
+      ],
+      "⊆": [
+        "hhu-adam/robo (hhu-adam/robo, lvl 0)",
+        "djvelleman/stg4 (djvelleman/stg4, lvl 0)"
       ],
       "Set.Finite": [
         "hhu-adam/robo (hhu-adam/robo, lvl 0)"
@@ -351,11 +341,16 @@
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
-      "Ball"
+      "Ball",
+      "⊆"
     ],
     "unlock_hints": {
       "Ball": [
         "alexkontorovich/realanalysisgame (alexkontorovich/realanalysisgame, lvl 0)"
+      ],
+      "⊆": [
+        "hhu-adam/robo (hhu-adam/robo, lvl 0)",
+        "djvelleman/stg4 (djvelleman/stg4, lvl 0)"
       ]
     }
   },
@@ -411,12 +406,17 @@
     ],
     "missing_in_profile": [
       "Set",
+      "⊆",
       "FunCont",
       "Bijective"
     ],
     "unlock_hints": {
       "Set": [
         "hhu-adam/robo (hhu-adam/robo, lvl 0)"
+      ],
+      "⊆": [
+        "hhu-adam/robo (hhu-adam/robo, lvl 0)",
+        "djvelleman/stg4 (djvelleman/stg4, lvl 0)"
       ],
       "FunCont": [
         "alexkontorovich/realanalysisgame (alexkontorovich/realanalysisgame, lvl 0)"
@@ -806,16 +806,6 @@
     "unlock_hints": {}
   },
   {
-    "index": 57,
-    "date": "10 ноя 2017",
-    "text": "Друзья, здесь сегодня предложили два неправильных контрпримера по общей топологии. пожалуйста, будьте осторожны с общей топологией. м.",
-    "required": [
-      "OUT_OF_GAMES"
-    ],
-    "missing_in_profile": [],
-    "unlock_hints": {}
-  },
-  {
     "index": 58,
     "date": "9 ноя 2017",
     "text": "Линейная проекция двумерного симплекса на одну из его граней - локально тривиальное расслоение.   #алгебраическая_топология",
@@ -944,16 +934,6 @@
     "unlock_hints": {}
   },
   {
-    "index": 68,
-    "date": "4 ноя 2017",
-    "text": "Друзья, давайте предлагать новости, которые [скорее всего] незнакомы/неочевидны студенту, прослушавшему базисный курс по этой науке на математическом факультете [современного] университета?   мне кажется, что пример Арсения по линейной алгебре с формулой включения-исключения — очень хороший здесь   (он немного неожидан даже для человека, прослушавшего [даже] хороший базисный курс линейной алгебры)",
-    "required": [
-      "OUT_OF_GAMES"
-    ],
-    "missing_in_profile": [],
-    "unlock_hints": {}
-  },
-  {
     "index": 69,
     "date": "4 ноя 2017",
     "text": "Всякая группа является фундаментальной группой Хаусдорфова компактного пространства.",
@@ -1021,16 +1001,6 @@
     "unlock_hints": {}
   },
   {
-    "index": 74,
-    "date": "2 ноя 2017",
-    "text": "вот вынесу сюда на обсуждение идею расщепить эту группу на две: на более серьезную современную \"университетскую\"; и более любительскую   вот фрагмент моего письма:   \"...для меня проблема здесь в том, что есть замечательные парадоксальные примеры (топологические парадоксы от Вас, например, которые я не знал), а есть факты вроде \"максимальный идеал не единственный\" (i,e, \"простых чисел больше одного\"). еще есть технические факты вроде \"мы думали бы, что эта функция два раза дифференцируема, а она один раз дифференцируема\"). Еще есть заслуженно мертвые области математики (теория функций действительной переменной, 99.99% общей топологии, и еще многое)   мне хочется факты первого вида читать, а второго вида — не видеть; их наверняка будет 85%. и вопрос — как не утонуть...   мне кажется, что лучший вариант — расщепить на две группы. я не знаю...",
-    "required": [
-      "OUT_OF_GAMES"
-    ],
-    "missing_in_profile": [],
-    "unlock_hints": {}
-  },
-  {
     "index": 75,
     "date": "2 ноя 2017",
     "text": "Еще удивительный факт из положительной характеристики.   Бывают гладкие проективные многообразия, у которых ромб Ходжа несимметричен относительно главной диагонали.   В частности, сильная [де Рамовская] теорема Лефшеца для них не верна (!)   #алгебраическая_геометрия",
@@ -1090,9 +1060,14 @@
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
+      "⊆",
       "Nonempty"
     ],
     "unlock_hints": {
+      "⊆": [
+        "hhu-adam/robo (hhu-adam/robo, lvl 0)",
+        "djvelleman/stg4 (djvelleman/stg4, lvl 0)"
+      ],
       "Nonempty": [
         "hhu-adam/robo (hhu-adam/robo, lvl 0)"
       ]
@@ -1204,11 +1179,25 @@
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
-      "Set"
+      "Set",
+      "⊆",
+      "∩",
+      "⋃₀"
     ],
     "unlock_hints": {
       "Set": [
         "hhu-adam/robo (hhu-adam/robo, lvl 0)"
+      ],
+      "⊆": [
+        "hhu-adam/robo (hhu-adam/robo, lvl 0)",
+        "djvelleman/stg4 (djvelleman/stg4, lvl 0)"
+      ],
+      "∩": [
+        "hhu-adam/robo (hhu-adam/robo, lvl 0)",
+        "djvelleman/stg4 (djvelleman/stg4, lvl 0)"
+      ],
+      "⋃₀": [
+        "djvelleman/stg4 (djvelleman/stg4, lvl 0)"
       ]
     }
   },
@@ -1270,11 +1259,15 @@
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
-      "IsOpen"
+      "IsOpen",
+      "⋃₀"
     ],
     "unlock_hints": {
       "IsOpen": [
         "alexkontorovich/realanalysisgame (alexkontorovich/realanalysisgame, lvl 0)"
+      ],
+      "⋃₀": [
+        "djvelleman/stg4 (djvelleman/stg4, lvl 0)"
       ]
     }
   },
@@ -1337,15 +1330,8 @@
       "∀",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [
-      "ℕ"
-    ],
-    "unlock_hints": {
-      "ℕ": [
-        "leanprover-community/nng4 (leanprover-community/nng4, lvl 0)",
-        "emilyriehl/reintroductiontoproofs (emilyriehl/reintroductiontoproofs, lvl 0)"
-      ]
-    }
+    "missing_in_profile": [],
+    "unlock_hints": {}
   },
   {
     "index": 97,
@@ -1497,7 +1483,8 @@
     ],
     "missing_in_profile": [
       "IsCompact",
-      "IsClosed"
+      "IsClosed",
+      "⊆"
     ],
     "unlock_hints": {
       "IsCompact": [
@@ -1505,6 +1492,10 @@
       ],
       "IsClosed": [
         "alexkontorovich/realanalysisgame (alexkontorovich/realanalysisgame, lvl 0)"
+      ],
+      "⊆": [
+        "hhu-adam/robo (hhu-adam/robo, lvl 0)",
+        "djvelleman/stg4 (djvelleman/stg4, lvl 0)"
       ]
     }
   },
@@ -1535,12 +1526,12 @@
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
-      "ℕ"
+      "⊆"
     ],
     "unlock_hints": {
-      "ℕ": [
-        "leanprover-community/nng4 (leanprover-community/nng4, lvl 0)",
-        "emilyriehl/reintroductiontoproofs (emilyriehl/reintroductiontoproofs, lvl 0)"
+      "⊆": [
+        "hhu-adam/robo (hhu-adam/robo, lvl 0)",
+        "djvelleman/stg4 (djvelleman/stg4, lvl 0)"
       ]
     }
   },
@@ -1705,15 +1696,8 @@
       "∀",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [
-      "ℕ"
-    ],
-    "unlock_hints": {
-      "ℕ": [
-        "leanprover-community/nng4 (leanprover-community/nng4, lvl 0)",
-        "emilyriehl/reintroductiontoproofs (emilyriehl/reintroductiontoproofs, lvl 0)"
-      ]
-    }
+    "missing_in_profile": [],
+    "unlock_hints": {}
   },
   {
     "index": 123,
@@ -1743,8 +1727,15 @@
       "⊆",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {}
+    "missing_in_profile": [
+      "⊆"
+    ],
+    "unlock_hints": {
+      "⊆": [
+        "hhu-adam/robo (hhu-adam/robo, lvl 0)",
+        "djvelleman/stg4 (djvelleman/stg4, lvl 0)"
+      ]
+    }
   },
   {
     "index": 126,
@@ -1766,11 +1757,16 @@
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
-      "IsLUB"
+      "IsLUB",
+      "∩"
     ],
     "unlock_hints": {
       "IsLUB": [
         "alexkontorovich/realanalysisgame (alexkontorovich/realanalysisgame, lvl 0)"
+      ],
+      "∩": [
+        "hhu-adam/robo (hhu-adam/robo, lvl 0)",
+        "djvelleman/stg4 (djvelleman/stg4, lvl 0)"
       ]
     }
   },
@@ -1802,8 +1798,28 @@
       "⋃₀",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [],
-    "unlock_hints": {}
+    "missing_in_profile": [
+      "⊆",
+      "ᶜ",
+      "∪",
+      "⋃₀"
+    ],
+    "unlock_hints": {
+      "⊆": [
+        "hhu-adam/robo (hhu-adam/robo, lvl 0)",
+        "djvelleman/stg4 (djvelleman/stg4, lvl 0)"
+      ],
+      "ᶜ": [
+        "djvelleman/stg4 (djvelleman/stg4, lvl 0)"
+      ],
+      "∪": [
+        "hhu-adam/robo (hhu-adam/robo, lvl 0)",
+        "djvelleman/stg4 (djvelleman/stg4, lvl 0)"
+      ],
+      "⋃₀": [
+        "djvelleman/stg4 (djvelleman/stg4, lvl 0)"
+      ]
+    }
   },
   {
     "index": 130,
@@ -1847,14 +1863,9 @@
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
-      "ℕ",
       "Fin"
     ],
     "unlock_hints": {
-      "ℕ": [
-        "leanprover-community/nng4 (leanprover-community/nng4, lvl 0)",
-        "emilyriehl/reintroductiontoproofs (emilyriehl/reintroductiontoproofs, lvl 0)"
-      ],
       "Fin": [
         "hhu-adam/robo (hhu-adam/robo, lvl 0)"
       ]
@@ -2000,7 +2011,8 @@
     ],
     "missing_in_profile": [
       "IsCompact",
-      "circle"
+      "circle",
+      "⊆"
     ],
     "unlock_hints": {
       "IsCompact": [
@@ -2008,6 +2020,10 @@
       ],
       "circle": [
         "andrewpringle/lean-server-vector-calculus-game (andrewpringle/lean-server-vector-calculus-game, lvl 0)"
+      ],
+      "⊆": [
+        "hhu-adam/robo (hhu-adam/robo, lvl 0)",
+        "djvelleman/stg4 (djvelleman/stg4, lvl 0)"
       ]
     }
   },
@@ -2090,15 +2106,8 @@
       "∀",
       "OUT_OF_GAMES"
     ],
-    "missing_in_profile": [
-      "+"
-    ],
-    "unlock_hints": {
-      "+": [
-        "leanprover-community/nng4 (leanprover-community/nng4, lvl 0)",
-        "emilyriehl/reintroductiontoproofs (emilyriehl/reintroductiontoproofs, lvl 0)"
-      ]
-    }
+    "missing_in_profile": [],
+    "unlock_hints": {}
   },
   {
     "index": 148,
@@ -2130,11 +2139,16 @@
       "OUT_OF_GAMES"
     ],
     "missing_in_profile": [
-      "IsOpen"
+      "IsOpen",
+      "⊆"
     ],
     "unlock_hints": {
       "IsOpen": [
         "alexkontorovich/realanalysisgame (alexkontorovich/realanalysisgame, lvl 0)"
+      ],
+      "⊆": [
+        "hhu-adam/robo (hhu-adam/robo, lvl 0)",
+        "djvelleman/stg4 (djvelleman/stg4, lvl 0)"
       ]
     }
   },

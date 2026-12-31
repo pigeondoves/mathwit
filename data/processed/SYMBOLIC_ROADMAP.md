@@ -1,20 +1,20 @@
 # Символьная верификация инвентаря Lean 4 (Required ⊆ ActiveInventory)
-**Пройденные игры:** `trequetrum/lean4game-logic, djvelleman/stg4`
-**Текущая планка:** `leanprover-community/nng4` -> `Addition` -> `3`
-**Сводка:** 🟢 Доступно сейчас: 0 | 🔒 Откроется в других играх: 7 | ⛔ Требует Mathlib: 146
+**Пройденные игры:** ``
+**Текущая планка:** `leanprover-community/nng4` -> `AdvMultiplication` -> `6`
+**Сводка (148 мат. постов):** 🟢 Доступно сейчас: 0 | 🔒 Откроется в играх: 7 | ⛔ Требует Mathlib: 141 (отсеяно шума: 5)
 
 ## 🟢 Полностью выкупается вашим текущим инвентарем
 
 ## 🔒 Доступно в границах 14 игр (требует прокачки уровней)
 - **Пост #18** (31 мар 2018): Пусть n - натуральное число. Пусть X - n - элементное множество, а A(1), ... , A(n + 1) - подмножества множества X, сост
   - Требуемые типы: `ℕ, Fin, ⊆, ∩, card, Odd, ∃, ≠`
-  - Не открыто в инвентаре: `ℕ` -> leanprover-community/nng4 (leanprover-community/nng4, lvl 0), emilyriehl/reintroductiontoproofs (emilyriehl/reintroductiontoproofs, lvl 0); `Fin` -> hhu-adam/robo (hhu-adam/robo, lvl 0); `card` -> hhu-adam/robo (hhu-adam/robo, lvl 0); `Odd` -> hhu-adam/robo (hhu-adam/robo, lvl 0); `≠` -> hhu-adam/robo (hhu-adam/robo, lvl 0), leanprover-community/nng4 (leanprover-community/nng4, lvl 0)
+  - Не открыто в инвентаре: `Fin` -> hhu-adam/robo (hhu-adam/robo, lvl 0); `⊆` -> hhu-adam/robo (hhu-adam/robo, lvl 0), djvelleman/stg4 (djvelleman/stg4, lvl 0); `∩` -> hhu-adam/robo (hhu-adam/robo, lvl 0), djvelleman/stg4 (djvelleman/stg4, lvl 0); `card` -> hhu-adam/robo (hhu-adam/robo, lvl 0); `Odd` -> hhu-adam/robo (hhu-adam/robo, lvl 0)
 - **Пост #20** (28 мар 2018): Сумма любого сходящегося ряда непрерывных функций непрерывна #классика
   - Требуемые типы: `SeriesConv, FunCont`
   - Не открыто в инвентаре: `SeriesConv` -> alexkontorovich/realanalysisgame (alexkontorovich/realanalysisgame, lvl 0); `FunCont` -> alexkontorovich/realanalysisgame (alexkontorovich/realanalysisgame, lvl 0)
 - **Пост #22** (19 мар 2018): [В конструктивной теории множеств] подмножество конечного множества конечно.   #логика, #теория_множеств
   - Требуемые типы: `Set, ⊆, Set.Finite`
-  - Не открыто в инвентаре: `Set` -> hhu-adam/robo (hhu-adam/robo, lvl 0); `Set.Finite` -> hhu-adam/robo (hhu-adam/robo, lvl 0)
+  - Не открыто в инвентаре: `Set` -> hhu-adam/robo (hhu-adam/robo, lvl 0); `⊆` -> hhu-adam/robo (hhu-adam/robo, lvl 0), djvelleman/stg4 (djvelleman/stg4, lvl 0); `Set.Finite` -> hhu-adam/robo (hhu-adam/robo, lvl 0)
 - **Пост #90** (8 окт 2017): На абелевой группе Z всех целых чисел можно задать структуру линейного пространства.
   - Требуемые типы: `ℤ, Vector Space`
   - Не открыто в инвентаре: `ℤ` -> githubavailable/programverificationgame (githubavailable/programverificationgame, lvl 0); `Vector Space` -> zrtmrh/linearalgebragame (zrtmrh/linearalgebragame, lvl 0)

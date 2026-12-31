@@ -28,14 +28,11 @@
     "unlocked_threshold": 0.36
   },
   "profile": {
-    "completed_games": [
-      "trequetrum/lean4game-logic",
-      "djvelleman/stg4"
-    ],
+    "completed_games": [],
     "target": [
       "leanprover-community/nng4",
-      "Addition",
-      3
+      "AdvMultiplication",
+      6
     ]
   },
   "nlp": {
@@ -83,13 +80,21 @@
     "title": "# Символьная верификация инвентаря Lean 4 (Required ⊆ ActiveInventory)",
     "lbl_completed": "**Пройденные игры:**",
     "lbl_target": "**Текущая планка:**",
-    "lbl_summary": "**Сводка:** 🟢 Доступно сейчас: {ok} | 🔒 Откроется в других играх: {lock} | ⛔ Требует Mathlib: {ood}",
+    "lbl_summary": "**Сводка (148 мат. постов):** 🟢 Доступно сейчас: {ok} | 🔒 Откроется в играх: {lock} | ⛔ Требует Mathlib: {ood} (отсеяно шума: {noise})",
     "sec_ok": "## 🟢 Полностью выкупается вашим текущим инвентарем",
     "sec_lock": "## 🔒 Доступно в границах 14 игр (требует прокачки уровней)",
     "sec_ood": "## ⛔ Частично покрыто играми, но упирается в Mathlib",
     "fmt_post": "- **Пост #{index}** ({date}): {preview}",
     "fmt_req": "  - Требуемые типы: `{req}`",
     "fmt_missing": "  - Не открыто в инвентаре: {missing}",
-    "msg_done": "Done! Symbolic roadmap saved to {path} (OK: {ok}, LOCK: {lock}, OOD: {ood})"
+    "msg_done": "Done! Symbolic roadmap saved to {path} (OK: {ok}, LOCK: {lock}, OOD: {ood}, NOISE: {noise})",
+    "noise_token": "NOISE",
+    "noise_ids": [
+      16,
+      17,
+      57,
+      68,
+      74
+    ]
   }
 }

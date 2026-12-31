@@ -37,7 +37,7 @@ def index_definitions(db, profile):
     locations = {}
 
     def is_open(game_id, w, lvl, allowed_worlds, current_world, max_lvl):
-        if allowed_worlds == "ALL":
+        if allowed_worlds == "ALL" or not w:
             return True
         if current_world and w == current_world and lvl <= max_lvl:
             return True
@@ -73,6 +73,8 @@ def main():
     paths = cfg["paths"]
     sym = cfg["symbolic"]
     ood_tok = sym["ood_token"]
+    noise_tok = sym["noise_token"]
+    noise_cnt = 0
 
     db = json.loads(Path(paths["games_db"]).read_text(encoding="utf-8"))
     posts = json.loads(Path(paths["posts"]).read_text(encoding="utf-8"))
@@ -89,6 +91,9 @@ def main():
             continue
         idx_str = str(p["index"])
         req = ptypes.get(idx_str, [ood_tok])
+        if noise_tok in req:
+            noise_cnt += 1
+            continue
         clean_txt = re.sub(sig_re, "", p["text"].strip()).replace("\n", " ").strip()
 
         has_ood = ood_tok in req
@@ -120,7 +125,7 @@ def main():
         sym["title"],
         f"{sym['lbl_completed']} `{', '.join(prof['completed_games'])}`",
         f"{sym['lbl_target']} `{prof['target'][0]}` -> `{prof['target'][1]}` -> `{prof['target'][2]}`",
-        sym["lbl_summary"].format(ok=len(ok_list), lock=len(lock_list), ood=ood_total) + "\n",
+        sym["lbl_summary"].format(ok=len(ok_list), lock=len(lock_list), ood=ood_total, noise=noise_cnt) + "\n",
         sym["sec_ok"]
     ]
     for r in ok_list:
@@ -142,7 +147,7 @@ def main():
     out_md = Path(paths["symbolic_md"])
     out_md.write_text("\n".join(lines), encoding="utf-8")
     Path(paths["symbolic_json"]).write_text(json.dumps(full_records, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(sym["msg_done"].format(path=out_md, ok=len(ok_list), lock=len(lock_list), ood=ood_total))
+    print(sym["msg_done"].format(path=out_md, ok=len(ok_list), lock=len(lock_list), ood=ood_total, noise=noise_cnt))
 
 if __name__ == "__main__":
     main()
